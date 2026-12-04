@@ -1,0 +1,61 @@
+{
+ "note": "three.js space (Unity: negate x). The GLB root node \"room\" keeps the room transform (ROOM_S about the counter edge).",
+ "roomPosition": [
+  0,
+  0,
+  -15.3
+ ],
+ "roomScale": 0.1,
+ "named": [
+  "clockScreen",
+  "calendarPage"
+ ],
+ "street": {
+  "position": [
+   -55,
+   84,
+   -190
+  ],
+  "size": [
+   500,
+   280
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ]
+ },
+ "streetLevel": {
+  "morning": 0.74,
+  "afternoon": 0.76,
+  "evening": 0.88,
+  "rain": 0.82
+ },
+ "lamp": {
+  "position": [
+   0,
+   8,
+   -23.8
+  ],
+  "color": "#ffc98a",
+  "intensity": 38.0902,
+  "distance": 300,
+  "decay": 1.3
+ },
+ "consts": {
+  "FLOOR": -40,
+  "WALL_Z": -21,
+  "WIN_W": 150,
+  "SILL": 18,
+  "LEDGE_D": 26,
+  "LEDGE_TOP": 20.4,
+  "WIN_TOP": 150,
+  "SHELF_Y": 164,
+  "CITY_Z": -190,
+  "ROOM_S": 0.1,
+  "WIDE": 1.3,
+  "COUNTER_Z": -17
+ },
+ "deskTop": 0.12
+}

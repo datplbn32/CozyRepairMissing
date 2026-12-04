@@ -1,0 +1,55 @@
+from emu import *
+import emu
+T=0xdc17e8; F=0xb781a8; FR=0xf80c64; FD=0x8e2fb4; DD=0x92c200; SO=0x152910
+def name(i):
+    e=m.index(b'\0',SO+i); return m[SO+i:e].decode('utf8','replace')
+fd={}
+for k in range(24966):
+    f,t,d=struct.unpack_from('<iii',m,FD+12*k); fd[f]=d
+ds_=sorted(set(fd.values()))+[562505]
+import bisect
+pid=[]
+for k in range(22086):
+    ni=struct.unpack_from('<i',m,T+82*k)[0]
+    if name(ni)=='<PrivateImplementationDetails>': pid.append(struct.unpack_from('<20i',m,T+82*k))
+# field start column: value whose field names are hashes
+col=None
+for c in range(20):
+    ok=0
+    for p in pid:
+        v=p[c]
+        if 0<v<99367 and v in fd and len(name(struct.unpack_from('<i',m,F+12*v)[0]))>=64: ok+=1
+    if ok>=len(pid)//2 and ok: col=c; break
+starts=[p[col] for p in pid] if col is not None else []
+def blob(tokv,size):
+    i=(tokv&0x1fffffff)>>1; ty,fi=struct.unpack_from('<ii',m,FR+8*i); out=[]
+    for s in starts:
+        d=fd.get(s+fi)
+        if d is None: continue
+        n=ds_[bisect.bisect(ds_,d)]-d
+        out.append((s,n,m[DD+d:DD+d+n]))
+    return ty,fi,out
+fills={}
+pend=[]
+def init():
+    x=[R(i) for i in range(3)]; pend.append((x[0],x[1])); fills[x[0]]=x[1]; ret(x[0])
+hooks[0x6570ef0]=init
+def arr(a,k='i'):
+    if not HE<=a<HE+0x8000000: return None
+    l=r64(a+0x18)
+    if not 0<=l<5000: return None
+    return l
+if __name__=='__main__':
+    print('col',col,starts)
+    run(int(sys.argv[1],16),int(sys.argv[2],16))
+    L=collections.Counter()
+    for a,t in pend:
+        ty,fi,o=blob(t,0); l=r64(a+0x18)
+        if len(pend)<2000: L[(ty,tuple((s,) for s,n,_ in o if n in(l*4,l*4+1,l*4+2,l*4+3,l*8)))]+=1
+    print(L.most_common(6))
+    want=[int(x,16) for x in sys.argv[3].split(',')]
+    n=0
+    for a,x in log:
+        if a in want:
+            n+=1
+            if n<=int(sys.argv[4]): print(hex(a),[tok(v) if tok(v) is not None else (('arr',arr(v)) if arr(v) is not None else (v if v<1<<31 else hex(v))) for v in x])

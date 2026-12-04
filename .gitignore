@@ -1,0 +1,13 @@
+# Unity generated folders (rebuilt when the project is opened)
+**/Library/
+**/Temp/
+**/Obj/
+**/Logs/
+**/UserSettings/
+*.csproj
+*.sln
+# Tools that can be downloaded again
+_work/ffmpeg/
+_work/ffmpeg.zip
+# Ghidra project database (500 MB, rebuild with Ghidra from _work/libil2cpp.so); decompiled output in _work/gh/out is kept
+_work/gh/proj/

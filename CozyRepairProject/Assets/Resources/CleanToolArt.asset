@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acc12b70da3500f3cc51d386155420d0, type: 3}
+  m_Name: CleanToolArt
+  m_EditorClassIdentifier:
+  brush: {fileID: 1709254077376921, guid: 580cea6489de13b42956f52b083df2ad, type: 2}
+  sponge: {fileID: 1709254077376921, guid: be8dbfabdbdae754fb6b7461a4a7951a, type: 2}
+  paintbrush: {fileID: 1709254077376921, guid: 98cb6247a71712846ae4d34757db9c2c, type: 2}
+  airduster: {fileID: 1709254077376921, guid: baa8d83da40cba94facc2ef4be97e500, type: 2}
+  wirebrush: {fileID: 1709254077376921, guid: 489a489ee0e61044b90705223af419d3, type: 2}
+  minivac: {fileID: 1709254077376921, guid: f9635a222ffa5d2478d168531157edf2, type: 2}
+  scraper: {fileID: 1709254077376921, guid: 64f3cee7098e8414d8b7ab37f222400e, type: 2}
+  spraygun: {fileID: 1709254077376921, guid: 8f90ad233b5b10144b52f9892a99b2f2, type: 2}
+  spraycan: {fileID: 0}
+  sandblock: {fileID: 0}
+  rim: {fileID: 4800000, guid: d7010466ad255384aa44c3761a327b23, type: 3}
+  sweep: {fileID: 4800000, guid: 9b881086163e9324bb63e673f27ae884, type: 3}

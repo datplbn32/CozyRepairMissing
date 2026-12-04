@@ -1,0 +1,136 @@
+{
+ "en": {
+  "row": {
+   "x": 141.5,
+   "y": 786,
+   "w": 192,
+   "h": 44
+  },
+  "prev": {
+   "x": 141.5,
+   "y": 786,
+   "w": 46,
+   "h": 44
+  },
+  "next": {
+   "x": 287.5,
+   "y": 786,
+   "w": 46,
+   "h": 44
+  },
+  "lvno": {
+   "x": 195.5,
+   "y": 787,
+   "w": 84,
+   "h": 42
+  },
+  "lvnoStyle": {
+   "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+   "fontSize": 20,
+   "lineHeight": "normal",
+   "color": "rgb(107, 61, 28)",
+   "textShadow": "none",
+   "stroke": "1.1px",
+   "strokeColor": "rgb(107, 61, 28)",
+   "letterSpacing": "normal",
+   "textAlign": "center",
+   "fontSizeAdjust": "0.6",
+   "padding": "0px 10px",
+   "opacity": "1"
+  },
+  "win": {
+   "x": 140.344,
+   "y": 681,
+   "w": 90.313,
+   "h": 51
+  },
+  "cash": {
+   "x": 10,
+   "y": 12,
+   "w": 130,
+   "h": 61
+  },
+  "prevShot": {
+   "x": 125.5,
+   "y": 770,
+   "w": 78,
+   "h": 74
+  },
+  "nextShot": {
+   "x": 271.5,
+   "y": 770,
+   "w": 78,
+   "h": 74
+  },
+  "lvnoShot": {
+   "x": 179.5,
+   "y": 771,
+   "w": 116,
+   "h": 73
+  },
+  "winShot": {
+   "x": 124.344,
+   "y": 665,
+   "w": 122.31299999999999,
+   "h": 83
+  }
+ },
+ "vi": {
+  "row": {
+   "x": 141.5,
+   "y": 786,
+   "w": 192,
+   "h": 44
+  },
+  "prev": {
+   "x": 141.5,
+   "y": 786,
+   "w": 46,
+   "h": 44
+  },
+  "next": {
+   "x": 287.5,
+   "y": 786,
+   "w": 46,
+   "h": 44
+  },
+  "lvno": {
+   "x": 195.5,
+   "y": 787,
+   "w": 84,
+   "h": 42
+  },
+  "lvnoStyle": {
+   "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+   "fontSize": 20,
+   "lineHeight": "normal",
+   "color": "rgb(107, 61, 28)",
+   "textShadow": "none",
+   "stroke": "1.1px",
+   "strokeColor": "rgb(107, 61, 28)",
+   "letterSpacing": "normal",
+   "textAlign": "center",
+   "fontSizeAdjust": "0.6",
+   "padding": "0px 10px",
+   "opacity": "1"
+  },
+  "win": {
+   "x": 129.75,
+   "y": 681,
+   "w": 111.5,
+   "h": 51
+  },
+  "cash": {
+   "x": 10,
+   "y": 12,
+   "w": 130,
+   "h": 61
+  },
+  "winShot": {
+   "x": 113.75,
+   "y": 665,
+   "w": 143.5,
+   "h": 83
+  }
+ }
+}

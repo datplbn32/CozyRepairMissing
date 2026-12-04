@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -667331979, guid: 67dfb1fdfb2b407222eda8e23ac8b724, type: 3}
+  m_Name: NotoSans-Bold FallBack SDF
+  m_EditorClassIdentifier:
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: Baloo Da 2
+    m_StyleName: ExtraBold
+    m_PointSize: 116
+    m_Scale: 0.82
+    m_UnitsPerEM: 1000
+    m_LineHeight: 138
+    m_AscentLine: 127.020004
+    m_CapLine: 72
+    m_MeanLine: 58
+    m_Baseline: 0
+    m_DescentLine: -53.3
+    m_SuperscriptOffset: 127.020004
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -68.324005
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -14.5
+    m_UnderlineThickness: 5.8
+    m_StrikethroughOffset: 23.2
+    m_StrikethroughThickness: 5.8
+    m_TabWidth: 23
+  m_Material: {fileID: 2100000, guid: 57589ca85fb13f247aa372a77a04ec36, type: 2}
+  m_SourceFontFileGUID: e63c8ce6d7c3d524f84d8de5030fdb14
+  m_CreationSettings:
+    sourceFontFileName:
+    sourceFontFileGUID: 9968bbcee520c664680029984d53bbd2
+    faceIndex: 0
+    pointSizeSamplingMode: 0
+    pointSize: 116
+    padding: 11
+    paddingMode: 2
+    packingMode: 4
+    atlasWidth: 2048
+    atlasHeight: 1024
+    characterSetSelectionMode: 6
+    characterSequence: 20-7E,A0-A1,AB,B7,BB,BF-C1,C3-C4,C7-CA,CC-CD,D1-D6,D9-DA,DC,DF-E1,E3-E4,E7-EA,EC-ED,F1-F6,F9-FA,FC,11E-11F,130-131,15E-15F,410-418,41A-427,42D,42F-44F,451,61F,640,2009-200F,2013-2014,2018-2019,201C-201D,2022,2026,202A-202F,2060,3001-3002,3008-300B,3010-3011,3014-3015,FF01,FF08-FF09,FF1A-FF1B,FF1F
+    referencedFontAssetGUID: c8f3739e1ac646340be435999a022388
+    referencedTextAssetGUID:
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4165
+    includeFontFeatures: 0
+  m_SourceFontFile: {fileID: 12800000, guid: c230b3f6053fa1446a9e5a670f8fac2b, type: 3}
+  m_SourceFontFilePath:
+  m_AtlasPopulationMode: 1
+  InternalDynamicOS: 0
+  m_GlyphTable: []
+  m_CharacterTable: []
+  m_AtlasTextures:
+  - {fileID: 2800000, guid: 0940482effa7bf345b245bbbeb6145b4, type: 3}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 1
+  m_GetFontFeatures: 0
+  m_ClearDynamicDataOnBuild: 1
+  m_AtlasWidth: 2048
+  m_AtlasHeight: 1024
+  m_AtlasPadding: 11
+  m_AtlasRenderMode: 4165
+  m_UsedGlyphRects: []
+  m_FreeGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 2047
+    m_Height: 1023
+  m_FontFeatureTable:
+    m_MultipleSubstitutionRecords: []
+    m_LigatureSubstitutionRecords: []
+    m_GlyphPairAdjustmentRecords: []
+    m_MarkToBaseAdjustmentRecords: []
+    m_MarkToMarkAdjustmentRecords: []
+  m_ShouldReimportFontFeatures: 0
+  m_FallbackFontAssetTable:
+  - {fileID: 11400000, guid: 0f2665a4ffeffa9489def7f9e03c5d3d, type: 2}
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0.3
+  normalSpacingOffset: -1
+  boldStyle: 1
+  boldSpacing: 0
+  italicStyle: 35
+  tabSize: 10
+  m_fontInfo:
+    Name:
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  fallbackFontAssets: []
+  atlas: {fileID: 0}

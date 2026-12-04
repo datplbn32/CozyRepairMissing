@@ -1,0 +1,126 @@
+== 38fec80 ?
+038fec80  ldr s0,[x8, #0x324]
+038fec84  adrp x8,0x159d000
+038fec88  adrp x23,0x7e77000
+038fec8c  ldr s1,[x8, #0x78c]
+038fec90  adrp x8,0x159d000
+038fec94  adrp x21,0x7e77000
+038fec98  fadd s0,s9,s0
+038fec9c  adrp x22,0x7e63000
+038feca0  adrp x20,0x7e77000
+038feca4  ldr x23,[x23, #0xa70]
+038feca8  ldr x21,[x21, #0xa60]
+038fecac  ldr x22,[x22, #0x9f0]
+038fecb0  ldr x20,[x20, #0xa58]
+038fecb4  fdiv s0,s0,s1
+038fecb8  fcmp s0,s10
+038fecbc  fcsel s1,s10,s0,gt
+038fecc0  fcmp s0,#0.0
+038fecc4  fcsel s0,s11,s1,mi
+038fecc8  fcmp s0,#0.0
+038feccc  fcsel s0,s11,s0,mi
+038fecd0  fadd s1,s0,s0
+038fecd4  fmul s2,s0,s12
+038fecd8  fmul s1,s0,s1
+038fecdc  fmul s2,s0,s2
+038fece0  fmul s0,s0,s1
+038fece4  fsub s0,s2,s0
+038fece8  ldr s2,[x8, #0x834]
+038fecec  fsub s1,s10,s0
+038fecf0  fmul s1,s1,s11
+038fecf4  fadd s11,s0,s1
+038fecf8  fmul s0,s9,s2
+038fecfc  bl 0x07a3c3d0
+038fed00  fmov s13,0x3f000000
+038fed04  ldr x1,[x23]
+038fed08  add x8,sp,#0x28
+038fed0c  mov x0,x19
+038fed10  fmul s0,s0,s13
+038fed14  fsub s0,s13,s0
+038fed18  str q0,[sp]
+038fed1c  bl 0x04d03ae0
+038fed20  ldr q4,[sp]
+038fed24  ldr x8,[sp, #0x38]
+038fed28  fsub s0,s10,s4
+038fed2c  mov v3.16B,v4.16B
+038fed30  str x8,[sp, #0x50]
+038fed34  add x8,sp,#0x40
+038fed38  fmul s1,s0,s12
+038fed3c  mov v3.S[0x1],v0.S[0x0]
+038fed40  mov v2.16B,v1.16B
+038fed44  mov v2.S[0x1],v0.S[0x0]
+038fed48  fmul v2.2S,v2.2S,v0.S[0x0]
+038fed4c  fmul s0,s4,s1
+038fed50  fmul s1,s4,s4
+038fed54  fmul s0,s4,s0
+038fed58  fmul v9.2S,v3.2S,v2.2S
+038fed5c  fmul s2,s11,s13
+038fed60  ldur q3,[sp, #0x28]
+038fed64  fmov s13,0xbf800000
+038fed68  stp xzr,x8,[sp, #0x28]
+038fed6c  str q3,[sp, #0x40]
+038fed70  str q0,[sp, #0x10]
+038fed74  fmul s0,s4,s1
+038fed78  fsub s11,s10,s2
+038fed7c  rev64 v12.2S,v9.2S
+038fed80  str q0,[sp]
+038fed84  ldr x1,[x21]
+038fed88  add x0,sp,#0x40
+038fed8c  bl 0x0612bba4
+038fed90  tbz w0,#0x0,0x038fee68
+038fed94  ldr x23,[sp, #0x50]
+038fed98  cbz x23,0x038fee94
+038fed9c  ldr x0,[x22]
+038feda0  ldr x19,[x23, #0x10]
+038feda4  ldr w8,[x0, #0xe4]
+038feda8  cbnz w8,0x038fedb0
+038fedac  bl 0x0349d814
+038fedb0  mov x0,x19
+038fedb4  mov x1,xzr
+038fedb8  bl 0x073f829c
+038fedbc  tbz w0,#0x0,0x038fed84
+038fedc0  ldr x0,[x23, #0x10]
+038fedc4  cbz x0,0x038fee98
+038fedc8  ldr d0,[x23, #0x18]
+038fedcc  ldr d1,[x23, #0x30]
+038fedd0  ldr s3,[x23, #0x20]
+038fedd4  ldp q5,q6,[sp]
+038fedd8  ldur d4,[x23, #0x3c]
+038feddc  mov v2.16B,v0.16B
+038fede0  fmul v0.2S,v9.2S,v0.2S
+038fede4  fmul v3.2S,v9.2S,v3.S[0x0]
+038fede8  mov v2.S[0x1],v1.S[0x1]
+038fedec  fmul v1.2S,v1.2S,v6.S[0x0]
+038fedf0  faddp s3,v3.2S
+038fedf4  fmul v2.2S,v12.2S,v2.2S
+038fedf8  fadd v0.2S,v0.2S,v2.2S
+038fedfc  ldr s2,[x23, #0x38]
+038fee00  fmul s2,s6,s2
+038fee04  fadd v0.2S,v0.2S,v1.2S
+038fee08  fmul v1.2S,v4.2S,v5.S[0x0]
+038fee0c  ldr s4,[x23, #0x44]
+038fee10  fadd s2,s3,s2
+038fee14  fmul s3,s5,s4
+038fee18  fadd v0.2S,v0.2S,v1.2S
+038fee1c  fadd s2,s2,s3
+038fee20  dup s1,v0.S[0x1]
+038fee24  mov x1,xzr
+038fee28  bl 0x07402748
+038fee2c  ldr x0,[x23, #0x10]
+038fee30  cbz x0,0x038fee9c
+038fee34  ldr s0,[x23, #0x48]
+038fee38  ldp s3,s1,[x23, #0x28]
+038fee3c  ldr s4,[x23, #0x24]
+038fee40  fadd s0,s0,s13
+038fee44  fmul s0,s8,s0
+038fee48  fadd s0,s0,s10
+038fee4c  fmul s0,s11,s0
+038fee50  fmul s2,s1,s0
+038fee54  fmul s1,s3,s0
+038fee58  fmul s0,s4,s0
+038fee5c  mov x1,xzr
+038fee60  bl 0x07403134
+038fee64  b 0x038fed84
+038fee68  ldr x1,[x20]
+038fee6c  add x0,sp,#0x40
+038fee70  bl 0x0612bba0

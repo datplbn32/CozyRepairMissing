@@ -1,0 +1,2502 @@
+{
+ "key": "kittyheadset",
+ "job": 45,
+ "name": "Cat Ear Headset",
+ "nameVi": "Tai nghe mèo",
+ "tip": "Pull the cat ears and the boom mic first. Turn the headset over: the cushions pull off and the screws hide under them.",
+ "tipVi": "Pull the cat ears and the boom mic first. Turn the headset over: the cushions pull off and the screws hide under them.",
+ "showFront": true,
+ "startTurnZ": 180,
+ "tasks": null,
+ "style": null,
+ "stylePart": "coverL",
+ "dirtStrength": 0.7,
+ "wear": 1,
+ "wearUp": "+y",
+ "paintColor": null,
+ "paintWhole": false,
+ "screw": null,
+ "viewScale": 1,
+ "screwScale": 1,
+ "fullDetail": false,
+ "colourMerge": false,
+ "stickerOnPaintSide": false,
+ "stickerFace": null,
+ "mergeMeshes": true,
+ "palette": {
+  "shell": "#2f6f8f",
+  "shell2": "#25586f",
+  "accent": "#f2c94c",
+  "button": "#eeeeea"
+ },
+ "space": "three.js device space: right-handed, Y up (back faces +Y, front at y=0), units as authored (~cm). Unity (glTFast): negate X of every vector.",
+ "radius": 19.0003,
+ "center": [
+  0,
+  2.7651,
+  1.2879
+ ],
+ "bounds": {
+  "min": [
+   -13.6,
+   0.194,
+   -11.7291
+  ],
+  "max": [
+   13.6,
+   5.3362,
+   14.3049
+  ]
+ },
+ "partCount": 13,
+ "screwCount": 6,
+ "parts": [
+  {
+   "id": "earL",
+   "name": "Left Cat Ear",
+   "nameVi": "Tai mèo trái",
+   "screw": false,
+   "after": [],
+   "strict": false,
+   "out": [
+    0.3824,
+    0,
+    -0.924
+   ],
+   "outGiven": true,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    4.773235888937766,
+    3.55,
+    -7.499481310843182
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -2.0426,
+     -1.58,
+     -4.2296
+    ],
+    "max": [
+     1.9022,
+     0.08,
+     0.9105
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "earL.dirt0"
+   ],
+   "breaks": "Dead ear lights",
+   "breaksVi": "Đèn tai mèo không sáng",
+   "faultGames": [
+    "rotate"
+   ],
+   "faultHints": [
+    "rotate"
+   ],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "earL.m0",
+     "color": "#f4eef3",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "earL.m1",
+     "color": "#f27ab5",
+     "rough": 0.35,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "earL.m2",
+     "color": "#f27ab5",
+     "rough": 0.35,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [
+    {
+     "node": "earL.glow1",
+     "color": "#e0186a"
+    },
+    {
+     "node": "earL.glow2",
+     "color": "#e0186a"
+    }
+   ],
+   "spin": [],
+   "job": {
+    "broken": true,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "earR",
+   "name": "Right Cat Ear",
+   "nameVi": "Tai mèo phải",
+   "screw": false,
+   "after": [],
+   "strict": false,
+   "out": [
+    -0.3824,
+    0,
+    -0.924
+   ],
+   "outGiven": true,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -4.773235888937767,
+    3.55,
+    -7.499481310843181
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -1.9022,
+     -1.58,
+     -4.2296
+    ],
+    "max": [
+     2.0426,
+     0.08,
+     0.9105
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "earR.dirt0"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "earR.m0",
+     "color": "#f4eef3",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "earR.m1",
+     "color": "#f27ab5",
+     "rough": 0.35,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "earR.m2",
+     "color": "#f27ab5",
+     "rough": 0.35,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [
+    {
+     "node": "earR.glow1",
+     "color": "#e0186a"
+    },
+    {
+     "node": "earR.glow2",
+     "color": "#e0186a"
+    }
+   ],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "mic",
+   "name": "Boom Mic",
+   "nameVi": "Micro cần",
+   "screw": false,
+   "after": [],
+   "strict": false,
+   "out": [
+    -0.5,
+    0,
+    0.866
+   ],
+   "outGiven": true,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    0,
+    5.3,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -1.09,
+     -3.75,
+     8.7389
+    ],
+    "max": [
+     6.4219,
+     -1.65,
+     13.05
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "mic.dirt1",
+    "mic.dirt2"
+   ],
+   "breaks": "Loose mic connector",
+   "breaksVi": "Lỏng chân cắm mic",
+   "faultGames": [
+    "traces"
+   ],
+   "faultHints": [
+    "traces"
+   ],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "mic.m0",
+     "color": "#aeb6c2",
+     "rough": 0.3,
+     "metal": 0.85
+    },
+    {
+     "slot": 1,
+     "name": "mic.m1",
+     "color": "#e8343f",
+     "rough": 0.3,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "mic.m2",
+     "color": "#d3d2e2",
+     "rough": 0.5,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "mic.m3",
+     "color": "#ff3d8b",
+     "rough": 0.88,
+     "metal": 0
+    },
+    {
+     "slot": 4,
+     "name": "mic.m4",
+     "color": "#e27bb4",
+     "rough": 0.3,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [
+    {
+     "node": "mic.glow0",
+     "color": "#ff3344"
+    }
+   ],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "coverL",
+   "name": "Left Ear Cover",
+   "nameVi": "Nắp tai trái",
+   "screw": false,
+   "after": [
+    "cL0",
+    "cL1"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    8.3,
+    1.2000000000000002,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -4.44,
+     -1.006,
+     -4.44
+    ],
+    "max": [
+     4.44,
+     1.86,
+     4.44
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "coverL.dirt0",
+    "coverL.dirt1"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": true,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "coverL.m0",
+     "color": "#f4eef3",
+     "rough": 0.45,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "coverL.m1",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "coverL.m2",
+     "color": "#f0a8cb",
+     "rough": 0.3,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "coverL.m3",
+     "color": "#ffffff",
+     "rough": 0.6,
+     "metal": 0,
+     "opacity": 1,
+     "map": true
+    },
+    {
+     "slot": 4,
+     "name": "coverL.m4",
+     "color": "#3a2a44",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [
+    {
+     "node": "coverL.glow2",
+     "color": "#e0186a"
+    }
+   ],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "drvL",
+   "name": "Speaker Driver",
+   "nameVi": "Củ loa",
+   "screw": false,
+   "after": [
+    "coverL",
+    "board"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    8.3,
+    3.06,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -2.75,
+     -1.37,
+     -2.75
+    ],
+    "max": [
+     2.75,
+     0,
+     2.75
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "drvL.dirt0"
+   ],
+   "breaks": "Blown speaker driver",
+   "breaksVi": "Cháy củ loa",
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "drvL.m0",
+     "color": "#2b2b2e",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "drvL.m1",
+     "color": "#2c2826",
+     "rough": 0.9,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "drvL.m2",
+     "color": "#1d1b1a",
+     "rough": 0.5,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "drvL.m3",
+     "color": "#9ea3a9",
+     "rough": 0.35,
+     "metal": 0.85
+    },
+    {
+     "slot": 4,
+     "name": "drvL.m4",
+     "color": "#6f6480",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 5,
+     "name": "drvL.m5",
+     "color": "#ffffff",
+     "rough": 0.6,
+     "metal": 0,
+     "opacity": 1,
+     "map": true
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cushL",
+   "name": "Ear Cushion",
+   "nameVi": "Đệm tai",
+   "screw": false,
+   "after": [],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": true,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    8.3,
+    5.3,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -4.46,
+     -1.9,
+     -4.46
+    ],
+    "max": [
+     4.46,
+     0,
+     4.46
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cushL.dirt0"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cushL.m0",
+     "color": "#f2b3d3",
+     "rough": 0.75,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "cushL.m1",
+     "color": "#d3d2e2",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "cushL.m2",
+     "color": "#d3d2e2",
+     "rough": 0.85,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": true,
+    "grime": false
+   }
+  },
+  {
+   "id": "cupL",
+   "name": "Left Ear Cup",
+   "nameVi": "Chụp tai trái",
+   "screw": false,
+   "after": [
+    "cushL",
+    "coverL",
+    "drvL",
+    "y0",
+    "board",
+    "cable",
+    "mic"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": true,
+   "dist": 4,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    8.3,
+    3.4,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -4.7,
+     -2.2,
+     -4.426
+    ],
+    "max": [
+     4.7,
+     0,
+     4.4299
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cupL.dirt0",
+    "cupL.dirt1",
+    "cupL.dirt2",
+    "cupL.dirt3"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cupL.m0",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "cupL.m1",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "cupL.m2",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "cupL.m3",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 4,
+     "name": "cupL.m4",
+     "color": "#3a2a44",
+     "rough": 0.7,
+     "metal": 0
+    },
+    {
+     "slot": 5,
+     "name": "cupL.m5",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 6,
+     "name": "cupL.m6",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 7,
+     "name": "cupL.m7",
+     "color": "#6f6480",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 8,
+     "name": "cupL.m8",
+     "color": "#3a2a44",
+     "rough": 0.5,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": true,
+    "grime": true
+   }
+  },
+  {
+   "id": "coverR",
+   "name": "Right Ear Cover",
+   "nameVi": "Nắp tai phải",
+   "screw": false,
+   "after": [
+    "cR0",
+    "cR1"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -8.3,
+    1.2000000000000002,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -4.44,
+     -1.006,
+     -4.44
+    ],
+    "max": [
+     4.44,
+     1.86,
+     4.44
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "coverR.dirt0",
+    "coverR.dirt1"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "coverR.m0",
+     "color": "#f4eef3",
+     "rough": 0.45,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "coverR.m1",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "coverR.m2",
+     "color": "#f0a8cb",
+     "rough": 0.3,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "coverR.m3",
+     "color": "#ffffff",
+     "rough": 0.6,
+     "metal": 0,
+     "opacity": 1,
+     "map": true
+    },
+    {
+     "slot": 4,
+     "name": "coverR.m4",
+     "color": "#3a2a44",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [
+    {
+     "node": "coverR.glow2",
+     "color": "#e0186a"
+    }
+   ],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cushR",
+   "name": "Ear Cushion",
+   "nameVi": "Đệm tai",
+   "screw": false,
+   "after": [],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": true,
+   "dist": 3,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -8.3,
+    5.3,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -4.46,
+     -1.9,
+     -4.46
+    ],
+    "max": [
+     4.46,
+     0,
+     4.46
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cushR.dirt0"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cushR.m0",
+     "color": "#f2b3d3",
+     "rough": 0.75,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "cushR.m1",
+     "color": "#d3d2e2",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "cushR.m2",
+     "color": "#d3d2e2",
+     "rough": 0.85,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cupR",
+   "name": "Right Ear Cup",
+   "nameVi": "Chụp tai phải",
+   "screw": false,
+   "after": [
+    "cushR",
+    "coverR",
+    "y1"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": true,
+   "dist": 4,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -8.3,
+    3.4,
+    5
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -4.7,
+     -2.2,
+     -4.43
+    ],
+    "max": [
+     4.7,
+     0,
+     4.43
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cupR.dirt0",
+    "cupR.dirt1"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cupR.m0",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "cupR.m1",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "cupR.m2",
+     "color": "#3a2a44",
+     "rough": 0.7,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "cupR.m3",
+     "color": "#2b2b2e",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 4,
+     "name": "cupR.m4",
+     "color": "#2c2826",
+     "rough": 0.9,
+     "metal": 0
+    },
+    {
+     "slot": 5,
+     "name": "cupR.m5",
+     "color": "#1d1b1a",
+     "rough": 0.5,
+     "metal": 0
+    },
+    {
+     "slot": 6,
+     "name": "cupR.m6",
+     "color": "#9ea3a9",
+     "rough": 0.35,
+     "metal": 0.85
+    },
+    {
+     "slot": 7,
+     "name": "cupR.m7",
+     "color": "#ffffff",
+     "rough": 0.6,
+     "metal": 0,
+     "opacity": 1,
+     "map": true
+    },
+    {
+     "slot": 8,
+     "name": "cupR.m8",
+     "color": "#e27bb4",
+     "rough": 0.32,
+     "metal": 0
+    },
+    {
+     "slot": 9,
+     "name": "cupR.m9",
+     "color": "#6f6480",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [
+    "drvR"
+   ],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "board",
+   "name": "Audio Board",
+   "nameVi": "Bo âm thanh",
+   "screw": false,
+   "after": [
+    "coverL",
+    "cable"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.8533,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    8.3,
+    2.3,
+    7.1
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -2.2,
+     -0.5211,
+     -0.95
+    ],
+    "max": [
+     2.2,
+     0,
+     0.95
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "board.dirt0"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [
+    "solder",
+    "traces"
+   ],
+   "faultHints": [
+    "solder",
+    "traces"
+   ],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "board.m0",
+     "color": "#ffffff",
+     "rough": 0.6,
+     "metal": 0,
+     "map": true
+    },
+    {
+     "slot": 1,
+     "name": "board.m1",
+     "color": "#2f2f2f",
+     "rough": 0.4,
+     "metal": 0.2
+    },
+    {
+     "slot": 2,
+     "name": "board.m2",
+     "color": "#c4c9d0",
+     "rough": 0.3,
+     "metal": 0.85
+    },
+    {
+     "slot": 3,
+     "name": "board.m3",
+     "color": "#f2eadf",
+     "rough": 0.45,
+     "metal": 0
+    },
+    {
+     "slot": 4,
+     "name": "board.m4",
+     "color": "#1d1f22",
+     "rough": 0.4,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cable",
+   "name": "Headset Cable",
+   "nameVi": "Dây tai nghe",
+   "screw": false,
+   "after": [
+    "coverL",
+    "mic"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "outGiven": true,
+   "dist": 4,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    0,
+    5.3,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -3,
+     -3.8765,
+     7.225
+    ],
+    "max": [
+     10.7879,
+     0.0362,
+     14.3049
+    ]
+   },
+   "dirt": true,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cable.dirt0"
+   ],
+   "breaks": "Frayed cable wires",
+   "breaksVi": "Sờn lõi dây cáp",
+   "faultGames": [
+    "traces"
+   ],
+   "faultHints": [
+    "traces"
+   ],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cable.m0",
+     "color": "#eec3d9",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "cable.m1",
+     "color": "#aeb6c2",
+     "rough": 0.3,
+     "metal": 0.85
+    },
+    {
+     "slot": 2,
+     "name": "cable.m2",
+     "color": "#d3d2e2",
+     "rough": 0.6,
+     "metal": 0
+    },
+    {
+     "slot": 3,
+     "name": "cable.m3",
+     "color": "#f2eadf",
+     "rough": 0.45,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": true,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "band",
+   "name": "Headband",
+   "nameVi": "Vòng đội đầu",
+   "screw": false,
+   "after": [
+    "earL",
+    "earR",
+    "cupL",
+    "cupR"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 5.1532,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    0,
+    5.3,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    3.141592653589793
+   ],
+   "quat": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "scale": 1,
+   "box": {
+    "min": [
+     -13.6,
+     -3.812,
+     -8.6783
+    ],
+    "max": [
+     13.6,
+     -1.2,
+     5.8
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "band.dirt0",
+    "band.dirt1",
+    "band.dirt2",
+    "band.dirt3",
+    "band.dirt4"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 0,
+   "outSeconds": 0.35,
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "band.m0",
+     "color": "#e27bb4",
+     "rough": 0.3,
+     "metal": 0
+    },
+    {
+     "slot": 1,
+     "name": "band.m1",
+     "color": "#f4eef3",
+     "rough": 0.85,
+     "metal": 0
+    },
+    {
+     "slot": 2,
+     "name": "band.m2",
+     "color": "#ffffff",
+     "rough": 0.6,
+     "metal": 0,
+     "opacity": 1,
+     "map": true
+    },
+    {
+     "slot": 3,
+     "name": "band.m3",
+     "color": "#aeb6c2",
+     "rough": 0.32,
+     "metal": 0.85
+    },
+    {
+     "slot": 4,
+     "name": "band.m4",
+     "color": "#c9ced6",
+     "rough": 0.25,
+     "metal": 0.85
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cL0",
+   "name": "Screw",
+   "nameVi": "Ốc vít",
+   "screw": true,
+   "holds": "coverL",
+   "screwLook": {
+    "color": "#d72b8a",
+    "head": "button",
+    "painted": true,
+    "size": 1.08
+   },
+   "after": [
+    "cushL"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.239,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    11.75,
+    3.4,
+    5
+   ],
+   "rot": [
+    -3.141592653589793,
+    1.4997597826618576e-32,
+    -3.141592653589793
+   ],
+   "quat": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "scale": 2.7642,
+   "box": {
+    "min": [
+     -0.2673,
+     -0.324,
+     -0.27
+    ],
+    "max": [
+     0.2673,
+     0.1575,
+     0.27
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cL0.dirt0",
+    "cL0.dirt1",
+    "cL0.dirt2"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 3,
+   "outSeconds": 0.55,
+   "headTop": [
+    11.75,
+    3.8354,
+    5
+   ],
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cL0.m0",
+     "color": "#d72b8a",
+     "rough": 0.38,
+     "metal": 0.25
+    },
+    {
+     "slot": 1,
+     "name": "cL0.m1",
+     "color": "#1f2124",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cL1",
+   "name": "Screw",
+   "nameVi": "Ốc vít",
+   "screw": true,
+   "holds": "coverL",
+   "screwLook": {
+    "color": "#d72b8a",
+    "head": "button",
+    "painted": true,
+    "size": 1.08
+   },
+   "after": [
+    "cushL"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.239,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    4.8500000000000005,
+    3.4,
+    5
+   ],
+   "rot": [
+    -3.141592653589793,
+    1.4997597826618576e-32,
+    -3.141592653589793
+   ],
+   "quat": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "scale": 2.7642,
+   "box": {
+    "min": [
+     -0.2673,
+     -0.324,
+     -0.27
+    ],
+    "max": [
+     0.2673,
+     0.1575,
+     0.27
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cL1.dirt0",
+    "cL1.dirt1",
+    "cL1.dirt2"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 3,
+   "outSeconds": 0.55,
+   "headTop": [
+    4.85,
+    3.8354,
+    5
+   ],
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cL1.m0",
+     "color": "#d72b8a",
+     "rough": 0.38,
+     "metal": 0.25
+    },
+    {
+     "slot": 1,
+     "name": "cL1.m1",
+     "color": "#1f2124",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cR0",
+   "name": "Screw",
+   "nameVi": "Ốc vít",
+   "screw": true,
+   "holds": "coverR",
+   "screwLook": {
+    "color": "#d72b8a",
+    "head": "button",
+    "painted": true,
+    "size": 1.08
+   },
+   "after": [
+    "cushR"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.239,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -4.8500000000000005,
+    3.4,
+    5
+   ],
+   "rot": [
+    -3.141592653589793,
+    1.4997597826618576e-32,
+    -3.141592653589793
+   ],
+   "quat": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "scale": 2.7642,
+   "box": {
+    "min": [
+     -0.2673,
+     -0.324,
+     -0.27
+    ],
+    "max": [
+     0.2673,
+     0.1575,
+     0.27
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cR0.dirt0",
+    "cR0.dirt1",
+    "cR0.dirt2"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 3,
+   "outSeconds": 0.55,
+   "headTop": [
+    -4.85,
+    3.8354,
+    5
+   ],
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cR0.m0",
+     "color": "#d72b8a",
+     "rough": 0.38,
+     "metal": 0.25
+    },
+    {
+     "slot": 1,
+     "name": "cR0.m1",
+     "color": "#1f2124",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "cR1",
+   "name": "Screw",
+   "nameVi": "Ốc vít",
+   "screw": true,
+   "holds": "coverR",
+   "screwLook": {
+    "color": "#d72b8a",
+    "head": "button",
+    "painted": true,
+    "size": 1.08
+   },
+   "after": [
+    "cushR"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.239,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -11.75,
+    3.4,
+    5
+   ],
+   "rot": [
+    -3.141592653589793,
+    1.4997597826618576e-32,
+    -3.141592653589793
+   ],
+   "quat": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "scale": 2.7642,
+   "box": {
+    "min": [
+     -0.2673,
+     -0.324,
+     -0.27
+    ],
+    "max": [
+     0.2673,
+     0.1575,
+     0.27
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "cR1.dirt0",
+    "cR1.dirt1",
+    "cR1.dirt2"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 3,
+   "outSeconds": 0.55,
+   "headTop": [
+    -11.75,
+    3.8354,
+    5
+   ],
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "cR1.m0",
+     "color": "#d72b8a",
+     "rough": 0.38,
+     "metal": 0.25
+    },
+    {
+     "slot": 1,
+     "name": "cR1.m1",
+     "color": "#1f2124",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "y0",
+   "name": "Screw",
+   "nameVi": "Ốc vít",
+   "screw": true,
+   "holds": "cupL",
+   "screwLook": {
+    "color": "#e861a6",
+    "head": "button",
+    "painted": true,
+    "size": 1.08
+   },
+   "after": [
+    "cushL"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.239,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    8.3,
+    3.4,
+    1.5499999999999998
+   ],
+   "rot": [
+    -3.141592653589793,
+    1.4997597826618576e-32,
+    -3.141592653589793
+   ],
+   "quat": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "scale": 2.7642,
+   "box": {
+    "min": [
+     -0.2673,
+     -0.324,
+     -0.27
+    ],
+    "max": [
+     0.2673,
+     0.1575,
+     0.27
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "y0.dirt0",
+    "y0.dirt1",
+    "y0.dirt2"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 3,
+   "outSeconds": 0.55,
+   "headTop": [
+    8.3,
+    3.8354,
+    1.55
+   ],
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "y0.m0",
+     "color": "#e861a6",
+     "rough": 0.38,
+     "metal": 0.25
+    },
+    {
+     "slot": 1,
+     "name": "y0.m1",
+     "color": "#1f2124",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  },
+  {
+   "id": "y1",
+   "name": "Screw",
+   "nameVi": "Ốc vít",
+   "screw": true,
+   "holds": "cupR",
+   "screwLook": {
+    "color": "#e861a6",
+    "head": "button",
+    "painted": true,
+    "size": 1.08
+   },
+   "after": [
+    "cushR"
+   ],
+   "strict": false,
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "outGiven": false,
+   "dist": 2.239,
+   "twist": false,
+   "faceToFit": false,
+   "pos": [
+    -8.3,
+    3.4,
+    1.5499999999999998
+   ],
+   "rot": [
+    -3.141592653589793,
+    1.4997597826618576e-32,
+    -3.141592653589793
+   ],
+   "quat": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "scale": 2.7642,
+   "box": {
+    "min": [
+     -0.2673,
+     -0.324,
+     -0.27
+    ],
+    "max": [
+     0.2673,
+     0.1575,
+     0.27
+    ]
+   },
+   "dirt": false,
+   "dirtInside": false,
+   "dirtSides": false,
+   "dirtNodes": [
+    "y1.dirt0",
+    "y1.dirt1",
+    "y1.dirt2"
+   ],
+   "breaks": null,
+   "breaksVi": null,
+   "faultGames": [],
+   "faultHints": [],
+   "turns": 3,
+   "outSeconds": 0.55,
+   "headTop": [
+    -8.3,
+    3.8354,
+    1.55
+   ],
+   "housing": false,
+   "mats": [
+    {
+     "slot": 0,
+     "name": "y1.m0",
+     "color": "#e861a6",
+     "rough": 0.38,
+     "metal": 0.25
+    },
+    {
+     "slot": 1,
+     "name": "y1.m1",
+     "color": "#1f2124",
+     "rough": 0.6,
+     "metal": 0
+    }
+   ],
+   "merged": [],
+   "glow": [],
+   "spin": [],
+   "job": {
+    "broken": false,
+    "dirty": false,
+    "grime": false
+   }
+  }
+ ],
+ "glbHash": "sha256:35c3491ab4f60d391b16c57c854cd3ac3dfa80b4e8c3d9654ea0a3766ea62457",
+ "game": {
+  "job": 45,
+  "key": "kittyheadset",
+  "tasks": {
+   "d": 0.7485714285714286,
+   "dirty": 2,
+   "grime": 1,
+   "broken": 2,
+   "paint": false,
+   "sticker": true,
+   "wires": {
+    "count": 5,
+    "time": 19,
+    "mode": "symbol"
+   }
+  },
+  "mistakeLimit": 6,
+  "radius": 19.0003,
+  "innerOffset": [
+   0,
+   -2.7651,
+   -1.2879
+  ],
+  "devicePos": [
+   0,
+   5.72,
+   2.2864
+  ],
+  "deviceScale": 0.254,
+  "viewport": [
+   475,
+   844
+  ],
+  "startQuat": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "paintMain": null,
+  "stickerScale": 1,
+  "repairs": [
+   {
+    "id": "earL",
+    "game": "rotate",
+    "tier": 2,
+    "slot": 0,
+    "gameVi": "Xoay mạch",
+    "tierVi": "Khó",
+    "fault": "Dead ear lights",
+    "faultVi": "Dead ear lights"
+   },
+   {
+    "id": "cable",
+    "game": "traces",
+    "tier": 2,
+    "slot": 1,
+    "gameVi": "Nối mạch",
+    "tierVi": "Khó",
+    "fault": "Frayed cable wires",
+    "faultVi": "Frayed cable wires"
+   }
+  ],
+  "paint": [],
+  "sticker": [
+   {
+    "part": "coverL",
+    "face": "-y"
+   }
+  ],
+  "paints": [
+   {
+    "color": "#e5484d",
+    "nameEn": "cherry red",
+    "nameVi": "đỏ anh đào"
+   },
+   {
+    "color": "#3b82f6",
+    "nameEn": "sky blue",
+    "nameVi": "xanh da trời"
+   },
+   {
+    "color": "#f5c518",
+    "nameEn": "sunny yellow",
+    "nameVi": "vàng nắng"
+   },
+   {
+    "color": "#30a46c",
+    "nameEn": "mint green",
+    "nameVi": "xanh bạc hà"
+   },
+   {
+    "color": "#8e4ec6",
+    "nameEn": "grape purple",
+    "nameVi": "tím nho"
+   },
+   {
+    "color": "#f97316",
+    "nameEn": "tangerine",
+    "nameVi": "cam quýt"
+   },
+   {
+    "color": "#f4a6c6",
+    "nameEn": "bubblegum pink",
+    "nameVi": "hồng kẹo"
+   },
+   {
+    "color": "#2b2d33",
+    "nameEn": "midnight black",
+    "nameVi": "đen huyền"
+   },
+   {
+    "color": "#f4f1ea",
+    "nameEn": "milk white",
+    "nameVi": "trắng sữa"
+   }
+  ],
+  "parts": [
+   {
+    "id": "earL",
+    "screw": false,
+    "out": [
+     0.3824,
+     0,
+     -0.924
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": true,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "earR",
+    "screw": false,
+    "out": [
+     -0.3824,
+     0,
+     -0.924
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "mic",
+    "screw": false,
+    "out": [
+     -0.5,
+     0,
+     0.866
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "coverL",
+    "screw": false,
+    "out": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "drvL",
+    "screw": false,
+    "out": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cushL",
+    "screw": false,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": "dust",
+    "dirtDef": null
+   },
+   {
+    "id": "cupL",
+    "screw": false,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 4,
+    "scale": 1,
+    "broken": false,
+    "dirt": "grime",
+    "dirtDef": null
+   },
+   {
+    "id": "coverR",
+    "screw": false,
+    "out": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cushR",
+    "screw": false,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 3,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cupR",
+    "screw": false,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 4,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "board",
+    "screw": false,
+    "out": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 2.8533,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cable",
+    "screw": false,
+    "out": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 4,
+    "scale": 1,
+    "broken": true,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "band",
+    "screw": false,
+    "out": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 5.1532,
+    "scale": 1,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cL0",
+    "screw": true,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 2.239,
+    "scale": 2.7642,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cL1",
+    "screw": true,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 2.239,
+    "scale": 2.7642,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cR0",
+    "screw": true,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 2.239,
+    "scale": 2.7642,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "cR1",
+    "screw": true,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 2.239,
+    "scale": 2.7642,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "y0",
+    "screw": true,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 2.239,
+    "scale": 2.7642,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   },
+   {
+    "id": "y1",
+    "screw": true,
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "dist": 2.239,
+    "scale": 2.7642,
+    "broken": false,
+    "dirt": null,
+    "dirtDef": null
+   }
+  ]
+ }
+}

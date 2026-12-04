@@ -1,0 +1,720 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.15f1 (c1aa84e375f6) revision 12692100'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dat Admin" at "2026-12-04T08:26:53.5508405Z"
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 32549 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-04T08:26:53Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 8940, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              2899726e43c6468a8ac4f9c2f7440716
+  Correlation Id:          5bb18ce24ba181e4ec59564ca643f1ab
+  External correlation Id: 1128256158014054896
+  Machine Id:              L65TcmaXL7oZm5TXB7OqIF28Wdc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Dat Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dat Admin-notifications" at "2026-12-04T08:26:53.6028394Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18967725902478-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
+-executeMethod
+UvProbe.Run
+-logFile
+C:/My Disk/Unity Projects/CozyRepairMissing/_work/uv.log
+Successfully changed project path to: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
+C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [22552]  Target information:
+
+Player connection [22552]  * "[IP] 192.168.1.58 [Port] 55505 [Flags] 2 [Guid] 502028435 [EditorId] 502028435 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-C0RB9P9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22552] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [22552] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-16280" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.15f1 (c1aa84e375f6)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 (ID=0x2584)
+    Vendor:   NVIDIA
+    VRAM:     6002 MB
+    Driver:   32.0.15.9174
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56280
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Registered in 0.004221 seconds.
+- Loaded All Assemblies, in  0.398 seconds
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.386 seconds
+Domain Reload Profiling: 781ms
+	BeginReloadAssembly (145ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (160ms)
+		LoadAssemblies (115ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (157ms)
+			TypeCache.Refresh (155ms)
+				TypeCache.ScanAssembly (143ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (386ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (354ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (65ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (74ms)
+			ProcessInitializeOnLoadAttributes (127ms)
+			ProcessInitializeOnLoadMethodAttributes (84ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 8 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.nuget.newtonsoft-json@3.2.1 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.nuget.newtonsoft-json@74deb55db2a0)
+  Built-in packages:
+    com.unity.modules.physics@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.imgui@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.audio@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.androidjni@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.androidjni)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 35.6663ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
+DisplayProgressbar: Compiling Scripts
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
+ExitCode: 4 Duration: 0s70ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+*** Tundra requires additional run (0.04 seconds), 0 items updated, 162 evaluated
+ExitCode: 0 Duration: 0s209ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
+ExitCode: 0 Duration: 1s241ms
+Finished compiling graph: 165 nodes, 592 flattened edges (582 ToBuild, 4 ToUse), maximum node priority 18
+[155/162    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp
+[159/162    1s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[160/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[161/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.22 seconds), 4 items updated, 162 evaluated
+AssetDatabase: script compilation time: 1.846851s
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.573 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.403 seconds
+Domain Reload Profiling: 974ms
+	BeginReloadAssembly (323ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (23ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (150ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (181ms)
+		LoadAssemblies (250ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (23ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (12ms)
+			BuildScriptInfoCaches (1ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (403ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (287ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (37ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (100ms)
+			ProcessInitializeOnLoadAttributes (100ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ccd885d6a2cd094409e4b9d23d77489c): Total: 2.979 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=490 ms
+		Asset DB Callback time: managed=53 ms, native=6 ms
+		Scripting: domain reloads=1, domain reload time=573 ms, compile time=1849 ms, other=5 ms
+		Project Asset Count: scripts=103, non-scripts=1094
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 6.521ms
+	ApplyChangesToAssetFolders: 0.320ms
+	Scan: 27.935ms
+	OnSourceAssetsModified: 1.153ms
+	CategorizeAssetsWithTransientArtifact: 0.717ms
+	ProcessAssetsWithTransientArtifactChanges: 1.076ms
+	CategorizeAssets: 5.671ms
+	ImportOutOfDateAssets: 404.633ms (-1444.567ms without children)
+		CompileScripts: 1848.583ms
+		ReloadNativeAssets: 0.000ms
+		UnloadImportedAssets: 0.296ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.093ms
+		InitializingProgressBar: 0.000ms
+		OnDemandSchedulerStart: 0.227ms
+	PostProcessAllAssets: 53.908ms
+	Hotreload: 0.751ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.001ms
+	UnloadStreamsBegin: 1.139ms
+	PersistCurrentRevisions: 0.037ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 0.001ms
+	Untracked: 2475.450ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 1.488ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Cozy Repair Core
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 34 unused Assets / (506.8 KB). Loaded Objects now: 670.
+Memory consumption went from 92.4 MB to 91.9 MB.
+Total: 3.987500 ms (FindLiveObjects: 0.034800 ms CreateObjectMapping: 0.005400 ms MarkObjects: 3.781700 ms  DeleteObjects: 0.164800 ms)
+
+UVPROBE Assets/Original/Mesh/Cube.asset Cube v465 uv0 x[0.13,0.88] y[0.00,1.00] first (0.418, 0.689) uv1 x[0.00,0.77] y[0.00,1.00] first (0.013, 0.692) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_0_0.asset Mesh_0 v968 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.01,0.98] y[0.01,0.99] first (0.980, 0.755) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_0_1.asset Mesh_0 v4 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.04,0.45] y[0.01,0.42] first (0.452, 0.008) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_0_2.asset Mesh_0 v714 uv0 x[0.00,1.00] y[0.08,1.00] first (0.016, 1.000) Position:Float32x3 Normal:Float32x3 Color:Float32x4 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_1_0.asset Mesh_1 v230 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.78] y[0.01,0.78] first (0.728, 0.697) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_1_1.asset Mesh_1 v4 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_1_2.asset Mesh_1 v455 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_2_0.asset Mesh_2 v232 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.03,0.83] y[0.01,0.89] first (0.370, 0.892) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_2_1.asset Mesh_2 v787 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.00,0.73] y[0.00,0.77] first (0.026, 0.196) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_2_2.asset Mesh_2 v260 uv0 x[0.00,1.00] y[0.00,0.50] first (0.000, 0.500) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_2_3.asset Mesh_2 v32 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.00,0.20] y[0.00,0.32] first (0.198, 0.005) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_3_0.asset Mesh_3 v30 uv0 x[0.00,1.00] y[0.00,1.00] first (0.500, 0.500) uv1 x[0.59,0.62] y[0.74,0.77] first (0.607, 0.754) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_3_1.asset Mesh_3 v4 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_3_2.asset Mesh_3 v32 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.08,0.17] y[0.00,0.32] first (0.097, 0.005) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_4_0.asset Mesh_4 v327 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.11,0.81] y[0.23,0.95] first (0.201, 0.296) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_4_1.asset Mesh_4 v4 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_5_0.asset Mesh_5 v392 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.02,0.75] y[0.05,0.72] first (0.606, 0.649) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_5_1.asset Mesh_5 v822 uv0 x[0.00,1.00] y[0.00,1.00] first (0.025, 1.000) uv1 x[0.06,1.00] y[0.00,0.97] first (0.881, 0.397) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_6_0.asset Mesh_6 v283 uv0 x[0.00,1.00] y[0.00,1.00] first (0.028, 0.000) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_6_1.asset Mesh_6 v827 uv0 x[0.00,1.00] y[-0.01,1.02] first (1.000, 0.500) uv1 x[0.02,0.98] y[0.25,0.98] first (0.082, 0.965) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_7_0.asset Mesh_7 v100 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.86] y[0.03,0.86] first (0.765, 0.669) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_7_1.asset Mesh_7 v211 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.01,0.93] y[0.25,0.92] first (0.518, 0.722) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_8_0.asset Mesh_8 v34 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.57,0.75] y[0.01,0.74] first (0.746, 0.303) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_8_1.asset Mesh_8 v212 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.97] y[0.26,0.97] first (0.913, 0.678) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_9_0.asset Mesh_9 v4 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_9_1.asset Mesh_9 v208 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.95] y[0.25,0.95] first (0.474, 0.797) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_10_0.asset Mesh_10 v670 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.88] y[0.01,0.91] first (0.813, 0.110) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_10_1.asset Mesh_10 v214 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.02,0.92] y[0.25,0.92] first (0.166, 0.886) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_11_0.asset Mesh_11 v1760 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.78] y[0.01,0.90] first (0.038, 0.007) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_11_1.asset Mesh_11 v314 uv0 x[0.24,0.77] y[-0.30,1.29] first (0.320, -0.272) uv1 x[0.05,0.78] y[0.33,0.98] first (0.186, 0.555) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_12_0.asset Mesh_12 v1844 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.01,0.98] y[0.01,0.97] first (0.471, 0.833) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_13.asset Mesh_13 v1966 uv0 x[-2.04,5.66] y[-4.68,0.05] first (0.384, -0.775) uv1 x[0.03,0.85] y[0.01,0.86] first (0.732, 0.138) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_14_0.asset Mesh_14 v952 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.96] y[0.01,0.97] first (0.672, 0.929) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_15_0.asset Mesh_15 v444 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 0.000) uv1 x[0.01,0.97] y[0.01,0.97] first (0.914, 0.259) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+UVPROBE Assets/Original/Mesh/Mesh_16_0.asset Mesh_16 v2736 uv0 x[0.00,1.00] y[0.00,1.00] first (0.000, 1.000) uv1 x[0.01,0.77] y[0.01,0.99] first (0.207, 0.994) Position:Float32x3 Normal:Float32x3 TexCoord0:Float32x2 TexCoord1:Float32x2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UvProbe:Run () (at Assets/Editor/UvProbe.cs:16)
+
+(Filename: Assets/Editor/UvProbe.cs Line: 16)
+
+Curl error 42: Callback aborted
+Request timed out while processing request "https://public-cdn.cloud.unity3d.com/config/production", HTTP error code 0
+.[UnityConnect] Request timed out.
+Killing ADB server in 2.0872989 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Dat Admin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Dat Admin channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+abort_threads: Failed aborting id: 00000000000061A0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000064E0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000061A0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000064E0, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3604
+[usbmuxd] Stop listen thread
+[usbmuxd] Listen thread exiting
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796372823932,"processId":16280,"allocatedMemory":11116065,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":67585},{"Thread":4230384},{"Manager":31933},{"VertexData":8},{"Geometry":816},{"Texture":160},{"Shader":79381},{"Material":24},{"GfxDevice":55873},{"Animation":392},{"Audio":3040},{"FreeType":8},{"FontEngine":736},{"Physics":2090},{"Physics2D":16},{"Serialization":592},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"ScriptingNativeRuntime":155060},{"BaseObject":1620336},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":1016},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":11770},{"DynamicArray":83414},{"HashMap":69571},{"Utility":2660278},{"Curl":1712},{"PoolAlloc":2056},{"AI":80},{"TypeTree":16093},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":7344},{"WebRequest":845},{"VR":47994},{"SceneManager":504},{"Video":64},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":560},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":96},{"EditorUtility":87423},{"VersionControl":4},{"Undo":947},{"AssetDatabase":1322560},{"EditorGi":328},{"UnityConnect":29208},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":268},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2920},{"Licensing":776},{"AssetReference":32},{"IPCStream":32}]}

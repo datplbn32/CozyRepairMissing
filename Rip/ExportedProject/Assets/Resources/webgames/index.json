@@ -1,0 +1,38 @@
+{
+ "format": "unscrewed.webgames/1",
+ "serial": 1793787024,
+ "games": [
+  {
+   "key": "traces",
+   "version": 2,
+   "zip": "minigame_traces_v2.zip",
+   "sha256": "506a090f47e5cfa66c264fc42dda6c9acb94c36d76c45ad8364e60315dbb364a",
+   "size": 104719,
+   "puzzles": {
+    "version": 1,
+    "file": "minigame_traces_puzzles_v1.json",
+    "sha256": "66cf6e76a90e8cff7c1ef709d75e1f60b6a895019d0516b3b9b186c1f977d266",
+    "size": 4765
+   },
+   "nameVi": "Nối mạch",
+   "nameEn": "Wire the board",
+   "fallback": "traces"
+  },
+  {
+   "key": "wirecut",
+   "version": 2,
+   "zip": "minigame_wirecut_v2.zip",
+   "sha256": "efbcda5f8aaf1d25497e45fca92c74db22b9604b0596e79a551800f03c71a2d4",
+   "size": 103926,
+   "puzzles": {
+    "version": 1,
+    "file": "minigame_wirecut_puzzles_v1.json",
+    "sha256": "210abb02dfe35324f7838fe69068c305f8ceb7cd32f809107092835163b0af2e",
+    "size": 2975
+   },
+   "nameVi": "Cắt dây",
+   "nameEn": "Cut the wires",
+   "fallback": "tape"
+  }
+ ]
+}

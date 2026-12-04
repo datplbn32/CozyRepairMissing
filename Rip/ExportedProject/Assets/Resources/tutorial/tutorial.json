@@ -1,0 +1,148 @@
+{
+ "stageK": 3,
+ "hand": {
+  "x": -55.867,
+  "y": 10,
+  "w": 111.734,
+  "h": 72
+ },
+ "handBox": {
+  "x": -45.867,
+  "y": 20,
+  "w": 91.734,
+  "h": 52
+ },
+ "ripple": {
+  "x": -38.008,
+  "y": -38,
+  "w": 82,
+  "h": 82
+ },
+ "fx": {
+  "x": -0.008,
+  "y": 0,
+  "w": 0,
+  "h": 0
+ },
+ "say": {
+  "x": -79.156,
+  "y": 94,
+  "w": 158.297,
+  "h": 45
+ },
+ "sayShot": {
+  "pad": 20,
+  "w": 198.297,
+  "h": 85
+ },
+ "sayStyle": {
+  "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "fontSize": 20,
+  "lineHeight": "24px",
+  "color": "rgb(246, 234, 210)",
+  "textShadow": "none",
+  "stroke": "0px",
+  "strokeColor": "rgb(246, 234, 210)",
+  "letterSpacing": "normal",
+  "textAlign": "center",
+  "fontSizeAdjust": "0.6",
+  "padding": "9px 20px 10px",
+  "opacity": "1"
+ },
+ "capsStyle": {
+  "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "fontSize": 20,
+  "lineHeight": "24px",
+  "color": "rgb(255, 196, 107)",
+  "textShadow": "none",
+  "stroke": "0px",
+  "strokeColor": "rgb(255, 196, 107)",
+  "letterSpacing": "0.4px",
+  "textAlign": "center",
+  "fontSizeAdjust": "0.6",
+  "padding": "0px",
+  "opacity": "1"
+ },
+ "sayPadding": "9px 20px 10px",
+ "ring": {
+  "x": -56.008,
+  "y": -56,
+  "w": 112,
+  "h": 112
+ },
+ "turn": {
+  "x": -56.008,
+  "y": -56,
+  "w": 112,
+  "h": 112
+ },
+ "arrow": {
+  "x": -56.008,
+  "y": -56,
+  "w": 112,
+  "h": 112
+ },
+ "saySizes": {
+  "HOLD to unscrew": {
+   "x": 102.227,
+   "y": 394,
+   "w": 195.531,
+   "h": 45
+  },
+  "DRAG the screwdriver to a screw": {
+   "x": 58.992,
+   "y": 394,
+   "w": 282,
+   "h": 69
+  },
+  "SWIPE left to take the shell off": {
+   "x": 58.992,
+   "y": 394,
+   "w": 282,
+   "h": 69
+  },
+  "GIỮ CHUỘT vào ốc tiếp theo": {
+   "x": 58.992,
+   "y": 394,
+   "w": 282,
+   "h": 69
+  },
+  "KÉO tua vít tới lỗ để vặn ốc": {
+   "x": 58.992,
+   "y": 394,
+   "w": 282,
+   "h": 69
+  }
+ },
+ "pinchArrow": {
+  "x": -42,
+  "y": -42,
+  "w": 84,
+  "h": 84
+ },
+ "pinchSay": {
+  "x": -71.867,
+  "y": 118,
+  "w": 143.734,
+  "h": 44
+ },
+ "pinchSayShot": {
+  "pad": 20,
+  "w": 183.734,
+  "h": 84
+ },
+ "pinchSayStyle": {
+  "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "fontSize": 20,
+  "lineHeight": "24px",
+  "color": "rgb(246, 234, 210)",
+  "textShadow": "none",
+  "stroke": "1.1px",
+  "strokeColor": "rgb(246, 234, 210)",
+  "letterSpacing": "normal",
+  "textAlign": "start",
+  "fontSizeAdjust": "none",
+  "padding": "9px 20px",
+  "opacity": "1"
+ }
+}

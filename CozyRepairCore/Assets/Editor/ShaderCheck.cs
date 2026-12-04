@@ -1,0 +1,2 @@
+using UnityEditor; using UnityEditor.Rendering; using UnityEngine;
+public static class ShaderCheck { public static void Run() { AssetDatabase.Refresh(); foreach (var n in new[]{"Cozy/DirtLayer"}) { var s = Shader.Find(n); if (!s) { Debug.Log("SHADER missing " + n); continue; } foreach (var m in ShaderUtil.GetShaderMessages(s)) Debug.Log("SHADER " + m.severity + " " + m.message + " line " + m.line); Debug.Log("SHADER checked " + n + " errors " + ShaderUtil.ShaderHasError(s)); } } }

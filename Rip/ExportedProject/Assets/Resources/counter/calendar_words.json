@@ -1,0 +1,37 @@
+{
+ "w": 320,
+ "h": 224,
+ "head": 46,
+ "month": {
+  "top": 15,
+  "bottom": 32,
+  "color": "#fff6e6"
+ },
+ "day": {
+  "top": 177,
+  "bottom": 189,
+  "color": "#81705d"
+ },
+ "letters": {
+  "top": 199,
+  "bottom": 222,
+  "centres": [
+   17.5,
+   65.0,
+   112.5,
+   159.5,
+   207.0,
+   254.5,
+   301.5
+  ],
+  "ltop": 204,
+  "lbottom": 214,
+  "sunday": "#c4473a",
+  "color": "#9a8a76"
+ },
+ "ring": {
+  "r": 12.5,
+  "stroke": 2,
+  "color": "#c4473a"
+ }
+}

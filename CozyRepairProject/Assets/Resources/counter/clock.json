@@ -1,0 +1,22 @@
+{
+ "size": [
+  256,
+  100
+ ],
+ "bg": "#2f3a33",
+ "chars": "0123456789:",
+ "cell": 64,
+ "advance": 36.287109375,
+ "centre": [
+  128,
+  54
+ ],
+ "slotX": [
+  23,
+  59,
+  96,
+  132,
+  168
+ ],
+ "note": "char of slot k (0..4 of \"HH:MM\"): cell (k * chars.length + char index), drawn with its left edge at slotX[k]; cells full height (y 0..100)"
+}

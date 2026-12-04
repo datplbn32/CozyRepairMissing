@@ -1,0 +1,35 @@
+{
+ "note": "shop.ts play(): the pill (words 'Mở hộp' / 'Open the box' set by Unity: Hand font 24px, #f6ead2, no stroke), centred at the top: top = 92 px; pops in from scale .6 (transform .35s cubic-bezier(.3,1.6,.5,1), opacity .25s), out to scale .8.",
+ "pill": {
+  "x": 142.75,
+  "y": 92,
+  "w": 189.5,
+  "h": 58,
+  "text": {
+   "x": 22,
+   "y": 7,
+   "w": 145.5,
+   "h": 42
+  }
+ },
+ "shot": {
+  "x": 118.75,
+  "y": 68,
+  "w": 237.5,
+  "h": 106
+ },
+ "pad": 24,
+ "style": {
+  "font": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "size": "24px",
+  "color": "rgb(246, 234, 210)",
+  "stroke": "0px",
+  "lineHeight": "normal"
+ },
+ "padding": [
+  7,
+  22,
+  9,
+  22
+ ]
+}

@@ -1,0 +1,367 @@
+{
+  "_doc": "Each device's revive on top of its finale (Scripts/Gameplay/Level.Revive.cs explains the keys and the new beats warm, pool, glowon, jiggle, pump, hop, bloom). Kept apart from finale.json and the devices' own files. replace: true stands in for the finale.json recipe (bellclock and yellowphone: their hands, hammer, handset, dial and bells are driven by Level.Power20.cs, so the recipe's second copy of those moves is left out). heart: where the shared layer's bloom centres. float: device radii (0: none). push: how far the camera closes in (0: none).",
+  "bellclock": {"replace":true,"length":2.6,"celebrate":2.15,"heart":{"node":"bc-hammer"},"bloom":"#fff1c8","float":0.035, "beats": [
+    {"at":0,"do":"sound","sfx":"tick","k":0.5},
+    {"at":0.15,"do":"sound","sfx":"tick","k":0.45},
+    {"at":0.3,"do":"sound","sfx":"tick","k":0.45},
+    {"at":0.45,"do":"sound","sfx":"tick","k":0.5},
+    {"at":0.62,"do":"sparkle","node":"bc-hammer","color":"#ffe7a3","count":8,"spread":0.3},
+    {"at":0.6,"do":"waves","node":"bc-hammer","tex":"ring","color":"#fff4c8","count":5,"every":0.28,"size":0.14,"speed":0.05,"grow":0.9,"life":0.6,"peak":0.45},
+    {"at":0.7,"do":"waves","node":"bc-hammer","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":7,"every":0.2,"size":0.09,"speed":0.35,"life":1.3,"jitter":1.2,"sway":0.12},
+    {"at":0.6,"do":"hop","count":5,"every":0.28,"height":0.025,"dur":0.14},
+    {"at":2.15,"do":"sparkle","color":"#fff1c8","count":10,"spread":0.6}
+  ]},
+  "oldlamp": {"replace":true,"length":2.6,"celebrate":2,"heart":{"node":"ol-globe"},"bloom":"#ffd9a0","float":0, "beats": [
+    {"at":0,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.05,"do":"warm","nodes":["ol-globe","ol-inner"],"dur":1.2,"flicker":2,"halo":0.5},
+    {"at":0.05,"do":"sound","sfx":"hum","k":0.22,"pitch":0.7},
+    {"at":0.17,"do":"sound","sfx":"tick","k":0.25},
+    {"at":0.52,"do":"sound","sfx":"tick","k":0.2},
+    
+    {"at":1,"do":"waves","node":"ol-globe","tex":"glow","color":"#ffe2b0","count":4,"every":0.3,"size":0.12,"speed":0.25,"grow":0.3,"life":1,"peak":0.35},
+    {"at":1.3,"do":"glow","node":"ol-globe","color":"#ffe7b8","size":0.6,"life":1.2,"peak":0.6},
+    {"at":1.3,"do":"sparkle","node":"ol-globe","color":"#fff1c8","count":10,"spread":0.35}
+  ]},
+  "brickgame": {"length":2.6,"heart":{"part":"lcd"},"bloom":"#d8f0a8","float":0.04, "beats": [
+    {"at":1.2,"do":"sparkle","part":"lcd","color":"#e8ffb0","count":8,"spread":0.3},
+    {"at":2,"do":"waves","part":"lcd","tex":"star","color":"#fff1a8","count":4,"every":0.4,"size":0.07,"speed":0.35,"life":1,"jitter":1.2,"peak":0.8}
+  ]},
+  "yellowphone": {"replace":true,"length":3,"celebrate":2.6,"heart":{"part":"housing"},"bloom":"#ffe0c8","float":0.03, "beats": [
+    {"at":0,"do":"glow","node":"yp-light","color":"#ff3a2a","size":0.08,"life":2.6},
+    {"at":0.05,"do":"waves","part":"housing","tex":"ring","color":"#fff1c8","count":6,"every":0.14,"size":0.25,"speed":0.05,"grow":1.2,"life":0.55,"peak":0.45},
+    {"at":0.1,"do":"shake","amp":0.015,"dur":0.85,"hz":24},
+    {"at":0.45,"do":"sparkle","part":"handset","color":"#fff1c8","count":8,"spread":0.3},
+    {"at":1.35,"do":"waves","part":"housing","tex":"ring","color":"#fff1c8","count":6,"every":0.14,"size":0.25,"speed":0.05,"grow":1.2,"life":0.55,"peak":0.45},
+    {"at":1.4,"do":"shake","amp":0.015,"dur":0.85,"hz":24},
+    {"at":1.75,"do":"sparkle","part":"handset","color":"#fff1c8","count":8,"spread":0.3},
+    {"at":2.1,"do":"waves","part":"handset","tex":"heart","color":"#ff8a8a","count":3,"every":0.22,"size":0.08,"speed":0.3,"life":1.1,"jitter":1,"peak":0.85}
+  ]},
+  "instantcamera": {"length":2.8,"heart":{"part":"lensfront"},"bloom":"#fff4dc","float":0.05, "beats": [
+    {"at":0.96,"do":"sparkle","part":"lensfront","color":"#ffffff","count":12,"spread":0.35},
+    {"at":2.4,"do":"sparkle","part":"screen","color":"#ffe8b0","count":8,"spread":0.3}
+  ]},
+  "gramophone": {"heart":{"part":"bell"},"bloom":"#ffe6b0","float":0.04, "beats": [
+    {"at":0.5,"do":"waves","part":"bell","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":8,"every":0.35,"size":0.1,"speed":0.3,"life":1.6,"jitter":1.2,"sway":0.12},
+    {"at":1.6,"do":"sparkle","part":"bell","color":"#ffe7a3","count":10,"spread":0.4}
+  ]},
+  "bubblemachine": {"length":2.4,"celebrate":1.8,"heart":{"part":"frog"},"bloom":"#bfe9ff","float":0.05, "beats": [
+    {"at":0.2,"do":"jiggle","part":"frog","axis":"z","deg":6,"hz":3,"dur":1.2},
+    {"at":0.3,"do":"waves","part":"wheel","tex":"ring","color":"#cfefff","count":8,"every":0.25,"size":0.09,"speed":0.35,"grow":0.2,"life":1.4,"jitter":1.5,"peak":0.7},
+    {"at":1,"do":"sparkle","part":"wheel","color":"#ffd6f5","count":8,"spread":0.4},
+    {"at":1.6,"do":"sparkle","part":"wheel","color":"#c8f4ff","count":8,"spread":0.4}
+  ]},
+  "boombox": {"heart":{"part":"front"},"bloom":"#ffe6a0","float":0.035, "beats": [
+    {"at":0.85,"do":"pump","part":"spkL","out":-0.6,"hz":2.5,"dur":3},
+    {"at":0.85,"do":"pump","part":"spkR","out":-0.6,"hz":2.5,"dur":3},
+    {"at":0.95,"do":"glowon","part":"dial","color":"#ffd27a","strength":0.3},
+    {"at":0.9,"do":"jiggle","part":"antenna","axis":"x","deg":5,"hz":5,"dur":1.5}
+  ]},
+  "toaster2": {"length":3.3,"celebrate":1.8,"heart":{"part":"shell"},"bloom":"#ffb070","float":0.03, "beats": [
+    {"at":0.3,"do":"slide","part":"carriage","by":[0,-4,0],"dur":0.25,"back":false},
+    {"at":0.55,"do":"warm","nodes":"*","color":"#ff6a2a","dur":1.4,"flicker":0,"halo":0.3},
+    {"at":1,"do":"waves","part":"shell","anchor":[0,1,0],"tex":"wisp","color":"#fff1e0","count":6,"every":0.25,"size":0.1,"stretch":3,"speed":0.25,"life":1.2,"peak":0.3,"jitter":1},
+    {"at":2.75,"do":"slide","part":"carriage","by":[0,4,0],"dur":0.3,"back":false},
+    {"at":2.75,"do":"hop","count":1,"height":0.03,"dur":0.2},
+    {"at":2.8,"do":"sparkle","part":"shell","anchor":[0,1,0],"color":"#ffe2a8","count":12,"spread":0.5}
+  ]},
+  "gamingpc": {"heart":{"part":"frontglass"},"bloom":"#b8a0ff","float":0.03, "beats": [
+    {"at":0.5,"do":"sparkle","part":"sideglass","color":"#c8b8ff","count":10,"spread":0.5},
+    {"at":1.6,"do":"sparkle","part":"sideglass","color":"#9fe7ff","count":10,"spread":0.5}
+  ]},
+  "petegg": {"heart":{"part":"lcd"},"float":0.05, "beats": [
+    {"at":0.6,"do":"hop","count":3,"every":0.24,"height":0.06,"dur":0.18},
+    {"at":0.6,"do":"jiggle","part":"strap","axis":"z","deg":14,"hz":3,"dur":1.4},
+    {"at":1.4,"do":"sparkle","part":"lcd","color":"#ffd6f0","count":8,"spread":0.3}
+  ]},
+  "hairdryer": {"heart":{"part":"nozzle"},"bloom":"#ffb080","float":0.04, "beats": [
+    {"at":0,"do":"shake","amp":0.006,"hz":30,"dur":1.6},
+    {"at":0.2,"do":"sound","sfx":"whoosh","k":0.4}
+  ]},
+  "tealtv": {"heart":{"part":"tube"},"float":0.035, "beats": [
+    {"at":0.1,"do":"jiggle","part":"antenna","axis":"x","deg":6,"hz":4,"dur":1.2}
+  ]},
+  "leafblower": {"length":2.6,"celebrate":2.1,"heart":{"part":"tube"},"bloom":"#e8ffd8","float":0.03, "beats": [
+    {"at":0,"do":"slide","part":"starter","out":3,"dur":0.35,"back":true},
+    {"at":0,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.45,"do":"slide","part":"starter","out":3,"dur":0.35,"back":true},
+    {"at":0.45,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.6,"do":"sound","sfx":"chug","k":0.6},
+    {"at":0.6,"do":"shake","amp":0.012,"hz":18,"dur":1.6},
+    {"at":0.7,"do":"waves","part":"muffler","tex":"wisp","color":"#c8c8c8","count":4,"every":0.3,"size":0.08,"stretch":2.5,"speed":0.3,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":0.9,"do":"sound","sfx":"whoosh","k":0.55},
+    {"at":0.9,"do":"waves","part":"tube","anchor":[1,0,0],"dir":[1,0,0],"tex":"wisp","color":"#eaf6ff","count":8,"every":0.12,"size":0.12,"stretch":3,"speed":1.6,"life":0.6,"peak":0.35,"jitter":0.6},
+    {"at":1,"do":"sparkle","part":"tube","anchor":[1,0,0],"color":"#9ad46a","count":10,"spread":0.4}
+  ]},
+  "spacecatbot": {"float":0.05, "beats": [
+    {"at":0.3,"do":"hop","count":2,"every":0.25,"height":0.04,"dur":0.18},
+    {"at":1,"do":"sparkle","part":"eyes","color":"#ffc8ec","count":8,"spread":0.3}
+  ]},
+  "elecstove": {"heart":{"part":"top"},"bloom":"#ff8a50","float":0.03, "beats": [
+    {"at":0,"do":"sound","sfx":"beep","k":0.5},
+    {"at":0.3,"do":"warm","nodes":["top.glow1"],"color":"#ff6a3a","dur":1,"flicker":0,"halo":0.4}
+  ]},
+  "creamtypewriter": {"heart":{"part":"bell"},"bloom":"#fff1c8","float":0.03, "beats": [
+    {"at":0.1,"do":"jiggle","part":"typebars","axis":"x","deg":2.5,"hz":9,"dur":1.2}
+  ]},
+  "toyblaster": {"length":2.4,"celebrate":1.9,"heart":{"part":"muzzle"},"bloom":"#fff1a8","float":0.04, "beats": [
+    {"at":0.1,"do":"slide","part":"pump","out":1.5,"dur":0.35,"back":true},
+    {"at":0.1,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.3,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.45,"do":"sound","sfx":"whine","k":0.3},
+    {"at":1,"do":"jiggle","part":"trigger","axis":"x","deg":10,"hz":6,"dur":0.3},
+    {"at":1.05,"do":"burst","part":"muzzle","anchor":[-1,0,0],"color":"#ffe08a","size":0.35},
+    {"at":1.05,"do":"sound","sfx":"pop","k":0.8},
+    {"at":1.05,"do":"sparkle","part":"muzzle","anchor":[-1,0,0],"color":"#ff9ec7","count":14,"spread":0.4},
+    {"at":1.05,"do":"waves","part":"muzzle","anchor":[-1,0,0],"dir":[-1,0,0],"tex":"star","color":"#fff1a8","count":5,"every":0.05,"size":0.07,"speed":1.2,"life":0.7,"jitter":1,"peak":0.9},
+    {"at":1.05,"do":"hop","count":1,"height":0.03,"dur":0.16}
+  ]},
+  "redespresso": {"heart":{"part":"panel"},"float":0.03, "beats": [
+    {"at":0.8,"do":"sound","sfx":"sizzle","k":0.35}
+  ]},
+  "miniarcade": {"float":0.03, "beats": [
+    {"at":1.2,"do":"sparkle","part":"screen","color":"#fff1c8","count":10,"spread":0.5}
+  ]},
+  "toyracer": {"length":2.5,"celebrate":2,"heart":{"part":"nose"},"bloom":"#ffffff","float":0.04, "beats": [
+    {"at":0,"do":"warm","nodes":["lights.glow3","lights.glow4"],"color":"#ffffff","dur":0.5,"flicker":0,"halo":0.3},
+    {"at":0.1,"do":"pool","part":"nose","color":"#fff6e0","size":0.8,"alpha":0.35},
+    {"at":0.4,"do":"sound","sfx":"chug","k":0.5},
+    {"at":0.4,"do":"shake","amp":0.01,"hz":16,"dur":1.4},
+    {"at":0.5,"do":"hop","count":2,"every":0.2,"height":0.03,"dur":0.15},
+    {"at":0.6,"do":"waves","part":"pipes","tex":"wisp","color":"#d8d8d8","count":5,"every":0.22,"size":0.08,"stretch":2.5,"speed":0.3,"life":0.9,"peak":0.3,"jitter":0.7},
+    {"at":1.4,"do":"sound","sfx":"horn","k":0.45}
+  ]},
+  "tapebot": {"length":2.6,"celebrate":2.1,"heart":{"part":"display"},"bloom":"#9fe7ff","float":0.03, "beats": [
+    {"at":0.1,"do":"glowon","part":"display","color":"#7fe8ff","strength":0.45},
+    {"at":0.3,"do":"jiggle","part":"armG","axis":"z","deg":18,"hz":2,"dur":1.6},
+    {"at":0.5,"do":"jiggle","part":"armC","axis":"z","deg":-14,"hz":2,"dur":1.6},
+    {"at":0.4,"do":"sound","sfx":"tune","k":0.5},
+    {"at":0.4,"do":"waves","part":"deck","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":8,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.5,"do":"hop","count":4,"every":0.4,"height":0.025,"dur":0.16}
+  ]},
+  "pigkart": {"heart":{"part":"snout"},"bloom":"#fff2c0","float":0.03, "beats": [
+    {"at":0.3,"do":"sound","sfx":"horn","k":0.45},
+    {"at":0.5,"do":"hop","count":3,"every":0.24,"height":0.03,"dur":0.16},
+    {"at":0.5,"do":"jiggle","part":"wingL","axis":"x","deg":8,"hz":4,"dur":1.2},
+    {"at":0.55,"do":"jiggle","part":"wingR","axis":"x","deg":-8,"hz":4,"dur":1.2}
+  ]},
+  "cyberhead": {"length":2.5,"celebrate":2,"heart":{"part":"visor"},"bloom":"#ff6a5a","float":0.05, "beats": [
+    {"at":0,"do":"sound","sfx":"beep","k":0.5},
+    {"at":0.1,"do":"leds","prefix":"visor.glow","mode":"chase","colors":["#ff3a2a","#6aff8a","#ffb347"],"speed":10,"dur":1.6,"strength":2.5,"after":0.4},
+    {"at":0.2,"do":"warm","nodes":["lensL.glow2","lensR.glow2"],"color":"#e8f6ff","dur":0.6,"flicker":1,"halo":0.25},
+    {"at":0.5,"do":"leds","prefix":"frame.glow","mode":"pulse","colors":["#6ae8ff"],"speed":3,"dur":1.4,"strength":2.2,"after":0.35},
+    {"at":0.6,"do":"sound","sfx":"chime","k":0.5},
+    {"at":0.6,"do":"jiggle","part":"finL","axis":"x","deg":4,"hz":3,"dur":1.2},
+    {"at":0.7,"do":"jiggle","part":"finR","axis":"x","deg":4,"hz":3,"dur":1.2}
+  ]},
+  "tractorengine": {"length":2.8,"celebrate":2.3,"heart":{"part":"head"},"bloom":"#ffcf90","float":0.03, "beats": [
+    {"at":0,"do":"sound","sfx":"whine","k":0.3},
+    {"at":0,"do":"shake","amp":0.006,"hz":30,"dur":0.5},
+    {"at":0.5,"do":"sparkle","part":"dist","color":"#9fd8ff","count":6,"spread":0.15},
+    {"at":0.5,"do":"sound","sfx":"chug","k":0.7},
+    {"at":0.5,"do":"shake","amp":0.014,"hz":12,"dur":1.8},
+    {"at":0.55,"do":"jiggle","part":"cleaner","axis":"x","deg":4,"hz":10,"dur":1.5},
+    {"at":0.6,"do":"waves","part":"manifold","tex":"wisp","color":"#bdbdbd","count":6,"every":0.22,"size":0.12,"stretch":2.5,"speed":0.35,"life":1.1,"peak":0.3,"jitter":0.7}
+  ]},
+  "tvbot": {"replace":true,"length":3.0,"celebrate":2.4,"heart":{"part":"glass"},"bloom":"#9ff7ff","float":0.05, "beats": [
+    {"at":0,"do":"face","part":"glass","pos":[2.8,1.48,-0.8],"w":11.2,"h":10.4,"boot":0.35},
+    {"at":0.05,"do":"sound","sfx":"chime","k":0.45},
+    {"at":0.1,"do":"spinup","mult":3,"dur":1.9},
+    {"at":0.1,"do":"tint","parts":["fan"],"colors":["#5ff4ff","#ffb347","#ff5a3a","#5ff4ff"],"hz":1.6,"strength":0.7,"dur":2},
+    {"at":0.35,"do":"swing","part":"arm","pivot":[-10.9,10,-1],"axis":"y","deg":-22,"wave":10,"hz":2.2,"dur":1.8},
+    {"at":0.5,"do":"swing","part":"arm2","pivot":[10.9,10,-1],"axis":"y","deg":22,"wave":10,"hz":2.2,"dur":1.7},
+    {"at":0.45,"do":"twirl","part":"antenna","axis":"z","turns":1,"dur":1.5},
+    {"at":0.6,"do":"sound","sfx":"beep","k":0.4,"pitch":1.2},
+    {"at":0.8,"do":"sound","sfx":"beep","k":0.4,"pitch":1.5},
+    {"at":1.4,"do":"sound","sfx":"beep","k":0.35,"pitch":1.8},
+    {"at":1.9,"do":"hop","count":2,"every":0.22,"height":0.03,"dur":0.16},
+    {"at":0.3,"do":"twirl","node":"thruster","axis":"y","turns":3,"dur":1.8},
+    {"at":0.4,"do":"twirl","part":"pod","axis":"z","turns":2,"dur":1.5},
+    {"at":0.5,"do":"twirl","part":"pod2","axis":"z","turns":2,"dur":1.5},
+    {"at":0.6,"do":"twirl","node":"Node_279","axis":"y","turns":2,"dur":1.2},
+    {"at":0.7,"do":"twirl","node":"Node_309","axis":"y","turns":2,"dur":1.2}
+  ]},
+  "pixelspeaker": {"length":2.6,"celebrate":2.1,"heart":{"part":"grid"},"bloom":"#7fe3d2","float":0.03, "beats": [
+    {"at":0.1,"do":"glowon","part":"led","color":"#7fe3d2","strength":0.5},
+    {"at":0.4,"do":"pump","part":"driver","out":-0.3,"hz":2.5,"dur":2},
+    {"at":0.4,"do":"sound","sfx":"tune","k":0.5},
+    {"at":0.4,"do":"waves","part":"grid","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":9,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.45,"do":"hop","count":4,"every":0.4,"height":0.02,"dur":0.14}
+  ]},
+  "eggjet": {"length":2.8,"celebrate":2.3,"heart":{"part":"nozzles"},"bloom":"#ff9a3a", "beats": [
+    {"at":0,"do":"sound","sfx":"whoosh","k":0.5},
+    {"at":0.2,"do":"warm","nodes":["nozzles.glow1","nozzles.glow2","nozzles.glow3","nozzles.glow4"],"color":"#ff7a1a","dur":0.8,"flicker":1,"halo":0.3},
+    {"at":0.3,"do":"hover","height":0.12,"dur":2,"wobble":4,"turns":0},
+    {"at":0.3,"do":"waves","part":"nozzles","dir":[0,0,-1],"tex":"wisp","color":"#ffd2a0","count":8,"every":0.15,"size":0.1,"stretch":3,"speed":0.8,"life":0.5,"peak":0.35,"jitter":0.5},
+    {"at":0.4,"do":"leds","nodes":["wingL.glow1","wingR.glow1"],"mode":"pulse","colors":["#ff4030","#40ff80"],"speed":2,"dur":2,"strength":2.5,"after":0.4}
+  ]},
+  "arcadehandheld": {"float":0.04, "beats": [
+    {"at":1,"do":"sound","sfx":"coin","k":0.5},
+    {"at":1,"do":"hop","count":1,"height":0.03,"dur":0.18}
+  ]},
+  "tractor": {"length":2.8,"celebrate":2.3,"heart":{"part":"lampL"},"bloom":"#ffe2a0","float":0.02, "beats": [
+    {"at":0,"do":"warm","nodes":["lampL.glow2","lampR.glow2"],"dur":0.6,"flicker":1,"halo":0.3},
+    {"at":0.1,"do":"pool","part":"lampL","color":"#ffe2a0","size":0.6,"alpha":0.3},
+    {"at":0.1,"do":"pool","part":"lampR","color":"#ffe2a0","size":0.6,"alpha":0.3},
+    {"at":0.3,"do":"sound","sfx":"chug","k":0.7},
+    {"at":0.3,"do":"shake","amp":0.012,"hz":10,"dur":1.8},
+    {"at":0.4,"do":"waves","part":"exhaust","tex":"wisp","color":"#a8a8a8","count":7,"every":0.2,"size":0.12,"stretch":2.5,"speed":0.5,"life":1.1,"peak":0.35,"jitter":0.7},
+    {"at":1,"do":"jiggle","part":"steering","axis":"y","deg":5,"hz":2,"dur":1},
+    {"at":1.6,"do":"sound","sfx":"horn","k":0.4}
+  ]},
+  "retrobike": {"length":2.6,"celebrate":2.1,"heart":{"part":"frontlight"},"bloom":"#ffd27a","float":0.03, "beats": [
+    {"at":0,"do":"warm","nodes":["frontlight.glow1","frontlight.glow2","frontlight.glow3","frontlight.glow4","frontlight.glow5","frontlight.glow6"],"dur":0.6,"flicker":1,"halo":0.35},
+    {"at":0,"do":"warm","nodes":["tail.glow1"],"color":"#ff3a2a","dur":0.4,"flicker":0,"halo":0.15},
+    {"at":0.2,"do":"pool","part":"frontlight","color":"#ffd27a","size":0.7,"alpha":0.3},
+    {"at":0.5,"do":"sound","sfx":"horn","k":0.5},
+    {"at":0.5,"do":"leds","nodes":["fork.glow16","swingarm.glow2"],"mode":"pulse","colors":["#ffb23a"],"speed":2,"dur":1.6,"strength":2.5,"after":0.3},
+    {"at":0.6,"do":"sound","sfx":"chug","k":0.45},
+    {"at":0.6,"do":"shake","amp":0.008,"hz":14,"dur":1.2},
+    {"at":0.7,"do":"waves","part":"tail","tex":"wisp","color":"#c8c8c8","count":4,"every":0.22,"size":0.08,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7}
+  ]},
+  "sodavendor": {"length":2.6,"celebrate":2.1,"heart":{"part":"rack"},"bloom":"#fff1d6","float":0.02, "beats": [
+    {"at":0,"do":"warm","nodes":["rack.glow0"],"dur":1,"flicker":3,"halo":0.5},
+    {"at":0.2,"do":"pool","part":"rack","color":"#e8f4ff","size":1,"alpha":0.25},
+    {"at":0.6,"do":"warm","nodes":["rack.glow1"],"color":"#ff4a3a","dur":0.5,"flicker":0,"halo":0.2},
+    {"at":0.5,"do":"sound","sfx":"hum","k":0.4},
+    {"at":0.5,"do":"waves","part":"vent","tex":"wisp","color":"#d8f2ff","count":5,"every":0.25,"size":0.1,"stretch":2.5,"speed":0.3,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":1.1,"do":"pulse","part":"lever","color":"#fff1c8","dur":0.4,"pulses":1,"strength":0.5},
+    {"at":1.1,"do":"sound","sfx":"click","k":0.6},
+    {"at":1.3,"do":"sound","sfx":"thud","k":0.6},
+    {"at":1.3,"do":"hop","count":1,"height":0.015,"dur":0.14},
+    {"at":1.35,"do":"sparkle","part":"kick","color":"#ff8a7a","count":10,"spread":0.35}
+  ]},
+  "suitcaseplayer": {"heart":{"part":"record"},"bloom":"#ffe0b0","float":0.03, "beats": [
+    {"at":0.2,"do":"jiggle","part":"arm","axis":"y","deg":4,"hz":1,"dur":1},
+    {"at":0.4,"do":"pump","part":"spk0","out":-0.7,"hz":2.2,"dur":2},
+    {"at":0.4,"do":"pump","part":"spk1","out":-0.7,"hz":2.2,"dur":2},
+    {"at":0.5,"do":"waves","part":"spk0","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":5,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.65,"do":"waves","part":"spk1","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":5,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12}
+  ]},
+  "catpack": {"length":2.6,"celebrate":2.1,"heart":{"part":"window"},"bloom":"#ffe0f0","float":0.05, "beats": [
+    {"at":0.1,"do":"glowon","part":"window","color":"#fff1d0","strength":0.3},
+    {"at":0.2,"do":"sound","sfx":"whoosh","k":0.3},
+    {"at":0.3,"do":"jiggle","part":"cat","axis":"z","deg":10,"hz":2.5,"dur":1.6},
+    {"at":0.5,"do":"hop","count":2,"every":0.25,"height":0.03,"dur":0.16},
+    {"at":0.5,"do":"sound","sfx":"chime","k":0.5},
+    {"at":0.6,"do":"waves","part":"cat","tex":"heart","color":"#ff9ec7","count":4,"every":0.3,"size":0.08,"speed":0.3,"life":1.2,"jitter":1,"peak":0.8}
+  ]},
+  "marsrover": {"length":2.8,"celebrate":2.3,"heart":{"part":"head"},"bloom":"#3fd3e6","float":0.03, "beats": [
+    {"at":0,"do":"warm","nodes":["head.glow1","head.glow2"],"dur":0.5,"flicker":1,"halo":0.25},
+    {"at":0.3,"do":"sound","sfx":"beep","k":0.45,"pitch":1.3},
+    {"at":0.45,"do":"sound","sfx":"beep","k":0.45,"pitch":1.1},
+    {"at":0.9,"do":"sound","sfx":"beep","k":0.45,"pitch":1.5},
+    {"at":0.3,"do":"turn","part":"head","axis":"y","deg":30,"dur":1.4,"back":true},
+    {"at":0.5,"do":"turn","part":"dish","axis":"y","deg":-40,"dur":1.2,"back":true},
+    {"at":0.6,"do":"waves","part":"dish","tex":"ring","color":"#bff6ff","count":5,"every":0.25,"size":0.12,"speed":0.08,"grow":1,"life":0.7,"peak":0.5},
+    {"at":1,"do":"jiggle","part":"arm","axis":"x","deg":8,"hz":2,"dur":1}
+  ]},
+  "clockworkrobot": {"length":2.8,"celebrate":2.3,"heart":{"part":"goggles"},"bloom":"#ffb648","float":0.03, "beats": [
+    {"at":0,"do":"turn","part":"key","axis":"y","deg":360,"dur":0.8,"back":false},
+    {"at":0,"do":"sound","sfx":"tick","k":0.5},
+    {"at":0.2,"do":"sound","sfx":"tick","k":0.5},
+    {"at":0.4,"do":"sound","sfx":"tick","k":0.5},
+    {"at":0.6,"do":"sound","sfx":"tick","k":0.5},
+    {"at":0.6,"do":"warm","nodes":["goggles.glow2","goggles.glow5"],"dur":0.6,"flicker":1,"halo":0.3},
+    {"at":0.7,"do":"waves","part":"boiler","tex":"wisp","color":"#f2f2f2","count":5,"every":0.25,"size":0.1,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":0.7,"do":"sound","sfx":"sizzle","k":0.35},
+    {"at":0.9,"do":"jiggle","part":"armL","axis":"x","deg":16,"hz":2,"dur":1.4},
+    {"at":1,"do":"jiggle","part":"armR","axis":"x","deg":-16,"hz":2,"dur":1.4},
+    {"at":1,"do":"hop","count":3,"every":0.3,"height":0.02,"dur":0.15}
+  ]},
+  "caferacer": {"length":2.7,"celebrate":2.2,"heart":{"part":"lamp"},"bloom":"#ffd06a","float":0.02, "beats": [
+    {"at":0,"do":"warm","nodes":["lamp.glow1"],"dur":0.6,"flicker":1,"halo":0.45},
+    {"at":0.2,"do":"pool","part":"lamp","color":"#ffd06a","size":0.8,"alpha":0.32},
+    {"at":0.4,"do":"sound","sfx":"chug","k":0.7},
+    {"at":0.4,"do":"shake","amp":0.01,"hz":15,"dur":1.6},
+    {"at":0.5,"do":"waves","part":"exhaustR","tex":"wisp","color":"#c8c8c8","count":5,"every":0.22,"size":0.1,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":0.6,"do":"waves","part":"exhaustL","tex":"wisp","color":"#c8c8c8","count":5,"every":0.22,"size":0.1,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":1.4,"do":"sparkle","part":"tank","color":"#ffffff","count":8,"spread":0.3}
+  ]},
+  "satellite": {"length":2.8,"celebrate":2.3,"heart":{"part":"dish"},"bloom":"#bfe6ff","float":0.06, "beats": [
+    {"at":0,"do":"sound","sfx":"beep","k":0.45,"pitch":1.3},
+    {"at":0.15,"do":"sound","sfx":"beep","k":0.45,"pitch":1.3},
+    {"at":0.3,"do":"sound","sfx":"beep","k":0.45,"pitch":1.6},
+    {"at":0.2,"do":"turn","part":"wingL","axis":"x","deg":12,"dur":1.2,"back":true},
+    {"at":0.2,"do":"turn","part":"wingR","axis":"x","deg":-12,"dur":1.2,"back":true},
+    {"at":0.3,"do":"glowon","parts":["wingL","wingR"],"color":"#6fb8ff","strength":0.25},
+    {"at":0.4,"do":"turn","part":"dish","axis":"y","deg":25,"dur":1.2,"back":true},
+    {"at":0.4,"do":"pulse","part":"tracker","color":"#7cff3a","dur":1.2,"pulses":3,"strength":0.6},
+    {"at":0.6,"do":"waves","part":"dish","tex":"ring","color":"#bff6ff","count":6,"every":0.22,"size":0.12,"speed":0.08,"grow":1.2,"life":0.8,"peak":0.5},
+    {"at":0.6,"do":"sound","sfx":"chime","k":0.5},
+    {"at":1,"do":"waves","part":"thrL","tex":"wisp","color":"#e8f4ff","count":3,"every":0.22,"size":0.1,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":1,"do":"waves","part":"thrR","tex":"wisp","color":"#e8f4ff","count":3,"every":0.22,"size":0.1,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7}
+  ]},
+  "mecharouter": {"length":2.6,"celebrate":2.1,"heart":{"part":"emblem"},"bloom":"#7cff3a","float":0.03, "beats": [
+    {"at":0.1,"do":"leds","nodes":["leds.glow1","leds.glow2","leds.glow3"],"mode":"chase","colors":["#7cff3a","#ffffff"],"speed":8,"dur":1.8,"strength":2.5,"after":0.4},
+    {"at":0.3,"do":"sound","sfx":"beep","k":0.45},
+    {"at":0.3,"do":"waves","part":"a0","tex":"ring","color":"#c8ffa0","count":3,"every":0.3,"size":0.08,"speed":0.08,"grow":1,"life":0.7,"peak":0.5},
+    {"at":0.4,"do":"waves","part":"a1","tex":"ring","color":"#c8ffa0","count":3,"every":0.3,"size":0.08,"speed":0.08,"grow":1,"life":0.7,"peak":0.5},
+    {"at":0.5,"do":"waves","part":"a2","tex":"ring","color":"#c8ffa0","count":3,"every":0.3,"size":0.08,"speed":0.08,"grow":1,"life":0.7,"peak":0.5},
+    {"at":0.6,"do":"waves","part":"a3","tex":"ring","color":"#c8ffa0","count":3,"every":0.3,"size":0.08,"speed":0.08,"grow":1,"life":0.7,"peak":0.5},
+    {"at":0.3,"do":"jiggle","part":"a0","axis":"x","deg":6,"hz":4,"dur":0.8},
+    {"at":0.4,"do":"jiggle","part":"a1","axis":"x","deg":4,"hz":4,"dur":0.8},
+    {"at":0.5,"do":"jiggle","part":"a2","axis":"x","deg":4,"hz":4,"dur":0.8},
+    {"at":0.6,"do":"jiggle","part":"a3","axis":"x","deg":6,"hz":4,"dur":0.8},
+    {"at":0.5,"do":"sound","sfx":"chime","k":0.5}
+  ]},
+  "clearmonitor": {"length":2.6,"celebrate":2.1,"heart":{"part":"panel"},"bloom":"#9fdcff","float":0.02, "beats": [
+    {"at":0.05,"do":"glowon","part":"panel","color":"#bfe6ff","strength":0.45,"rise":0.7},
+    {"at":0.3,"do":"leds","prefix":"strip.glow","mode":"rainbow","speed":10,"dur":1.8,"strength":2.5,"after":0.4},
+    {"at":0.6,"do":"sound","sfx":"chime","k":0.5},
+    {"at":1,"do":"sparkle","part":"panel","color":"#e8f6ff","count":10,"spread":0.5}
+  ]},
+  "organ": {"length":2.8,"celebrate":2.3,"heart":{"part":"keysB"},"bloom":"#ffe6b0","float":0.015, "beats": [
+    {"at":0.1,"do":"glowon","part":"lcd","color":"#9fffd0","strength":0.45},
+    {"at":0.2,"do":"pulse","parts":["keysA","keysB","keysC"],"color":"#ffe8a0","dur":0.5,"pulses":1,"strength":0.45,"every":0.18},
+    {"at":0.2,"do":"sound","sfx":"tune","k":0.6},
+    {"at":0.2,"do":"pump","part":"spkL","out":-1,"hz":2,"dur":2},
+    {"at":0.2,"do":"pump","part":"spkR","out":-1,"hz":2,"dur":2},
+    {"at":0.3,"do":"waves","part":"grilleL","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":6,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.45,"do":"waves","part":"grilleR","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":6,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12}
+  ]},
+  "tapeconsole": {"length":2.8,"celebrate":2.3,"heart":{"part":"vu"},"bloom":"#ffb648","float":0.02, "beats": [
+    {"at":0,"do":"warm","nodes":["lampL.glow1","lampL.glow2","lampR.glow1","lampR.glow2"],"color":"#ff3a22","dur":0.5,"flicker":0,"halo":0.2},
+    {"at":0.2,"do":"spin","part":"reelL","axis":"y","speed":0.8},
+    {"at":0.2,"do":"spin","part":"reelR","axis":"y","speed":0.8},
+    {"at":0.3,"do":"leds","nodes":["vu.glow1","vu.glow2"],"mode":"pulse","colors":["#ffb648"],"speed":4,"dur":2,"strength":2.5,"after":0.4},
+    {"at":0.4,"do":"sound","sfx":"tune","k":0.55},
+    {"at":0.4,"do":"waves","part":"spkL","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":5,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.55,"do":"waves","part":"spkR","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":5,"every":0.3,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.4,"do":"pump","part":"spkL","out":-0.6,"hz":2.5,"dur":1.8},
+    {"at":0.4,"do":"pump","part":"spkR","out":-0.6,"hz":2.5,"dur":1.8}
+  ]},
+  "deskfan": {"length":2.8,"celebrate":2.3,"heart":{"part":"front"},"bloom":"#e8f6ff","float":0.02, "beats": [
+    {"at":0,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.1,"do":"sound","sfx":"whoosh","k":0.6},
+    {"at":0.4,"do":"waves","part":"front","dir":[0,1,0],"tex":"wisp","color":"#eaf6ff","count":8,"every":0.15,"size":0.12,"stretch":3,"speed":1,"life":0.6,"peak":0.3,"jitter":0.8},
+    {"at":1.2,"do":"sparkle","part":"badge","color":"#ffffff","count":8,"spread":0.2}
+  ]},
+  "astrohelmet": {"length":2.6,"celebrate":2.1,"heart":{"part":"visor"},"bloom":"#bfe6ff","float":0.05, "beats": [
+    {"at":0,"do":"warm","nodes":["lampR.glow1","lampL.glow1"],"dur":0.6,"flicker":1,"halo":0.3},
+    {"at":0.15,"do":"pool","part":"lampR","color":"#bfe6ff","size":0.6,"alpha":0.28},
+    {"at":0.15,"do":"pool","part":"lampL","color":"#bfe6ff","size":0.6,"alpha":0.28},
+    {"at":0.3,"do":"sound","sfx":"beep","k":0.45,"pitch":0.9},
+    {"at":0.45,"do":"sound","sfx":"beep","k":0.45,"pitch":1.2},
+    {"at":0.3,"do":"waves","part":"comm","tex":"ring","color":"#d8f0ff","count":3,"every":0.25,"size":0.12,"speed":0.08,"grow":1,"life":0.7,"peak":0.5},
+    {"at":0.6,"do":"waves","part":"valve","tex":"wisp","color":"#eef6ff","count":3,"every":0.22,"size":0.07,"stretch":2.5,"speed":0.4,"life":1,"peak":0.3,"jitter":0.7},
+    {"at":0.6,"do":"sound","sfx":"sizzle","k":0.3},
+    {"at":0.9,"do":"sparkle","part":"visor","color":"#ffffff","count":10,"spread":0.4}
+  ]},
+  "motorengine": {"length":2.8,"celebrate":2.3,"heart":{"part":"cylinder"},"bloom":"#ffcf90","float":0.015, "beats": [
+    {"at":0,"do":"slide","part":"kickstarter","out":-1.2,"dur":0.3,"back":true},
+    {"at":0,"do":"sound","sfx":"click","k":0.6},
+    {"at":0.35,"do":"sparkle","part":"sparkcap","color":"#9fd8ff","count":6,"spread":0.1},
+    {"at":0.35,"do":"sound","sfx":"pop","k":0.5},
+    {"at":0.4,"do":"sound","sfx":"chug","k":0.8},
+    {"at":0.4,"do":"shake","amp":0.012,"hz":14,"dur":1.9},
+    {"at":0.5,"do":"waves","part":"exhaust","tex":"wisp","color":"#bdbdbd","count":7,"every":0.2,"size":0.1,"stretch":2.5,"speed":0.5,"life":1,"peak":0.3,"jitter":0.7}
+  ]},
+  "y2kjukebox": {"length":3,"celebrate":2.5,"heart":{"part":"dome"},"bloom":"#ffd36b","float":0.03, "beats": [
+    {"at":0.1,"do":"leds","prefix":"cabinet.glow","mode":"rainbow","speed":8,"dur":2.4,"strength":2.5,"after":0.45},
+    {"at":0.1,"do":"leds","nodes":["tubeL.glow0","tubeR.glow0","tubeArch.glow0","crown.glow0"],"mode":"chase","colors":["#8fe6ff","#ffd36b","#ff9fcb"],"speed":6,"dur":2.4,"strength":2.5,"after":0.45},
+    {"at":0.3,"do":"sound","sfx":"tune","k":0.6},
+    {"at":0.4,"do":"waves","part":"dome","tex":"note","colors":["#ffd36e","#ff9ec7","#9fe7ff","#c8f7a8"],"count":10,"every":0.25,"size":0.09,"speed":0.3,"life":1.4,"jitter":1.2,"sway":0.12},
+    {"at":0.6,"do":"hop","count":4,"every":0.45,"height":0.015,"dur":0.14},
+    {"at":1,"do":"sparkle","part":"dome","color":"#ffe7a3","count":10,"spread":0.5}
+  ]}
+}

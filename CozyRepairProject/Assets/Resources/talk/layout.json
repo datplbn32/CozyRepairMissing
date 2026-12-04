@@ -1,0 +1,142 @@
+{
+ "box": {
+  "x": 12,
+  "y": 620,
+  "w": 451,
+  "h": 198
+ },
+ "line": {
+  "x": 38,
+  "y": 662,
+  "w": 399,
+  "h": 62.094
+ },
+ "who": {
+  "x": 34,
+  "y": 602,
+  "w": 74.813,
+  "h": 50
+ },
+ "next": {
+  "x": 427.25,
+  "y": 781,
+  "w": 13.75,
+  "h": 21
+ },
+ "lineStyle": {
+  "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "fontSize": 23,
+  "lineHeight": "31.05px",
+  "color": "rgb(107, 61, 28)",
+  "textShadow": "none",
+  "stroke": "1.1px",
+  "strokeColor": "rgb(107, 61, 28)",
+  "letterSpacing": "normal",
+  "textAlign": "start",
+  "fontSizeAdjust": "0.6",
+  "padding": "0px",
+  "opacity": "1"
+ },
+ "whoStyle": {
+  "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "fontSize": 20,
+  "lineHeight": "normal",
+  "color": "rgb(255, 255, 255)",
+  "textShadow": "rgb(106, 65, 153) 0px 2px 0px",
+  "stroke": "1.1px",
+  "strokeColor": "rgb(255, 255, 255)",
+  "letterSpacing": "0.4px",
+  "textAlign": "start",
+  "fontSizeAdjust": "0.6",
+  "padding": "3px 16px 4px",
+  "opacity": "1"
+ },
+ "nextStyle": {
+  "fontFamily": "Hand, \"Game Heavy\", ui-rounded, sans-serif",
+  "fontSize": 12,
+  "lineHeight": "normal",
+  "color": "rgb(217, 115, 63)",
+  "textShadow": "none",
+  "stroke": "1.1px",
+  "strokeColor": "rgb(217, 115, 63)",
+  "letterSpacing": "normal",
+  "textAlign": "start",
+  "fontSizeAdjust": "0.6",
+  "padding": "0px",
+  "opacity": "0.416538"
+ },
+ "lineSpans": [
+  {
+   "x": 38,
+   "y": 657,
+   "w": 373.375,
+   "h": 40
+  },
+  {
+   "x": 38,
+   "y": 688.046875,
+   "w": 261.640625,
+   "h": 40
+  }
+ ],
+ "boxShot": {
+  "x": 0,
+  "y": 594,
+  "w": 475,
+  "h": 250
+ },
+ "nextShot": {
+  "x": 423.25,
+  "y": 777,
+  "w": 21.75,
+  "h": 29
+ },
+ "tags": [
+  [
+   "#ec7a36",
+   "#a9501c"
+  ],
+  [
+   "#4f97dd",
+   "#2f6aa8"
+  ],
+  [
+   "#8fc23a",
+   "#5f871c"
+  ],
+  [
+   "#d65a8a",
+   "#963a5e"
+  ],
+  [
+   "#9b6ad6",
+   "#6a4199"
+  ],
+  [
+   "#e0a52e",
+   "#9c6f12"
+  ],
+  [
+   "#3fb5a5",
+   "#24786d"
+  ],
+  [
+   "#e2554a",
+   "#a3332a"
+  ],
+  [
+   "#6d8fb0",
+   "#455f78"
+  ],
+  [
+   "#c47a4a",
+   "#86502c"
+  ]
+ ],
+ "tagShot": {
+  "x": 20,
+  "y": 588,
+  "w": 102.813,
+  "h": 78
+ }
+}

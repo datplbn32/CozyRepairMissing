@@ -1,0 +1,472 @@
+[
+ {
+  "tool": "brush",
+  "vi": "Chổi",
+  "en": "Brush",
+  "parts": [
+   {
+    "key": "y2kjukebox",
+    "part": "base",
+    "name": "Bệ",
+    "device": "Jukebox kẹo",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "pressurewasher",
+    "part": "wheels",
+    "name": "Bánh xe",
+    "device": "Máy rửa xe",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "tvbot",
+    "part": "body",
+    "name": "Vỏ đầu",
+    "device": "Robot tivi",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "waterheater",
+    "part": "shell",
+    "name": "Vỏ bình",
+    "device": "Bình nóng lạnh",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "arcadehandheld",
+    "part": "headback",
+    "name": "Nắp lưng đầu",
+    "device": "Máy cầm tay cổ",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   }
+  ]
+ },
+ {
+  "tool": "sponge",
+  "vi": "Bọt biển",
+  "en": "Sponge",
+  "parts": [
+   {
+    "key": "arcadehandheld",
+    "part": "topcase",
+    "name": "Vỏ trên",
+    "device": "Máy cầm tay cổ",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "pinkmic",
+    "part": "lower",
+    "name": "Vỏ dưới",
+    "device": "Micro hồng",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "dryer",
+    "part": "drum",
+    "name": "Lồng sấy",
+    "device": "Máy sấy đồ",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "y2kjukebox",
+    "part": "dome",
+    "name": "Mái vòm kính",
+    "device": "Jukebox kẹo",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "tinrobot",
+    "part": "back",
+    "name": "Vỏ sau",
+    "device": "Robot thiếc",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   }
+  ]
+ },
+ {
+  "tool": "air",
+  "vi": "Bình khí nén",
+  "en": "Air duster",
+  "parts": [
+   {
+    "key": "tapeconsole",
+    "part": "reelL",
+    "name": "Cuộn cấp phim",
+    "device": "Bàn thu băng",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "pinkmic",
+    "part": "head",
+    "name": "Đầu lưới",
+    "device": "Micro hồng",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "drone",
+    "part": "m0",
+    "name": "Mô tơ",
+    "device": "Flycam",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "shaver",
+    "part": "cutter2",
+    "name": "Dao xoay",
+    "device": "Máy cạo râu",
+    "shape": "small",
+    "shapeVi": "chi tiết nhỏ"
+   },
+   {
+    "key": "marqueesign",
+    "part": "railR",
+    "name": "Đèn phải",
+    "device": "Biển đèn chữ",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   }
+  ]
+ },
+ {
+  "tool": "wire",
+  "vi": "Bàn chải sắt",
+  "en": "Wire brush",
+  "parts": [
+   {
+    "key": "waterheater",
+    "part": "anode",
+    "name": "Thanh magie",
+    "device": "Bình nóng lạnh",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "clockworkrobot",
+    "part": "armL",
+    "name": "Tay trái",
+    "device": "Robot lên dây",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "guitaramp",
+    "part": "corner0",
+    "name": "Ốp góc",
+    "device": "Ampli guitar",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "tinrobot",
+    "part": "chest",
+    "name": "Ngực thiếc",
+    "device": "Robot thiếc",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "crankhandheld",
+    "part": "crank",
+    "name": "Tay quay",
+    "device": "Máy game tay quay",
+    "shape": "small",
+    "shapeVi": "chi tiết nhỏ"
+   }
+  ]
+ },
+ {
+  "tool": "vacuum",
+  "vi": "Máy hút bụi mini",
+  "en": "Mini vacuum",
+  "parts": [
+   {
+    "key": "guitaramp",
+    "part": "grille",
+    "name": "Mặt vải loa",
+    "device": "Ampli guitar",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "robovac",
+    "part": "brush",
+    "name": "Chổi chính",
+    "device": "Robot hút bụi",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "motorengine",
+    "part": "airfilter",
+    "name": "Lọc gió nấm",
+    "device": "Động cơ xe máy",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "pressurewasher",
+    "part": "inlet",
+    "name": "Đầu nước vào",
+    "device": "Máy rửa xe",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "shaver",
+    "part": "cutter0",
+    "name": "Dao xoay",
+    "device": "Máy cạo râu",
+    "shape": "small",
+    "shapeVi": "chi tiết nhỏ"
+   }
+  ]
+ },
+ {
+  "tool": "scraper",
+  "vi": "Thanh cạo nhựa",
+  "en": "Plastic scraper",
+  "parts": [
+   {
+    "key": "gasstove",
+    "part": "dish",
+    "name": "Khay hứng",
+    "device": "Bếp ga",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "waterheater",
+    "part": "element",
+    "name": "Thanh nhiệt",
+    "device": "Bình nóng lạnh",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "boxcam",
+    "part": "body",
+    "name": "Thân máy ảnh",
+    "device": "Camera sticker",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "espresso",
+    "part": "grouphead",
+    "name": "Họng pha",
+    "device": "Máy espresso",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "pinkhandheld",
+    "part": "cart0",
+    "name": "Băng game xanh",
+    "device": "Máy game pastel",
+    "shape": "small",
+    "shapeVi": "chi tiết nhỏ"
+   }
+  ]
+ },
+ {
+  "tool": "spray",
+  "vi": "Súng phun",
+  "en": "Spray gun",
+  "parts": [
+   {
+    "key": "electricgrill",
+    "part": "grillPlate",
+    "name": "Vỉ nướng",
+    "device": "Bếp lẩu nướng",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "tractor",
+    "part": "exhaust",
+    "name": "Ống xả",
+    "device": "Máy cày cổ",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "satellite",
+    "part": "engine",
+    "name": "Động cơ chính",
+    "device": "Vệ tinh",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "gasstove",
+    "part": "burner",
+    "name": "Đầu đốt",
+    "device": "Bếp ga",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "chopsaw",
+    "part": "deflector",
+    "name": "Chắn tia lửa",
+    "device": "Máy cắt sắt",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   }
+  ]
+ },
+ {
+  "tool": "refinish",
+  "vi": "Tân trang (nhám + sơn xịt)",
+  "en": "Refinish (sand + spray)",
+  "parts": [
+   {
+    "key": "doorbell",
+    "part": "front",
+    "name": "Vỏ trước",
+    "device": "Chuông cửa camera",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "pinkmic",
+    "part": "lower",
+    "name": "Vỏ dưới",
+    "device": "Micro hồng",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "tractor",
+    "part": "hood",
+    "name": "Nắp ca-pô",
+    "device": "Máy cày cổ",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "y2kjukebox",
+    "part": "cabinet",
+    "name": "Thùng loa",
+    "device": "Jukebox kẹo",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "tinrobot",
+    "part": "back",
+    "name": "Vỏ sau",
+    "device": "Robot thiếc",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   }
+  ]
+ },
+ {
+  "tool": "paint",
+  "vi": "Sơn màu",
+  "en": "Paint",
+  "parts": [
+   {
+    "key": "marqueesign",
+    "part": "frame",
+    "name": "Khung biển",
+    "device": "Biển đèn chữ",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "y2kcrimper",
+    "part": "topArm",
+    "name": "Vỏ trên",
+    "device": "Máy bấm tóc",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "tvbot",
+    "part": "body",
+    "name": "Vỏ đầu",
+    "device": "Robot tivi",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "waterheater",
+    "part": "shell",
+    "name": "Vỏ bình",
+    "device": "Bình nóng lạnh",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "gasstove",
+    "part": "case",
+    "name": "Vỏ bếp",
+    "device": "Bếp ga",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   }
+  ]
+ },
+ {
+  "tool": "sticker",
+  "vi": "Dán sticker",
+  "en": "Stickers",
+  "parts": [
+   {
+    "key": "kittyheadset",
+    "part": "band",
+    "name": "Vòng đầu",
+    "device": "Tai nghe mèo",
+    "shape": "flat",
+    "shapeVi": "tấm phẳng"
+   },
+   {
+    "key": "pocketgimbal",
+    "part": "body",
+    "name": "Thân vỏ",
+    "device": "Máy quay gimbal",
+    "shape": "long",
+    "shapeVi": "thanh dài"
+   },
+   {
+    "key": "cubebot",
+    "part": "shell",
+    "name": "Vỏ khối vuông",
+    "device": "Robot khối",
+    "shape": "round",
+    "shapeVi": "khối tròn"
+   },
+   {
+    "key": "chopsaw",
+    "part": "base",
+    "name": "Đế thép",
+    "device": "Máy cắt sắt",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   },
+   {
+    "key": "arcadehandheld",
+    "part": "headback",
+    "name": "Nắp lưng đầu",
+    "device": "Máy cầm tay cổ",
+    "shape": "block",
+    "shapeVi": "khối hộp"
+   }
+  ]
+ }
+]

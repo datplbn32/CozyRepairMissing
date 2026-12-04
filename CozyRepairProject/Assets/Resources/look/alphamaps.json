@@ -1,0 +1,175 @@
+{
+ "hairdryer": [
+  {
+   "part": "filter",
+   "c": [
+    0.55201140150344,
+    0.5775804404214573,
+    0.6172065624120635,
+    1
+   ],
+   "r": 0.3,
+   "m": 0.85,
+   "cutoff": 0.5,
+   "blend": false,
+   "repeat": [
+    30,
+    5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/hairdryer_0"
+  }
+ ],
+ "boombox": [
+  {
+   "part": "front",
+   "c": [
+    0.061246054224174035,
+    0.0722718506743852,
+    0.10702310296918527,
+    1
+   ],
+   "r": 0.48,
+   "m": 0.55,
+   "cutoff": 0.5,
+   "blend": false,
+   "repeat": [
+    26,
+    26
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/boombox_0"
+  }
+ ],
+ "pinkmic": [
+  {
+   "part": "head",
+   "c": [
+    0.5840784178830671,
+    0.2541520943200296,
+    0.3049873140591091,
+    1
+   ],
+   "r": 0.32,
+   "m": 0.75,
+   "cutoff": 0.5,
+   "blend": false,
+   "repeat": [
+    40,
+    26
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/pinkmic_0"
+  }
+ ],
+ "yellowboombox": [
+  {
+   "part": "grille0",
+   "c": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "r": 0.6,
+   "m": 0.2,
+   "cutoff": 0.5,
+   "blend": false,
+   "repeat": [
+    30,
+    30
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/yellowboombox_0"
+  },
+  {
+   "part": "grille0",
+   "c": [
+    0.9386857284565036,
+    0.7681511472425809,
+    0.3515325994898463,
+    1
+   ],
+   "r": 0.45,
+   "m": 0,
+   "cutoff": 0.5,
+   "blend": false,
+   "repeat": [
+    9,
+    9
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/yellowboombox_1"
+  }
+ ],
+ "pinkboombox": [
+  {
+   "part": "front",
+   "c": [
+    0.023153366173251363,
+    0.024157632443547246,
+    0.030713443727452196,
+    1
+   ],
+   "r": 0.8,
+   "m": 0.15,
+   "cutoff": 0.5,
+   "blend": false,
+   "repeat": [
+    15,
+    15
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/pinkboombox_0"
+  }
+ ],
+ "orbspeaker": [
+  {
+   "part": "front",
+   "c": [
+    0.1499597898006365,
+    0.11443537381770343,
+    0.7912979403281551,
+    1
+   ],
+   "r": 0.6,
+   "m": 0,
+   "cutoff": 0,
+   "blend": true,
+   "repeat": [
+    46,
+    23
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "wrap": true,
+   "tex": "Look/AlphaMaps/orbspeaker_0"
+  }
+ ]
+}

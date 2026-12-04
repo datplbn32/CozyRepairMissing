@@ -1,0 +1,1233 @@
+{
+ "note": "The ticket's device names (owner, 2026-11-05: at most 2 words, or 3 short ones, in each language, the two meaning the same, no two devices alike, generic): device key -> {vi, en}. The same short names as the devices' / recipes' name / nameVi, jobs.json's device and the web's src/devices/deviceNames.ts.",
+ "names": {
+  "remote": {
+   "vi": "Điều khiển TV",
+   "en": "TV Remote"
+  },
+  "hairdryer": {
+   "vi": "Máy sấy tóc",
+   "en": "Hair Dryer"
+  },
+  "arcadehandheld": {
+   "vi": "Máy game cầm tay",
+   "en": "Handheld Game"
+  },
+  "instantcamera": {
+   "vi": "Máy ảnh retro",
+   "en": "Retro Camera"
+  },
+  "tealtv": {
+   "vi": "Tivi xanh ngọc",
+   "en": "Teal TV"
+  },
+  "pocketgimbal": {
+   "vi": "Máy quay chống rung",
+   "en": "Gimbal Camera"
+  },
+  "boombox": {
+   "vi": "Đài cassette",
+   "en": "Cassette Radio"
+  },
+  "electricgrill": {
+   "vi": "Bếp lẩu nướng",
+   "en": "Grill Hotpot"
+  },
+  "brickgame": {
+   "vi": "Máy xếp gạch",
+   "en": "Brick Game"
+  },
+  "suitcaseplayer": {
+   "vi": "Máy hát va li",
+   "en": "Suitcase Player"
+  },
+  "boxcam": {
+   "vi": "Camera hộp",
+   "en": "Box Camera"
+  },
+  "kidphone": {
+   "vi": "Điện thoại bé",
+   "en": "Kids Phone"
+  },
+  "redespresso": {
+   "vi": "Máy pha cà phê đỏ",
+   "en": "Red Espresso Maker"
+  },
+  "miniarcade": {
+   "vi": "Tủ game mini",
+   "en": "Mini Arcade"
+  },
+  "creamtypewriter": {
+   "vi": "Máy chữ màu kem",
+   "en": "Cream Typewriter"
+  },
+  "doorbell": {
+   "vi": "Chuông cửa camera",
+   "en": "Video Doorbell"
+  },
+  "petegg": {
+   "vi": "Máy nuôi thú ảo",
+   "en": "Virtual Pet"
+  },
+  "spacecatbot": {
+   "vi": "Mèo robot",
+   "en": "Robot Cat"
+  },
+  "shaver": {
+   "vi": "Máy cạo râu",
+   "en": "Electric Shaver"
+  },
+  "flipphone": {
+   "vi": "Điện thoại gập",
+   "en": "Flip Phone"
+  },
+  "stickercamcorder": {
+   "vi": "Máy quay dán hình",
+   "en": "Sticker Camcorder"
+  },
+  "pinkmic": {
+   "vi": "Micro hồng",
+   "en": "Pink Microphone"
+  },
+  "karaokeradio": {
+   "vi": "Đài karaoke mini",
+   "en": "Mini Karaoke Radio"
+  },
+  "yellowboombox": {
+   "vi": "Đài vàng",
+   "en": "Yellow Boombox"
+  },
+  "pinkhandheld": {
+   "vi": "Máy game pastel",
+   "en": "Pastel Handheld"
+  },
+  "gramophone": {
+   "vi": "Máy hát loa kèn",
+   "en": "Gramophone"
+  },
+  "inductionslim": {
+   "vi": "Bếp từ mỏng",
+   "en": "Slim Cooktop"
+  },
+  "ufolamp": {
+   "vi": "Đèn đĩa bay",
+   "en": "UFO Lamp"
+  },
+  "pinkcassette": {
+   "vi": "Máy cassette hồng",
+   "en": "Pink Tape Player"
+  },
+  "rainbowcam": {
+   "vi": "Máy ảnh cầu vồng",
+   "en": "Rainbow Camera"
+  },
+  "laptop": {
+   "vi": "Laptop",
+   "en": "Laptop"
+  },
+  "soymilkmaker": {
+   "vi": "Máy làm sữa đậu",
+   "en": "Soy Milk Maker"
+  },
+  "rocketpod": {
+   "vi": "Khoang tên lửa",
+   "en": "Rocket Capsule"
+  },
+  "projector": {
+   "vi": "Máy chiếu mini",
+   "en": "Mini Projector"
+  },
+  "cubebot": {
+   "vi": "Robot khối",
+   "en": "Cube Robot"
+  },
+  "slimtower": {
+   "vi": "Máy game đứng",
+   "en": "Tower Console"
+  },
+  "crankhandheld": {
+   "vi": "Máy game tay quay",
+   "en": "Crank Game Console"
+  },
+  "smartlock": {
+   "vi": "Khóa điện tử",
+   "en": "Digital Lock"
+  },
+  "pigkart": {
+   "vi": "Xe heo",
+   "en": "Pig Kart"
+  },
+  "router": {
+   "vi": "Bộ phát Wi-Fi",
+   "en": "Wi-Fi Router"
+  },
+  "arcadestick": {
+   "vi": "Tay cầm arcade",
+   "en": "Arcade Stick"
+  },
+  "massagegun": {
+   "vi": "Súng massage",
+   "en": "Massage Gun"
+  },
+  "steamiron": {
+   "vi": "Bàn là hơi nước",
+   "en": "Steam Iron"
+  },
+  "elecstove": {
+   "vi": "Bếp điện",
+   "en": "Electric Stove"
+  },
+  "kittyheadset": {
+   "vi": "Tai nghe mèo",
+   "en": "Cat Ear Headset"
+  },
+  "waterheater": {
+   "vi": "Bình nóng lạnh",
+   "en": "Water Heater"
+  },
+  "robovac": {
+   "vi": "Robot hút bụi",
+   "en": "Robot Vacuum"
+  },
+  "walkietalkie": {
+   "vi": "Bộ đàm",
+   "en": "Walkie-Talkie"
+  },
+  "sewingmini": {
+   "vi": "Máy may mini",
+   "en": "Mini Sewer"
+  },
+  "gamingpc": {
+   "vi": "Máy tính chơi game",
+   "en": "Gaming PC"
+  },
+  "clearcassette": {
+   "vi": "Cassette trong suốt",
+   "en": "Clear Cassette"
+  },
+  "guitaramp": {
+   "vi": "Ampli guitar",
+   "en": "Guitar Amp"
+  },
+  "gpu": {
+   "vi": "Card đồ họa",
+   "en": "Graphics Card"
+  },
+  "drone": {
+   "vi": "Flycam",
+   "en": "Drone"
+  },
+  "portablefan": {
+   "vi": "Quạt kẹp",
+   "en": "Clip Fan"
+  },
+  "pinkvr": {
+   "vi": "Kính VR hồng",
+   "en": "Pink VR Headset"
+  },
+  "keyboard": {
+   "vi": "Bàn phím cơ",
+   "en": "Mech Keyboard"
+  },
+  "clawmachine": {
+   "vi": "Máy gắp thú",
+   "en": "Claw Machine"
+  },
+  "ipcam360": {
+   "vi": "Camera 360",
+   "en": "360° Camera"
+  },
+  "netbox": {
+   "vi": "Hộp TV",
+   "en": "TV Box"
+  },
+  "hairstraightener": {
+   "vi": "Máy duỗi tóc",
+   "en": "Hair Straightener"
+  },
+  "hairclipper": {
+   "vi": "Tông đơ",
+   "en": "Hair Clipper"
+  },
+  "turntable": {
+   "vi": "Máy hát đĩa",
+   "en": "Record Player"
+  },
+  "rofilter": {
+   "vi": "Máy lọc nước",
+   "en": "Water Purifier"
+  },
+  "walkingmech": {
+   "vi": "Robot hai chân",
+   "en": "Walking Robot"
+  },
+  "gasstove": {
+   "vi": "Bếp ga mini",
+   "en": "Mini Gas Stove"
+  },
+  "toasteroven": {
+   "vi": "Lò nướng",
+   "en": "Toaster Oven"
+  },
+  "bluraydvd": {
+   "vi": "Đầu DVD",
+   "en": "DVD Player"
+  },
+  "milkfrother": {
+   "vi": "Máy đánh bọt sữa",
+   "en": "Milk Frother"
+  },
+  "consolepro": {
+   "vi": "Máy game đời mới",
+   "en": "Next-Gen Console"
+  },
+  "miniwasher": {
+   "vi": "Máy giặt mini",
+   "en": "Mini Washer"
+  },
+  "usbmic": {
+   "vi": "Micro để bàn",
+   "en": "Desk Mic"
+  },
+  "calculator": {
+   "vi": "Máy tính cầm tay",
+   "en": "Calculator"
+  },
+  "doodlewatch": {
+   "vi": "Đồng hồ sắc màu",
+   "en": "Colorful Watch"
+  },
+  "pressurewasher": {
+   "vi": "Máy rửa xe",
+   "en": "Pressure Washer"
+  },
+  "organ": {
+   "vi": "Đàn organ",
+   "en": "Home Organ"
+  },
+  "mower": {
+   "vi": "Robot cắt cỏ",
+   "en": "Robot Mower"
+  },
+  "earbuds": {
+   "vi": "Tai nghe không dây",
+   "en": "Wireless Earbuds"
+  },
+  "toaster2": {
+   "vi": "Máy nướng bánh mì",
+   "en": "Toaster"
+  },
+  "tinrobot": {
+   "vi": "Robot thiếc",
+   "en": "Tin Robot"
+  },
+  "smartphone": {
+   "vi": "Điện thoại",
+   "en": "Smartphone"
+  },
+  "espresso": {
+   "vi": "Máy espresso",
+   "en": "Espresso Machine"
+  },
+  "breadmaker": {
+   "vi": "Máy làm bánh mì",
+   "en": "Bread Maker"
+  },
+  "generator": {
+   "vi": "Máy phát điện",
+   "en": "Generator"
+  },
+  "bartop": {
+   "vi": "Máy game thùng",
+   "en": "Bartop Arcade"
+  },
+  "featurephone": {
+   "vi": "Điện thoại phím",
+   "en": "Button Phone"
+  },
+  "smartwatch2": {
+   "vi": "Đồng hồ thể thao",
+   "en": "Sport Watch"
+  },
+  "ricecooker": {
+   "vi": "Nồi cơm điện",
+   "en": "Rice Cooker"
+  },
+  "whitevr": {
+   "vi": "Kính VR trắng",
+   "en": "White VR"
+  },
+  "pedalplane": {
+   "vi": "Máy bay đạp chân",
+   "en": "Pedal Plane"
+  },
+  "compressor": {
+   "vi": "Máy nén khí",
+   "en": "Air Compressor"
+  },
+  "retroconsole": {
+   "vi": "Máy game cổ",
+   "en": "Retro Console"
+  },
+  "chopsaw": {
+   "vi": "Máy cắt sắt",
+   "en": "Cut-Off Saw"
+  },
+  "bugzapper": {
+   "vi": "Vợt muỗi điện",
+   "en": "Electric Bug Zapper"
+  },
+  "bubblemachine": {
+   "vi": "Máy thổi bong bóng",
+   "en": "Bubble Machine"
+  },
+  "spinbike": {
+   "vi": "Xe đạp tập",
+   "en": "Exercise Bike"
+  },
+  "aircon": {
+   "vi": "Máy điều hòa",
+   "en": "Air Conditioner"
+  },
+  "toothbrush": {
+   "vi": "Bàn chải điện",
+   "en": "Electric Toothbrush"
+  },
+  "microwave": {
+   "vi": "Lò vi sóng",
+   "en": "Microwave"
+  },
+  "mixingdesk": {
+   "vi": "Bàn trộn âm thanh",
+   "en": "Audio Mixer"
+  },
+  "ev": {
+   "vi": "Ô tô điện",
+   "en": "Electric Car"
+  },
+  "pinkboombox": {
+   "vi": "Đài hồng",
+   "en": "Pink Boombox"
+  },
+  "ufotoy": {
+   "vi": "Đĩa bay đồ chơi",
+   "en": "Toy UFO"
+  },
+  "sewingkids": {
+   "vi": "Máy may gọn",
+   "en": "Compact Sewer"
+  },
+  "catearkeyboard": {
+   "vi": "Bàn phím mèo con",
+   "en": "Kitty Keyboard"
+  },
+  "pixeltube": {
+   "vi": "Đồng hồ ống",
+   "en": "Tube Clock"
+  },
+  "snapcamera": {
+   "vi": "Máy ảnh lấy liền",
+   "en": "Instant Camera"
+  },
+  "cutemouse": {
+   "vi": "Chuột pastel",
+   "en": "Pastel Mouse"
+  },
+  "toycabinet": {
+   "vi": "Tủ mát đồ chơi",
+   "en": "Toy Cooler"
+  },
+  "redtv": {
+   "vi": "Tivi đỏ",
+   "en": "Red TV"
+  },
+  "rgbmouse": {
+   "vi": "Chuột RGB",
+   "en": "RGB Mouse"
+  },
+  "stickerphone": {
+   "vi": "Điện thoại sticker",
+   "en": "Sticker Phone"
+  },
+  "icecream": {
+   "vi": "Máy làm kem",
+   "en": "Ice Cream Maker"
+  },
+  "orbspeaker": {
+   "vi": "Loa cầu",
+   "en": "Orb Speaker"
+  },
+  "squarewatch": {
+   "vi": "Đồng hồ vuông",
+   "en": "Square Watch"
+  },
+  "emobot": {
+   "vi": "Robot cảm xúc",
+   "en": "Emotion Robot"
+  },
+  "stickerpc": {
+   "vi": "Máy tính tí hon",
+   "en": "Tiny Computer"
+  },
+  "mouse": {
+   "vi": "Chuột không dây",
+   "en": "Wireless Mouse"
+  },
+  "kettle": {
+   "vi": "Ấm siêu tốc",
+   "en": "Electric Kettle"
+  },
+  "hybrid": {
+   "vi": "Máy game lai",
+   "en": "Hybrid Console"
+  },
+  "headphones": {
+   "vi": "Tai nghe chụp",
+   "en": "Headphones"
+  },
+  "vr": {
+   "vi": "Kính VR",
+   "en": "VR Headset"
+  },
+  "airfryer": {
+   "vi": "Nồi chiên không dầu",
+   "en": "Air Fryer"
+  },
+  "gamepad": {
+   "vi": "Tay cầm game",
+   "en": "Gamepad"
+  },
+  "dinoclock": {
+   "vi": "Đồng hồ khủng long",
+   "en": "Dino Clock"
+  },
+  "karaokemic": {
+   "vi": "Micro karaoke",
+   "en": "Karaoke Mic"
+  },
+  "catheadset": {
+   "vi": "Tai nghe gaming",
+   "en": "Gaming Headset"
+  },
+  "catkeyboard": {
+   "vi": "Bàn phím tai mèo",
+   "en": "Cat-Ear Keyboard"
+  },
+  "cuteiron": {
+   "vi": "Bàn ủi mini",
+   "en": "Mini Iron"
+  },
+  "mixer": {
+   "vi": "Máy trộn bột",
+   "en": "Stand Mixer"
+  },
+  "standfan": {
+   "vi": "Quạt cây",
+   "en": "Standing Fan"
+  },
+  "scrollsaw": {
+   "vi": "Máy cưa lọng",
+   "en": "Scroll Saw"
+  },
+  "portablecrt": {
+   "vi": "Tivi xách tay",
+   "en": "Portable TV"
+  },
+  "ridepush": {
+   "vi": "Xe chòi chân",
+   "en": "Push Car"
+  },
+  "rotaryphone": {
+   "vi": "Điện thoại quay số",
+   "en": "Rotary Phone"
+  },
+  "printeroffice": {
+   "vi": "Máy in phun",
+   "en": "Inkjet Printer"
+  },
+  "tuberadio": {
+   "vi": "Radio đèn",
+   "en": "Tube Radio"
+  },
+  "register": {
+   "vi": "Máy tính tiền",
+   "en": "Cash Register"
+  },
+  "frontwasher": {
+   "vi": "Máy giặt lồng ngang",
+   "en": "Front Loader"
+  },
+  "kidsuv": {
+   "vi": "Ô tô của bé",
+   "en": "Kids SUV"
+  },
+  "filmprojector": {
+   "vi": "Máy chiếu phim",
+   "en": "Film Projector"
+  },
+  "robotarm": {
+   "vi": "Cánh tay robot",
+   "en": "Robot Arm"
+  },
+  "benchgrinder": {
+   "vi": "Máy mài bàn",
+   "en": "Bench Grinder"
+  },
+  "typewriter": {
+   "vi": "Máy đánh chữ",
+   "en": "Typewriter"
+  },
+  "blender": {
+   "vi": "Máy xay sinh tố",
+   "en": "Blender"
+  },
+  "cdboombox": {
+   "vi": "Đài CD",
+   "en": "CD Radio"
+  },
+  "talkingbear": {
+   "vi": "Gấu robot",
+   "en": "Teddy Robot"
+  },
+  "gamingmouse": {
+   "vi": "Chuột game",
+   "en": "Gaming Mouse"
+  },
+  "travelhairdryer": {
+   "vi": "Máy sấy du lịch",
+   "en": "Travel Dryer"
+  },
+  "drillpress": {
+   "vi": "Máy khoan bàn",
+   "en": "Drill Press"
+  },
+  "sandwichmaker": {
+   "vi": "Máy bánh kẹp",
+   "en": "Sandwich Maker"
+  },
+  "sewingoverlock": {
+   "vi": "Máy vắt sổ",
+   "en": "Overlocker"
+  },
+  "juicer": {
+   "vi": "Máy ép chậm",
+   "en": "Slow Juicer"
+  },
+  "deskphone": {
+   "vi": "Điện thoại bàn",
+   "en": "Desk Phone"
+  },
+  "thermopot": {
+   "vi": "Bình thủy điện",
+   "en": "Thermo Pot"
+  },
+  "aioprinter": {
+   "vi": "Máy in đa năng",
+   "en": "Combo Printer"
+  },
+  "ricecookermini": {
+   "vi": "Nồi cơm mini",
+   "en": "Mini Cooker"
+  },
+  "rubik": {
+   "vi": "Khối xoay",
+   "en": "Puzzle Cube"
+  },
+  "smartwatch": {
+   "vi": "Đồng hồ thông minh",
+   "en": "Smartwatch"
+  },
+  "tablet": {
+   "vi": "Máy tính bảng",
+   "en": "Tablet"
+  },
+  "actioncam": {
+   "vi": "Camera hành động",
+   "en": "Action Camera"
+  },
+  "washer": {
+   "vi": "Máy giặt",
+   "en": "Washing Machine"
+  },
+  "sewing": {
+   "vi": "Máy may",
+   "en": "Sewing Machine"
+  },
+  "waterpump": {
+   "vi": "Máy bơm nước",
+   "en": "Water Pump"
+  },
+  "pressurecooker": {
+   "vi": "Nồi áp suất",
+   "en": "Pressure Cooker"
+  },
+  "toytrain": {
+   "vi": "Tàu hỏa đồ chơi",
+   "en": "Toy Train"
+  },
+  "powerbank": {
+   "vi": "Sạc dự phòng",
+   "en": "Power Bank"
+  },
+  "smartspeaker": {
+   "vi": "Loa thông minh",
+   "en": "Smart Speaker"
+  },
+  "ereader": {
+   "vi": "Máy đọc sách",
+   "en": "E-Reader"
+  },
+  "handheldpc": {
+   "vi": "PC cầm tay",
+   "en": "Handheld PC"
+  },
+  "btspeaker": {
+   "vi": "Loa không dây",
+   "en": "Wireless Speaker"
+  },
+  "consoleslim": {
+   "vi": "Máy game slim",
+   "en": "Slim Console"
+  },
+  "securitycam": {
+   "vi": "Camera an ninh",
+   "en": "Security Camera"
+  },
+  "camera": {
+   "vi": "Máy ảnh compact",
+   "en": "Compact Camera"
+  },
+  "robodog": {
+   "vi": "Chó robot",
+   "en": "Robot Puppy"
+  },
+  "purifier": {
+   "vi": "Máy lọc khí",
+   "en": "Air Purifier"
+  },
+  "fridge": {
+   "vi": "Tủ lạnh",
+   "en": "Fridge"
+  },
+  "soundbar": {
+   "vi": "Loa thanh",
+   "en": "Soundbar"
+  },
+  "monitor": {
+   "vi": "Màn hình game",
+   "en": "Gaming Monitor"
+  },
+  "tv": {
+   "vi": "Tivi thông minh",
+   "en": "Smart TV"
+  },
+  "eggrobot": {
+   "vi": "Robot trứng",
+   "en": "Egg Robot"
+  },
+  "scooter": {
+   "vi": "Scooter điện",
+   "en": "E-Scooter"
+  },
+  "vacuum": {
+   "vi": "Máy hút bụi",
+   "en": "Upright Vacuum"
+  },
+  "rangehood": {
+   "vi": "Máy hút mùi",
+   "en": "Range Hood"
+  },
+  "dishwasher": {
+   "vi": "Máy rửa bát",
+   "en": "Dishwasher"
+  },
+  "dryer": {
+   "vi": "Máy sấy đồ",
+   "en": "Clothes Dryer"
+  },
+  "treadmill": {
+   "vi": "Máy chạy bộ",
+   "en": "Treadmill"
+  },
+  "tablesaw": {
+   "vi": "Máy cưa bàn",
+   "en": "Table Saw"
+  },
+  "spacerobot": {
+   "vi": "Robot vũ trụ",
+   "en": "Space Robot"
+  },
+  "welder": {
+   "vi": "Máy hàn que",
+   "en": "Arc Welder"
+  },
+  "dehumidifier": {
+   "vi": "Máy hút ẩm",
+   "en": "Dehumidifier"
+  },
+  "oilheater": {
+   "vi": "Máy sưởi dầu",
+   "en": "Oil Heater"
+  },
+  "vcr": {
+   "vi": "Đầu video",
+   "en": "VCR"
+  },
+  "crttv": {
+   "vi": "Tivi CRT",
+   "en": "CRT TV"
+  },
+  "rccar": {
+   "vi": "Xe đua RC",
+   "en": "RC Buggy"
+  },
+  "overhead": {
+   "vi": "Máy chiếu overhead",
+   "en": "Overhead Projector"
+  },
+  "invertergen": {
+   "vi": "Máy phát biến tần",
+   "en": "Inverter Generator"
+  },
+  "lathe": {
+   "vi": "Máy tiện mini",
+   "en": "Mini Lathe"
+  },
+  "cncmill": {
+   "vi": "Máy phay CNC",
+   "en": "CNC Mill"
+  },
+  "oscilloscope": {
+   "vi": "Máy hiện sóng",
+   "en": "Oscilloscope"
+  },
+  "outboard": {
+   "vi": "Động cơ thuyền",
+   "en": "Boat Motor"
+  },
+  "motorengine": {
+   "vi": "Động cơ xe máy",
+   "en": "Motorbike Engine"
+  },
+  "flipbot": {
+   "vi": "Đồng hồ lật",
+   "en": "Flip Clock"
+  },
+  "bodyscale": {
+   "vi": "Cân sức khỏe",
+   "en": "Bathroom Scale"
+  },
+  "bpmonitor": {
+   "vi": "Máy đo huyết áp",
+   "en": "BP Monitor"
+  },
+  "rechargelamp": {
+   "vi": "Đèn khẩn cấp",
+   "en": "Emergency Lamp"
+  },
+  "dashcam": {
+   "vi": "Camera hành trình",
+   "en": "Dash Cam"
+  },
+  "bikelight": {
+   "vi": "Đèn xe đạp",
+   "en": "Bike Light"
+  },
+  "coffeegrinder": {
+   "vi": "Máy xay cà phê",
+   "en": "Coffee Grinder"
+  },
+  "phonefilter": {
+   "vi": "Máy pha phin",
+   "en": "Phin Brewer"
+  },
+  "slowjuicer": {
+   "vi": "Máy ép ngang",
+   "en": "Horizontal Juicer"
+  },
+  "ultrasonichumid": {
+   "vi": "Máy tạo ẩm",
+   "en": "Humidifier"
+  },
+  "mosquitolamp": {
+   "vi": "Đèn bắt muỗi",
+   "en": "Mosquito Trap"
+  },
+  "waterdispenser": {
+   "vi": "Cây nước",
+   "en": "Water Dispenser"
+  },
+  "dinorobot": {
+   "vi": "Robot khủng long",
+   "en": "Dino Robot"
+  },
+  "electricwok": {
+   "vi": "Nồi lẩu điện",
+   "en": "Electric Hotpot"
+  },
+  "handblender": {
+   "vi": "Máy xay cầm tay",
+   "en": "Hand Blender"
+  },
+  "desklamp": {
+   "vi": "Đèn bàn LED",
+   "en": "LED Desk Lamp"
+  },
+  "footmassager": {
+   "vi": "Máy massage chân",
+   "en": "Foot Massager"
+  },
+  "ebikecontroller": {
+   "vi": "Bo xe đạp điện",
+   "en": "E-Bike Controller"
+  },
+  "inverter": {
+   "vi": "Bộ lưu điện",
+   "en": "Home UPS"
+  },
+  "ampkaraoke": {
+   "vi": "Âm ly karaoke",
+   "en": "Karaoke Amp"
+  },
+  "kidslaptop": {
+   "vi": "Laptop của bé",
+   "en": "Kids Laptop"
+  },
+  "scannerflat": {
+   "vi": "Máy quét",
+   "en": "Scanner"
+  },
+  "minifridge": {
+   "vi": "Tủ lạnh mini",
+   "en": "Mini Fridge"
+  },
+  "sewingindustrial": {
+   "vi": "Máy may xưởng",
+   "en": "Industrial Sewer"
+  },
+  "motorbikeecu": {
+   "vi": "Đồng hồ tốc độ",
+   "en": "Speedometer"
+  },
+  "posterminal": {
+   "vi": "Máy POS",
+   "en": "POS Terminal"
+  },
+  "drumcooker": {
+   "vi": "Nồi cơm cơ",
+   "en": "Drum Cooker"
+  },
+  "printer3d": {
+   "vi": "Máy in 3D",
+   "en": "3D Printer"
+  },
+  "starprojector": {
+   "vi": "Đèn chiếu sao",
+   "en": "Star Projector"
+  },
+  "pixelspeaker": {
+   "vi": "Loa pixel",
+   "en": "Pixel Speaker"
+  },
+  "alarmclock": {
+   "vi": "Đồng hồ số",
+   "en": "Digital Clock"
+  },
+  "eggbeater": {
+   "vi": "Máy đánh trứng",
+   "en": "Hand Mixer"
+  },
+  "photobooth": {
+   "vi": "Buồng chụp ảnh",
+   "en": "Photo Booth"
+  },
+  "vacuumsealer": {
+   "vi": "Máy hàn túi",
+   "en": "Bag Sealer"
+  },
+  "synth": {
+   "vi": "Đàn điện tử mini",
+   "en": "Pocket Synth"
+  },
+  "djcontroller": {
+   "vi": "Bàn DJ",
+   "en": "DJ Controller"
+  },
+  "gachapon": {
+   "vi": "Máy gacha",
+   "en": "Capsule Machine"
+  },
+  "jukebox": {
+   "vi": "Máy jukebox",
+   "en": "Jukebox"
+  },
+  "pinball": {
+   "vi": "Máy bắn bi",
+   "en": "Pinball Machine"
+  },
+  "towerfan": {
+   "vi": "Quạt tháp",
+   "en": "Tower Fan"
+  },
+  "dualpad": {
+   "vi": "Tay cầm trắng",
+   "en": "White Gamepad"
+  },
+  "retropc": {
+   "vi": "PC cổ điển",
+   "en": "Retro PC"
+  },
+  "musicbox": {
+   "vi": "Hộp nhạc",
+   "en": "Music Box"
+  },
+  "cottoncandy": {
+   "vi": "Máy kẹo bông",
+   "en": "Cotton Candy Maker"
+  },
+  "marsrover": {
+   "vi": "Xe thám hiểm",
+   "en": "Mars Rover"
+  },
+  "pushmower": {
+   "vi": "Máy cắt cỏ",
+   "en": "Lawn Mower"
+  },
+  "retroradio": {
+   "vi": "Radio retro",
+   "en": "Retro Radio"
+  },
+  "dotmatrix": {
+   "vi": "Máy in kim",
+   "en": "Matrix Printer"
+  },
+  "astrohelmet": {
+   "vi": "Mũ vũ trụ",
+   "en": "Space Helmet"
+  },
+  "bellclock": {
+   "vi": "Đồng hồ báo thức",
+   "en": "Alarm Clock"
+  },
+  "caferacer": {
+   "vi": "Xe máy cổ",
+   "en": "Classic Motorbike"
+  },
+  "campstove": {
+   "vi": "Bếp dã ngoại",
+   "en": "Camping Stove"
+  },
+  "catpack": {
+   "vi": "Ba lô mèo",
+   "en": "Cat Backpack"
+  },
+  "clearmonitor": {
+   "vi": "Màn hình trong",
+   "en": "Clear Monitor"
+  },
+  "clockworkrobot": {
+   "vi": "Robot lên dây cót",
+   "en": "Wind-up Robot"
+  },
+  "cyberhead": {
+   "vi": "Tai nghe cyber",
+   "en": "Cyber Headset"
+  },
+  "deskfan": {
+   "vi": "Quạt bàn cổ",
+   "en": "Vintage Fan"
+  },
+  "eggjet": {
+   "vi": "Máy bay quả trứng",
+   "en": "Egg Jet"
+  },
+  "emfmeter": {
+   "vi": "Máy đo điện từ",
+   "en": "EMF Meter"
+  },
+  "fieldcom": {
+   "vi": "Radio dã chiến",
+   "en": "Field Radio"
+  },
+  "graingrinder": {
+   "vi": "Máy xay hạt",
+   "en": "Grain Grinder"
+  },
+  "gtracer": {
+   "vi": "Xe đua GT",
+   "en": "GT Racer"
+  },
+  "hoverpod": {
+   "vi": "Khoang bay",
+   "en": "Hover Pod"
+  },
+  "kidplane": {
+   "vi": "Máy bay đồ chơi",
+   "en": "Toy Plane"
+  },
+  "leafblower": {
+   "vi": "Máy thổi lá",
+   "en": "Leaf Blower"
+  },
+  "marqueesign": {
+   "vi": "Biển đèn chữ",
+   "en": "Marquee Sign"
+  },
+  "mecharouter": {
+   "vi": "Router mecha",
+   "en": "Mecha Router"
+  },
+  "microscope": {
+   "vi": "Kính hiển vi",
+   "en": "Microscope"
+  },
+  "miniboiler": {
+   "vi": "Nồi hơi mini",
+   "en": "Mini Boiler"
+  },
+  "oldlamp": {
+   "vi": "Đèn bàn cổ",
+   "en": "Vintage Desk Lamp"
+  },
+  "podcar": {
+   "vi": "Xe bong bóng",
+   "en": "Bubble Car"
+  },
+  "propplane": {
+   "vi": "Máy bay cánh quạt",
+   "en": "Prop Plane"
+  },
+  "racebug": {
+   "vi": "Xe đua bọ",
+   "en": "Racing Bug"
+  },
+  "redrotary": {
+   "vi": "Máy quay số đỏ",
+   "en": "Red Dial Phone"
+  },
+  "reelrecorder": {
+   "vi": "Máy ghi băng cối",
+   "en": "Reel Recorder"
+  },
+  "retrobike": {
+   "vi": "Xe máy cổ",
+   "en": "Retro Motorbike"
+  },
+  "satellite": {
+   "vi": "Vệ tinh",
+   "en": "Satellite"
+  },
+  "shavedice": {
+   "vi": "Máy bào đá",
+   "en": "Ice Shaver"
+  },
+  "shipcompass": {
+   "vi": "La bàn tàu",
+   "en": "Ship Compass"
+  },
+  "sodavendor": {
+   "vi": "Máy bán nước",
+   "en": "Soda Machine"
+  },
+  "stormlantern": {
+   "vi": "Đèn bão",
+   "en": "Storm Lantern"
+  },
+  "tapebot": {
+   "vi": "Robot cassette",
+   "en": "Cassette Robot"
+  },
+  "tapeconsole": {
+   "vi": "Bàn thu băng",
+   "en": "Tape Console"
+  },
+  "toyblaster": {
+   "vi": "Súng đồ chơi",
+   "en": "Toy Blaster"
+  },
+  "toyracer": {
+   "vi": "Xe đua đồ chơi",
+   "en": "Toy Race Car"
+  },
+  "tractor": {
+   "vi": "Máy cày cổ",
+   "en": "Vintage Tractor"
+  },
+  "tractorengine": {
+   "vi": "Động cơ máy cày",
+   "en": "Tractor Engine"
+  },
+  "tvbot": {
+   "vi": "Robot tivi",
+   "en": "TV Robot"
+  },
+  "twinbellclock": {
+   "vi": "Đồng hồ chuông",
+   "en": "Bell Clock"
+  },
+  "windupbox": {
+   "vi": "Hộp nhạc lên dây",
+   "en": "Wind-up Box"
+  },
+  "y2kcdplayer": {
+   "vi": "Máy nghe CD",
+   "en": "CD Player"
+  },
+  "y2kclearphone": {
+   "vi": "Điện thoại trong",
+   "en": "Clear Phone"
+  },
+  "y2kcrimper": {
+   "vi": "Máy bấm tóc",
+   "en": "Hair Crimper"
+  },
+  "y2kdigicam": {
+   "vi": "Máy ảnh số",
+   "en": "Digital Camera"
+  },
+  "y2kdualscreen": {
+   "vi": "Máy game 2 màn",
+   "en": "Dual Handheld"
+  },
+  "y2kjukebox": {
+   "vi": "Jukebox kẹo",
+   "en": "Candy Jukebox"
+  },
+  "y2kjukecabinet": {
+   "vi": "Tủ đèn jukebox",
+   "en": "Jukebox Cabinet"
+  },
+  "y2kjukechanger": {
+   "vi": "Bộ đổi đĩa",
+   "en": "Record Changer"
+  },
+  "y2kjukeselector": {
+   "vi": "Bảng chọn bài",
+   "en": "Jukebox Selector"
+  },
+  "y2kkeyboard": {
+   "vi": "Bàn phím kẹo",
+   "en": "Candy Keyboard"
+  },
+  "y2klavalamp": {
+   "vi": "Đèn dung nham",
+   "en": "Lava Lamp"
+  },
+  "y2kmonitor": {
+   "vi": "Màn hình kẹo",
+   "en": "Candy Monitor"
+  },
+  "y2kmp3": {
+   "vi": "Máy nghe MP3",
+   "en": "MP3 Player"
+  },
+  "y2kpurikura": {
+   "vi": "Buồng in sticker",
+   "en": "Sticker Booth"
+  },
+  "yellowphone": {
+   "vi": "Điện thoại đỏ",
+   "en": "Red Telephone"
+  }
+ }
+}

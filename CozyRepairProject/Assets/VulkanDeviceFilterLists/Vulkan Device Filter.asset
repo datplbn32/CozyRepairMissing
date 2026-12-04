@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1740304944 &1740304944
+VulkanDeviceFilterLists:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Vulkan Device Filter
+  m_VulkanAllowFilterList: []
+  m_VulkanDenyFilterList:
+  - vendorName:
+    deviceName: Adreno \(TM\) 61[025689]
+    brandName: ((G|g)oogle)
+    productName: (oriole|raven|bluejay)
+    androidOsVersionString:
+    vulkanApiVersionString:
+    driverVersionString:
+  - vendorName:
+    deviceName: PowerVR Rogue GE8322
+    brandName:
+    productName:
+    androidOsVersionString:
+    vulkanApiVersionString:
+    driverVersionString:
+  m_GfxJobFilterList: []

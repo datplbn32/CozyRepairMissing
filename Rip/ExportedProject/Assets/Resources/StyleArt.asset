@@ -1,0 +1,1192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36479149c9959ed7e84910935ae522d3, type: 3}
+  m_Name: StyleArt
+  m_EditorClassIdentifier:
+  pieces:
+  - name: card
+    sprite: {fileID: 21300000, guid: a4774d9c811784745ba0e7d972e3b7b1, type: 2}
+    w: 474
+    h: 246
+    bx: 21
+    by: 14
+    bw: 432
+    bh: 190
+  - name: meter
+    sprite: {fileID: 21300000, guid: 5075bfc465eb365478d7c113dde5cf89, type: 2}
+    w: 282
+    h: 73
+    bx: 16
+    by: 10
+    bw: 250
+    bh: 41
+  - name: meter_bar
+    sprite: {fileID: 21300000, guid: e42bdacc02f20fa48bd00c143804b77e, type: 2}
+    w: 132.71875
+    h: 10
+    bx: 0
+    by: 0
+    bw: 132.71875
+    bh: 10
+  - name: meter_fill
+    sprite: {fileID: 21300000, guid: 84aa846936cd7504d84c49ede2b7c4b9, type: 2}
+    w: 133.34375
+    h: 10
+    bx: 0
+    by: 0
+    bw: 133.34375
+    bh: 10
+  - name: icon_brush
+    sprite: {fileID: 21300000, guid: 33b2c73f6c85758489614c6e12bd476e, type: 2}
+    w: 34
+    h: 34
+    bx: 0
+    by: 0
+    bw: 34
+    bh: 34
+  - name: swatch_0
+    sprite: {fileID: 21300000, guid: 4c5e45255bc6db84688f2334d3111abf, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_0_on
+    sprite: {fileID: 21300000, guid: 9ffbaf367b22c674880d29fb9e313850, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_1
+    sprite: {fileID: 21300000, guid: 6da84a0e67d87f64b8cfd368d3910bf5, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_1_on
+    sprite: {fileID: 21300000, guid: 5ab05aeebaa9a5144bcbfe006ffc4a72, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_2
+    sprite: {fileID: 21300000, guid: 27aa03bd8b70260418c7fedfe3ea9dea, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_2_on
+    sprite: {fileID: 21300000, guid: 9f966b96cedcfec44b23fecb3f44bfc7, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_3
+    sprite: {fileID: 21300000, guid: 432adcc8435cc82448e9c9c4886ec729, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_3_on
+    sprite: {fileID: 21300000, guid: 3e31f3645d9b4574590c0a4ab2ef6f50, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_4
+    sprite: {fileID: 21300000, guid: fdf54ab95a330c84d93a5e221dd21ceb, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_4_on
+    sprite: {fileID: 21300000, guid: 60cb3b2d48c1695469e0e2379be57497, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_5
+    sprite: {fileID: 21300000, guid: bc1e2a74aa0563641a2dcf9fd2351829, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_5_on
+    sprite: {fileID: 21300000, guid: d83b6778fcd9c3f4ea5c7137ccd947d4, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_6
+    sprite: {fileID: 21300000, guid: bcdef4189c55dc348bfe54c80a85f38e, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_6_on
+    sprite: {fileID: 21300000, guid: fbf833237b7c39849b1db3397540d236, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_7
+    sprite: {fileID: 21300000, guid: 9c7f6b6fdc3833e41b6a858cac079fc5, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_7_on
+    sprite: {fileID: 21300000, guid: f6c44149914faaa45915770509d68e26, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_8
+    sprite: {fileID: 21300000, guid: 10156b8355bdb564284fdd5836e62acf, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: swatch_8_on
+    sprite: {fileID: 21300000, guid: e89be03da66172f42b5a815c0cb50f99, type: 2}
+    w: 50
+    h: 54
+    bx: 7
+    by: 7
+    bw: 36
+    bh: 36
+  - name: star
+    sprite: {fileID: 21300000, guid: 95ecfddff4a88e941a9792e056553a0f, type: 2}
+    w: 52
+    h: 52
+    bx: 2
+    by: 14
+    bw: 36
+    bh: 36
+  - name: done_paint
+    sprite: {fileID: 21300000, guid: a3f92d8620a0eed40868e328ff5b5c7c, type: 2}
+    w: 95.125
+    h: 56
+    bx: 4
+    by: 4
+    bw: 87.125
+    bh: 44
+  - name: done_paint_press
+    sprite: {fileID: 21300000, guid: 2c10c381afc18b749bf9394c71516813, type: 2}
+    w: 95.125
+    h: 56
+    bx: 4
+    by: 4
+    bw: 87.125
+    bh: 44
+  - name: done_on
+    sprite: {fileID: 21300000, guid: 8371ef5995f719041a214a56b4cb774e, type: 2}
+    w: 128
+    h: 56
+    bx: 4
+    by: 4
+    bw: 120
+    bh: 44
+  - name: done_on_press
+    sprite: {fileID: 21300000, guid: 4050fb8c1ee4d6a4ca17b11caed5b7fc, type: 2}
+    w: 128
+    h: 56
+    bx: 4
+    by: 4
+    bw: 120
+    bh: 44
+  - name: done_off
+    sprite: {fileID: 21300000, guid: 2d1c8e1a5b410e843b969db970214dcb, type: 2}
+    w: 128
+    h: 56
+    bx: 4
+    by: 4
+    bw: 120
+    bh: 44
+  - name: done_off_press
+    sprite: {fileID: 21300000, guid: e22112c6ef1352f449c8e2014d34fce1, type: 2}
+    w: 128
+    h: 56
+    bx: 4
+    by: 4
+    bw: 120
+    bh: 44
+  - name: more
+    sprite: {fileID: 21300000, guid: 4db58113f3672bf439f06e41510ee387, type: 2}
+    w: 103.765625
+    h: 42
+    bx: 4
+    by: 4
+    bw: 95.765625
+    bh: 30
+  - name: more_press
+    sprite: {fileID: 21300000, guid: a3e5a656f521de04fbfd1edec7e2b81b, type: 2}
+    w: 103.765625
+    h: 42
+    bx: 4
+    by: 4
+    bw: 95.765625
+    bh: 30
+  - name: pack_chat_on
+    sprite: {fileID: 21300000, guid: ac0de5fbefb926f458e4cd868af7d232, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_chat
+    sprite: {fileID: 21300000, guid: 257b6ff6cdfd2e84a956e78e05e61359, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_sodas_on
+    sprite: {fileID: 21300000, guid: 1e655a4a4a2fa9d409a8da634a5f89b3, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_sodas
+    sprite: {fileID: 21300000, guid: 80747df1deadbb544a133ecf61848d8f, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_pastel90_on
+    sprite: {fileID: 21300000, guid: 456ffcb9369154b4b937fc433085e6a9, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_pastel90
+    sprite: {fileID: 21300000, guid: 11c1ae0ea412ccd43bff0a5b469f0cb1, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_neon90_on
+    sprite: {fileID: 21300000, guid: d7d264105beb52f45a8395f0c2cf2950, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_neon90
+    sprite: {fileID: 21300000, guid: b51339c3dbff319459dba6d980ac9801, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_retro_on
+    sprite: {fileID: 21300000, guid: 1c158f5c0e401064fb909f6e9281ca6b, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_retro
+    sprite: {fileID: 21300000, guid: c627a7aaf0da555499d13e75902a8775, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_seacats_on
+    sprite: {fileID: 21300000, guid: 0fe7f000ad0d2ce4eb80af7439546cae, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_seacats
+    sprite: {fileID: 21300000, guid: 527498ae2e2937a4fa6c9b5a5038816d, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_tapes_on
+    sprite: {fileID: 21300000, guid: eb873da000a399946b5da56197b2a60c, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_tapes
+    sprite: {fileID: 21300000, guid: 09361e0784fb28a4f8c975b48ce86a41, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: tile
+    sprite: {fileID: 21300000, guid: 37e65bf3523df6246ab73fdfe2d7d657, type: 2}
+    w: 66
+    h: 68
+    bx: 5
+    by: 4
+    bw: 56
+    bh: 56
+  - name: pill_pct
+    sprite: {fileID: 21300000, guid: 09cedea7d4a486d4c962a91bb8a2614d, type: 2}
+    w: 50
+    h: 23
+    bx: 0
+    by: 0
+    bw: 50
+    bh: 23
+  - name: pill_count
+    sprite: {fileID: 21300000, guid: a99213523556e1a4fb609f02364c647b, type: 2}
+    w: 45.609375
+    h: 24
+    bx: 0
+    by: 0
+    bw: 45.609375
+    bh: 24
+  - name: slider_track
+    sprite: {fileID: 21300000, guid: 3389d84c4f76e4449a9c1bc22684f15a, type: 2}
+    w: 280
+    h: 24
+    bx: 0
+    by: 0
+    bw: 280
+    bh: 22
+  - name: slider_fill
+    sprite: {fileID: 21300000, guid: da4fa0e1dbfe5634f9d27d9bcc2b3b55, type: 2}
+    w: 280
+    h: 24
+    bx: 0
+    by: 0
+    bw: 280
+    bh: 22
+  - name: slider_knob
+    sprite: {fileID: 21300000, guid: a2424e6d39993fd4b9f3e924d1cd09f5, type: 2}
+    w: 286
+    h: 36
+    bx: 6
+    by: 6
+    bw: 280
+    bh: 22
+  - name: tool_brush_on
+    sprite: {fileID: 21300000, guid: e9c08ecedc57fb245a140ffb3f81aed7, type: 2}
+    w: 74
+    h: 65
+    bx: 5
+    by: 4
+    bw: 64
+    bh: 52
+  - name: tool_sponge
+    sprite: {fileID: 21300000, guid: 9743f05e23c163a4798bdb2c2609e521, type: 2}
+    w: 74
+    h: 65
+    bx: 5
+    by: 4
+    bw: 64
+    bh: 52
+  - name: tool_flip
+    sprite: {fileID: 21300000, guid: 3d857ccd54649dd4198c4b981d20da92, type: 2}
+    w: 74
+    h: 65
+    bx: 5
+    by: 4
+    bw: 64
+    bh: 52
+  - name: tool_brush
+    sprite: {fileID: 21300000, guid: 74408a34f2057e94680f436347c72a8c, type: 2}
+    w: 74
+    h: 65
+    bx: 5
+    by: 4
+    bw: 64
+    bh: 52
+  - name: tool_sponge_on
+    sprite: {fileID: 21300000, guid: acc7e7cba67344f4eb7c3de0bee49120, type: 2}
+    w: 74
+    h: 65
+    bx: 5
+    by: 4
+    bw: 64
+    bh: 52
+  - name: ghost
+    sprite: {fileID: 21300000, guid: e4866b8dbb0f94641a2b566b34a16b90, type: 2}
+    w: 90
+    h: 92
+    bx: 18
+    by: 12
+    bw: 54
+    bh: 54
+  - name: glyph_pin
+    sprite: {fileID: 21300000, guid: 699a88d87af938d44a464dfacd24c024, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_palette
+    sprite: {fileID: 21300000, guid: 74901f88bdfc3a24ebc1d3786d4ef763, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_sparkle
+    sprite: {fileID: 21300000, guid: f5fd92e9e88427042b5379671dcf7ef0, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_sponge
+    sprite: {fileID: 21300000, guid: 96c4ea7329a119e4a9e93379eaa3e634, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_flip
+    sprite: {fileID: 21300000, guid: bd38a17b106fd3147b0949d7d9a87a4f, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_chat
+    sprite: {fileID: 21300000, guid: fc3fc58c641639d489b61791ca7f3692, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_sodas
+    sprite: {fileID: 21300000, guid: 973602a7abafc6a418db4d4ba0c07395, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_pastel90
+    sprite: {fileID: 21300000, guid: 8d1bd8387766a554eb231c7f1d1c2678, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_neon90
+    sprite: {fileID: 21300000, guid: 23004f3b4530185499e1381418157fc6, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_retro
+    sprite: {fileID: 21300000, guid: b8925e5eefa01644eaa7136743c6bde8, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_seacats
+    sprite: {fileID: 21300000, guid: a1d5e73f3a1c5dd4793c3562cb1a0fee, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_tapes
+    sprite: {fileID: 21300000, guid: ff1379ec658f7bf4bb659619c4fdcc9b, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_hintstar
+    sprite: {fileID: 21300000, guid: e7de302518c7f194298b0cf7e7593356, type: 2}
+    w: 50.8125
+    h: 79
+    bx: 4
+    by: 4
+    bw: 42.8125
+    bh: 71
+  - name: toast
+    sprite: {fileID: 21300000, guid: db9d3a1f18a0df041bcf3f65552010ec, type: 2}
+    w: 291.71875
+    h: 76.1875
+    bx: 20
+    by: 12
+    bw: 251.71875
+    bh: 38.1875
+  - name: done_paint_off
+    sprite: {fileID: 21300000, guid: 01df08ac2f768c84997df9d90f9cdac0, type: 2}
+    w: 95.125
+    h: 56
+    bx: 4
+    by: 4
+    bw: 87.125
+    bh: 44
+  - name: done_paint_off_press
+    sprite: {fileID: 21300000, guid: 22887723b1a23b84ea08fa9d4762e6bc, type: 2}
+    w: 95.125
+    h: 56
+    bx: 4
+    by: 4
+    bw: 87.125
+    bh: 44
+  - name: skip_paint
+    sprite: {fileID: 21300000, guid: 98adf1bad92cc0f40bcec8ae0da5c165, type: 2}
+    w: 69.328125
+    h: 55
+    bx: 4
+    by: 4
+    bw: 61.328125
+    bh: 43
+  - name: skip_paint_press
+    sprite: {fileID: 21300000, guid: a9f8ef2456feac242bb466063996b67e, type: 2}
+    w: 69.328125
+    h: 55
+    bx: 4
+    by: 4
+    bw: 61.328125
+    bh: 43
+  - name: skip
+    sprite: {fileID: 21300000, guid: 1a6002255ab552848b80a0933096b202, type: 2}
+    w: 128
+    h: 55
+    bx: 4
+    by: 4
+    bw: 120
+    bh: 43
+  - name: skip_press
+    sprite: {fileID: 21300000, guid: 1c0d6db0516daf94db2779c6fce18f2b, type: 2}
+    w: 128
+    h: 55
+    bx: 4
+    by: 4
+    bw: 120
+    bh: 43
+  - name: glyph_air
+    sprite: {fileID: 21300000, guid: f080490289fd0414f8a69c8a7fec2d59, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_wire
+    sprite: {fileID: 21300000, guid: 591a864ae2884ed49bd384c37cc630ab, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_vacuum
+    sprite: {fileID: 21300000, guid: e844a124bce51364fb6f8c10502ec19b, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_scraper
+    sprite: {fileID: 21300000, guid: 49faf0bb32a24bb44a0658a18c16214a, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_spray
+    sprite: {fileID: 21300000, guid: 6e8440a0ae4c6aa449abfd06fc4c2124, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_refinish
+    sprite: {fileID: 21300000, guid: c0ac44f31d3165e429ee97920624db22, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: glyph_sand
+    sprite: {fileID: 21300000, guid: 6591b3ab6ff974f47aec84759543bc69, type: 2}
+    w: 78.5625
+    h: 79
+    bx: 4
+    by: 4
+    bw: 70.5625
+    bh: 71
+  - name: pack_gadgets
+    sprite: {fileID: 21300000, guid: 52ad95a82654ba64c89d0aea93fad086, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_gadgets_on
+    sprite: {fileID: 21300000, guid: b594d1ecbd62e1744a7f1eea183ed7dc, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_happy
+    sprite: {fileID: 21300000, guid: e10e20316d072fa4ea1487083da7fa35, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_happy_on
+    sprite: {fileID: 21300000, guid: 0886c3a2bc64b5846b43582b50cee21e, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_shopbadges
+    sprite: {fileID: 21300000, guid: c9d00eb15a16e4d4abe98751c8e3ae7f, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_shopbadges_on
+    sprite: {fileID: 21300000, guid: 8452e1b82bdad2c4e99ba06d8d5119b5, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_kidmoods
+    sprite: {fileID: 21300000, guid: e8fb88fbba7c42247bc48ecb7274e5fb, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_kidmoods_on
+    sprite: {fileID: 21300000, guid: 42c1f6e0872d79c4ba8f451aa1782c86, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_animals
+    sprite: {fileID: 21300000, guid: 2518e64a22829d64bac4e19711394fac, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_animals_on
+    sprite: {fileID: 21300000, guid: 4fa49973e79adb943bdf54e5ee87cd80, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_comic
+    sprite: {fileID: 21300000, guid: 59df7fbe41d851641996b3a521a6acf1, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  - name: pack_comic_on
+    sprite: {fileID: 21300000, guid: 6d95b635696755545bd0bc3681eea79e, type: 2}
+    w: 46.21875
+    h: 38
+    bx: 4
+    by: 4
+    bw: 38.21875
+    bh: 30
+  stickers:
+  - id: heart
+    pack: chat
+    name: heart
+    sprite: {fileID: 21300000, guid: a109e2a9b49614e42b6cb16600135239, type: 2}
+  - id: like
+    pack: chat
+    name: thumbs up
+    sprite: {fileID: 21300000, guid: 0c626a0178138944db51ebade2b8a746, type: 2}
+  - id: laugh
+    pack: chat
+    name: tears of joy
+    sprite: {fileID: 21300000, guid: 4f7292aa18088f54e848f2b803662078, type: 2}
+  - id: sparkle
+    pack: chat
+    name: sparkles
+    sprite: {fileID: 21300000, guid: bfd1db16b3d6b7d4884ad420887cc87d, type: 2}
+  - id: fire
+    pack: chat
+    name: fire
+    sprite: {fileID: 21300000, guid: cab02d6aab3902a4d83224d40a9cb3ae, type: 2}
+  - id: star
+    pack: chat
+    name: smiling star
+    sprite: {fileID: 21300000, guid: b019c32d5cf0a1a4b8335aab01c5efb8, type: 2}
+  - id: rainbow
+    pack: chat
+    name: rainbow
+    sprite: {fileID: 21300000, guid: 0e9464bf9ea33be46a239256948e7da6, type: 2}
+  - id: flower
+    pack: chat
+    name: flower
+    sprite: {fileID: 21300000, guid: d22258a503e657541a10b351abc649b3, type: 2}
+  - id: cool
+    pack: chat
+    name: cool face
+    sprite: {fileID: 21300000, guid: 61f568099e993a843bf26361b8f5aa4c, type: 2}
+  - id: catface
+    pack: chat
+    name: ginger cat
+    sprite: {fileID: 21300000, guid: d17c9a014ef5fec49bb983ee5c35c0ef, type: 2}
+  - id: music
+    pack: chat
+    name: music notes
+    sprite: {fileID: 21300000, guid: 024be9d34c6805748b3aee7540021c4b, type: 2}
+  - id: screw
+    pack: chat
+    name: screw
+    sprite: {fileID: 21300000, guid: 55bb6444599200f40a9e44ddce8a490a, type: 2}
+  - id: cat_jelly
+    pack: seacats
+    name: jellyfish kitty
+    sprite: {fileID: 21300000, guid: 817d4624467a4b24abaed9342943fdb2, type: 2}
+  - id: cat_turtle
+    pack: seacats
+    name: turtle kitty
+    sprite: {fileID: 21300000, guid: a955886f537dbeb4892c263fc19e11ea, type: 2}
+  - id: cat_star
+    pack: seacats
+    name: starfish kitty
+    sprite: {fileID: 21300000, guid: bdb57ab715633254d8ecbe06f5d4f4a0, type: 2}
+  - id: cat_penguin
+    pack: seacats
+    name: penguin kitty
+    sprite: {fileID: 21300000, guid: ce95223ecd0ff774da2324d869bb1fd1, type: 2}
+  - id: cat_seal
+    pack: seacats
+    name: seal kitty
+    sprite: {fileID: 21300000, guid: 7fb1fc42bb66e9b4fa5002f5268a497d, type: 2}
+  - id: can_peach
+    pack: sodas
+    name: peach soda
+    sprite: {fileID: 21300000, guid: 65e6af641953315429d75f6be9703186, type: 2}
+  - id: can_grape
+    pack: sodas
+    name: grape soda
+    sprite: {fileID: 21300000, guid: 8ca910e3b93535b42b243f07929acccf, type: 2}
+  - id: can_cherry
+    pack: sodas
+    name: cherry soda
+    sprite: {fileID: 21300000, guid: b254a5b2b36d0a14ca1330b49244f9d7, type: 2}
+  - id: can_kiwi
+    pack: sodas
+    name: kiwi soda
+    sprite: {fileID: 21300000, guid: 5609e940e61c0dd4588941c52de35d46, type: 2}
+  - id: can_ramune
+    pack: sodas
+    name: ramune
+    sprite: {fileID: 21300000, guid: 9f26dd154c307cb4f9b261ec503a2743, type: 2}
+  - id: rt_flip
+    pack: retro
+    name: blue flip phone
+    sprite: {fileID: 21300000, guid: e6e97080da03ddd4fb06e51756f638fe, type: 2}
+  - id: rt_strawphone
+    pack: retro
+    name: strawberry phone
+    sprite: {fileID: 21300000, guid: f2329186e8b77324cb624bbf4f1d44ee, type: 2}
+  - id: rt_frogphone
+    pack: retro
+    name: frog phone
+    sprite: {fileID: 21300000, guid: 68527c04495610042b19917f1528ca17, type: 2}
+  - id: rt_camera
+    pack: retro
+    name: kitty camera
+    sprite: {fileID: 21300000, guid: 40e47fd5ca4cc89438f329b0f67cf994, type: 2}
+  - id: rt_gamebox
+    pack: retro
+    name: bunny handheld
+    sprite: {fileID: 21300000, guid: acaf5a1c461cc5d4b9c11e3ffc942561, type: 2}
+  - id: pk_cdplayer
+    pack: pastel90
+    name: pink CD player
+    sprite: {fileID: 21300000, guid: 3f1802b2e5bd2034284c0890339b0d76, type: 2}
+  - id: pk_instant
+    pack: pastel90
+    name: instant camera
+    sprite: {fileID: 21300000, guid: 745acded183155849b8712f1fd975948, type: 2}
+  - id: pk_clip
+    pack: pastel90
+    name: butterfly clip
+    sprite: {fileID: 21300000, guid: ff1f78ee1a6bb8f41838d3fc1620e837, type: 2}
+  - id: pk_glasses
+    pack: pastel90
+    name: heart glasses
+    sprite: {fileID: 21300000, guid: 23f7938bc6b86bf46aef41c7561b97a0, type: 2}
+  - id: pk_lolly
+    pack: pastel90
+    name: lollipop
+    sprite: {fileID: 21300000, guid: b208f3beb8e8c0c47b82c2a53ff1f574, type: 2}
+  - id: nn_walkman
+    pack: neon90
+    name: tape player
+    sprite: {fileID: 21300000, guid: 54aa3f5e0d40df748b4c4010c628d379, type: 2}
+  - id: nn_instant
+    pack: neon90
+    name: instant camera
+    sprite: {fileID: 21300000, guid: 09a1bcad35c02374bb7dbe8128ca66a2, type: 2}
+  - id: nn_tv
+    pack: neon90
+    name: rabbit-ear TV
+    sprite: {fileID: 21300000, guid: da0ccb0da5079bc49aebe9f2fd458a4a, type: 2}
+  - id: nn_joystick
+    pack: neon90
+    name: joystick
+    sprite: {fileID: 21300000, guid: dd28689a96e470c4fa736f3d3a7ec953, type: 2}
+  - id: nn_arcade
+    pack: neon90
+    name: arcade cabinet
+    sprite: {fileID: 21300000, guid: 72652b51a8c70154d97214782836d120, type: 2}
+  - id: tp_berry
+    pack: tapes
+    name: strawberry tape
+    sprite: {fileID: 21300000, guid: 7e21bb19aab8f2349b8fa6a993b3e638, type: 2}
+  - id: tp_night
+    pack: tapes
+    name: moonlight tape
+    sprite: {fileID: 21300000, guid: b38bb278d60bc9549a064f242998a747, type: 2}
+  - id: tp_rainbow
+    pack: tapes
+    name: rainbow tape
+    sprite: {fileID: 21300000, guid: 969bc9de7a48deb4e9a0743f3ea7be88, type: 2}
+  - id: tp_cat
+    pack: tapes
+    name: black cat tape
+    sprite: {fileID: 21300000, guid: 1d357871b4a3fa543a5a34b5c725fbaa, type: 2}
+  - id: tp_bee
+    pack: tapes
+    name: honeybee tape
+    sprite: {fileID: 21300000, guid: 11d36345ac4ee1b428f34ef1ee0a3fd4, type: 2}
+  - id: gd_camera
+    pack: gadgets
+    name: flash camera
+    sprite: {fileID: 21300000, guid: ba29e0ebb1a0d184ab5f1f502c6d190e, type: 2}
+  - id: gd_instant
+    pack: gadgets
+    name: instant camera
+    sprite: {fileID: 21300000, guid: a3035b63fa016a049bbb896c78a368e4, type: 2}
+  - id: gd_headphones
+    pack: gadgets
+    name: headphones
+    sprite: {fileID: 21300000, guid: f5c2f8069072bec40b19cd1ac54de3c5, type: 2}
+  - id: gd_gamepad
+    pack: gadgets
+    name: gamepad
+    sprite: {fileID: 21300000, guid: 283b63f28778de24ca88f8a4d79e4dc4, type: 2}
+  - id: gd_laptop
+    pack: gadgets
+    name: pixel heart laptop
+    sprite: {fileID: 21300000, guid: e6b7dffa13ebdd74e9ebdae254b26f15, type: 2}
+  - id: gd_tv
+    pack: gadgets
+    name: smiling TV
+    sprite: {fileID: 21300000, guid: 45cb7feb0615f214ca077c1cbec47b98, type: 2}
+  - id: hc_robot
+    pack: gadgets
+    name: robot head
+    sprite: {fileID: 21300000, guid: 30f05f63ed3ed534c92bde8abf35543d, type: 2}
+  - id: hc_cactus
+    pack: gadgets
+    name: potted cactus
+    sprite: {fileID: 21300000, guid: 48f9e061767f5cd41bf3c17b9efd0862, type: 2}
+  - id: hc_skateboard
+    pack: gadgets
+    name: skateboard
+    sprite: {fileID: 21300000, guid: 4e70fc44af56cf34480862bf74e1f313, type: 2}
+  - id: hc_mug
+    pack: gadgets
+    name: heart mug
+    sprite: {fileID: 21300000, guid: 5407c4083317c104ab4cbb3960f641d3, type: 2}
+  - id: hc_pizza
+    pack: happy
+    name: pizza slice
+    sprite: {fileID: 21300000, guid: 4bf5b645b90668244ab13f224332a197, type: 2}
+  - id: hc_bolt
+    pack: happy
+    name: lightning bolt
+    sprite: {fileID: 21300000, guid: 2d748a430255d984b870fddb5aea8fc6, type: 2}
+  - id: bd_open
+    pack: shopbadges
+    name: OPEN
+    sprite: {fileID: 21300000, guid: 8e207e8e2e015bc4389911eed64ace40, type: 2}
+  - id: bd_fixit
+    pack: shopbadges
+    name: FIX IT SHOP
+    sprite: {fileID: 21300000, guid: 9dff7e6b18ec6a64b800cddb03b2ed87, type: 2}
+  - id: bd_service
+    pack: shopbadges
+    name: SERVICE & UPGRADE
+    sprite: {fileID: 21300000, guid: 6f103b2d52e0fc244b35c24fe4164a97, type: 2}
+  - id: bd_est2000
+    pack: shopbadges
+    name: EST. 2000
+    sprite: {fileID: 21300000, guid: b5009ec6fe0a2f84d9d3ef0968e624e0, type: 2}
+  - id: bd_goodcond
+    pack: shopbadges
+    name: GOOD CONDITION
+    sprite: {fileID: 21300000, guid: 4a2d35a38d440f44e8d2dc39c01c987b, type: 2}
+  - id: bd_reuse
+    pack: shopbadges
+    name: REPAIR REUSE
+    sprite: {fileID: 21300000, guid: 8c526ca54a39a48469374ac8071425dd, type: 2}
+  - id: bd_oldtech
+    pack: shopbadges
+    name: OLD TECH NEW LIFE
+    sprite: {fileID: 21300000, guid: c7de7137a5b313042bc26096d8cd95e2, type: 2}
+  - id: bd_diy
+    pack: shopbadges
+    name: DIY CORNER
+    sprite: {fileID: 21300000, guid: dc24af9a0c14d5548b8c93caf8082dd9, type: 2}
+  - id: rs_vintage
+    pack: shopbadges
+    name: VINTAGE
+    sprite: {fileID: 21300000, guid: db98dbad48b488b4187ed1ef8ba3f16e, type: 2}
+  - id: rs_retrotech
+    pack: shopbadges
+    name: RETRO TECH
+    sprite: {fileID: 21300000, guid: d85438c7479884d46812cfe4be3d4b15, type: 2}
+  - id: rs_warning
+    pack: happy
+    name: lightning warning
+    sprite: {fileID: 21300000, guid: bd2a09e06f3d719419f1ace71ad12400, type: 2}
+  - id: rs_stayloud
+    pack: happy
+    name: Stay Loud
+    sprite: {fileID: 21300000, guid: de9f718096fbf584ca8c4967a0b26a06, type: 2}
+  - id: rs_wink
+    pack: happy
+    name: wink smiley
+    sprite: {fileID: 21300000, guid: f0fb8dea9b7de144485158a4ea52db94, type: 2}
+  - id: rs_groove
+    pack: happy
+    name: Groove Club
+    sprite: {fileID: 21300000, guid: fb150305bf0a9f14da3906c39628e9dd, type: 2}
+  - id: rs_playallday
+    pack: happy
+    name: PLAY ALL DAY
+    sprite: {fileID: 21300000, guid: 5c5717fe042fb9144a15b0aa590092cd, type: 2}
+  - id: rs_goodvibes
+    pack: happy
+    name: Good Vibes
+    sprite: {fileID: 21300000, guid: 89d6df1663c401945b62da82e19c7239, type: 2}
+  - id: km_nice
+    pack: kidmoods
+    name: NICE! wink
+    sprite: {fileID: 21300000, guid: 075883964e41e6648a38d06d291384bc, type: 2}
+  - id: km_music
+    pack: kidmoods
+    name: headphones music
+    sprite: {fileID: 21300000, guid: 04efbc5ca969ca74abfe9b13d9115aea, type: 2}
+  - id: km_omg
+    pack: kidmoods
+    name: OMG!
+    sprite: {fileID: 21300000, guid: fc42f14330f5ff244877ace092c66e0b, type: 2}
+  - id: km_burger
+    pack: kidmoods
+    name: burger
+    sprite: {fileID: 21300000, guid: ab6cd728ab204b94d977de8372ea94c4, type: 2}
+  - id: km_sleepy
+    pack: kidmoods
+    name: sleepy ZZZ
+    sprite: {fileID: 21300000, guid: 69e04ffe2d967ae4f971399a0050352b, type: 2}
+  - id: km_go
+    pack: kidmoods
+    name: GO! star eyes
+    sprite: {fileID: 21300000, guid: 75f992b0d9f4940429ae5d1229c8b32c, type: 2}
+  - id: km_think
+    pack: kidmoods
+    name: thinking
+    sprite: {fileID: 21300000, guid: ccc1602d955f11242b75ba16727c8530, type: 2}
+  - id: km_gamer
+    pack: kidmoods
+    name: angry gamer
+    sprite: {fileID: 21300000, guid: 36190b23c4390284ba9b7badd5ad9453, type: 2}
+  - id: km_lol
+    pack: kidmoods
+    name: LOL!
+    sprite: {fileID: 21300000, guid: 9b2326caa98d894409694a19f2168a33, type: 2}
+  - id: km_kiss
+    pack: kidmoods
+    name: heart glasses kiss
+    sprite: {fileID: 21300000, guid: db9fbcb11d26b1741b38acc6833236cc, type: 2}
+  - id: an_koala
+    pack: animals
+    name: sleepy koala
+    sprite: {fileID: 21300000, guid: d697cca069b2c284a9bd85c431a1012a, type: 2}
+  - id: an_flamingo
+    pack: animals
+    name: fancy flamingo
+    sprite: {fileID: 21300000, guid: ed3a9a52ede8aa24dacae33f3e2fd807, type: 2}
+  - id: an_croc
+    pack: animals
+    name: SNAP croc
+    sprite: {fileID: 21300000, guid: 181cf2a74e9f063469c303c434a4fc5a, type: 2}
+  - id: an_hedgehog
+    pack: animals
+    name: PRICKLY hedgehog
+    sprite: {fileID: 21300000, guid: 46f76d9869764a646a1fb1e2b6910b31, type: 2}
+  - id: an_whale
+    pack: animals
+    name: SPLASH whale
+    sprite: {fileID: 21300000, guid: a2c42928b07ff8941ac8c970fe519646, type: 2}
+  - id: an_fox
+    pack: animals
+    name: CLEVER fox
+    sprite: {fileID: 21300000, guid: 865f890cdbc16cd48be45358b25d7586, type: 2}
+  - id: an_penguin
+    pack: animals
+    name: CHILL penguin
+    sprite: {fileID: 21300000, guid: f4a12a72108738d44ab8d6fca8aa06ae, type: 2}
+  - id: an_bunny
+    pack: animals
+    name: HOP bunny
+    sprite: {fileID: 21300000, guid: de52f65c891b2da428e128c6a14e31b0, type: 2}
+  - id: an_octopus
+    pack: animals
+    name: sailor octopus
+    sprite: {fileID: 21300000, guid: c52590296dfce364bbb47bb0528552ed, type: 2}
+  - id: an_tiger
+    pack: animals
+    name: ROAR tiger
+    sprite: {fileID: 21300000, guid: b08a1536e8c1f5a4bb3469cdb2c0573b, type: 2}
+  - id: cs_wowza
+    pack: comic
+    name: WOWZA!
+    sprite: {fileID: 21300000, guid: adafadd613974fe419a25da4f11ae183, type: 2}
+  - id: cs_nope
+    pack: comic
+    name: NOPE!
+    sprite: {fileID: 21300000, guid: 4eb957d546398e44490aa487415d9925, type: 2}
+  - id: cs_radday
+    pack: comic
+    name: RAD DAY
+    sprite: {fileID: 21300000, guid: 455cae9e6303e704a8b4e853e7b43d4e, type: 2}
+  - id: cs_sowhat
+    pack: comic
+    name: SO WHAT?
+    sprite: {fileID: 21300000, guid: 51b80a89076e4a744a85920c5a481b25, type: 2}
+  - id: cs_lucky
+    pack: comic
+    name: LUCKY ME
+    sprite: {fileID: 21300000, guid: 4eaa4a8776a56744b82ecfd4dde87829, type: 2}
+  - id: cs_chill
+    pack: comic
+    name: CHILL OUT
+    sprite: {fileID: 21300000, guid: 260952adfdc90bc4b908acb7b7db378a, type: 2}
+  - id: cs_boom
+    pack: comic
+    name: BOOM!
+    sprite: {fileID: 21300000, guid: 73c3ce63b3661c540ab2481450567f78, type: 2}
+  - id: cs_letsgo
+    pack: comic
+    name: LET'S GO
+    sprite: {fileID: 21300000, guid: 64e7a9476aaf0604db2928a2c87f6c19, type: 2}
+  - id: cs_yikes
+    pack: comic
+    name: YIKES!
+    sprite: {fileID: 21300000, guid: 906072734cca1af4ca29948b0ed83dd7, type: 2}
+  - id: cs_okay
+    pack: comic
+    name: OKAY OKAY
+    sprite: {fileID: 21300000, guid: c7ad4a0f4c6ad474d9e24e258fd5c1e9, type: 2}

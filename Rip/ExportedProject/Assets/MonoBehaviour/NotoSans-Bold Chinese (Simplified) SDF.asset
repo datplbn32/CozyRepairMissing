@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -667331979, guid: 67dfb1fdfb2b407222eda8e23ac8b724, type: 3}
+  m_Name: NotoSans-Bold Chinese (Simplified) SDF
+  m_EditorClassIdentifier:
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: Go Noto Kurrent-Bold
+    m_StyleName: Bold
+    m_PointSize: 39
+    m_Scale: 0.82
+    m_UnitsPerEM: 1000
+    m_LineHeight: 49.031998
+    m_AscentLine: 38.483997
+    m_CapLine: 26
+    m_MeanLine: 20
+    m_Baseline: -4.04
+    m_DescentLine: -20.27
+    m_SuperscriptOffset: 38.483997
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -10.547999
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -4.5
+    m_UnderlineThickness: 1.8
+    m_StrikethroughOffset: 8
+    m_StrikethroughThickness: 1.8
+    m_TabWidth: 9
+  m_Material: {fileID: 2100000, guid: a9e8d7bc0d05a6446af96c774c3abad3, type: 2}
+  m_SourceFontFileGUID: 9968bbcee520c664680029984d53bbd2
+  m_CreationSettings:
+    sourceFontFileName:
+    sourceFontFileGUID: 9968bbcee520c664680029984d53bbd2
+    faceIndex: 0
+    pointSizeSamplingMode: 0
+    pointSize: 36
+    padding: 5
+    paddingMode: 2
+    packingMode: 0
+    atlasWidth: 1024
+    atlasHeight: 1024
+    characterSetSelectionMode: 7
+    characterSequence: "\t\n\n !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFHIKLMNOPRSTUVWY[\\]^_`abcdefhiklmnoprstuvwy{|}~ «·»؟ـ  ​‌‍‎‏–—‘’“”•…‪‫‬‭‮ ⁠、。〈〉《》【】〔〕一下不与且个中丰为么书买了于享人从他代以们件价伍众会传位低体你佳使供保信值做停像優允充免入全关其冻准出击分列创删利别到制前办功加务动助励包匙升卡即厚去友发取受只可台合名后向吗否含启告员命啦喜器团国在型堂备外多大天失头奇奖好如始姓子字存季完定宝实客宣家寻导将小尚尝就属已币帮幅平并广底店度廓建开弃当待很得徽必怎总恭息您惠想戏成我或战户所打找把折拒择挑捆据排接推描提插搜攀收改放政效数整文料新旅无日时明是晋暂更最有朋服期木未末本束条极果架某样框榜横次欢款正殊每民水求没法活消添游满激火点焰特独玩现球生用由畅登的直相省看码硬确祈祝离私秩积称移程稍空立章端笔符第等策简箱类索级经绑结给绝统继绩续编置者聊联胜能自至舞节获藏行补表要觉解触言计认许设证评试语说请谢败购费资赛赢超足轮轻载辈辑输达过迎运这连述送选通造部里金錢钥铺销锁锤长闯间队降限除隐集需页顶顺须领额首！（），：；？"
+    referencedFontAssetGUID: c554098bcf56002449a47f26ccc99698
+    referencedTextAssetGUID:
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4165
+    includeFontFeatures: 0
+  m_SourceFontFile: {fileID: 12800000, guid: 4cd5a0cbd62718544ae54d4be6d81d92, type: 3}
+  m_SourceFontFilePath:
+  m_AtlasPopulationMode: 1
+  InternalDynamicOS: 0
+  m_GlyphTable: []
+  m_CharacterTable: []
+  m_AtlasTextures:
+  - {fileID: 2800000, guid: f35a5e27ec44cc54b98b5ff7a4c48615, type: 3}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 1
+  m_GetFontFeatures: 0
+  m_ClearDynamicDataOnBuild: 1
+  m_AtlasWidth: 1024
+  m_AtlasHeight: 1024
+  m_AtlasPadding: 5
+  m_AtlasRenderMode: 4165
+  m_UsedGlyphRects: []
+  m_FreeGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 1023
+    m_Height: 1023
+  m_FontFeatureTable:
+    m_MultipleSubstitutionRecords: []
+    m_LigatureSubstitutionRecords: []
+    m_GlyphPairAdjustmentRecords: []
+    m_MarkToBaseAdjustmentRecords: []
+    m_MarkToMarkAdjustmentRecords: []
+  m_ShouldReimportFontFeatures: 0
+  m_FallbackFontAssetTable: []
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 1
+  boldSpacing: 0
+  italicStyle: 35
+  tabSize: 10
+  m_fontInfo:
+    Name:
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  fallbackFontAssets: []
+  atlas: {fileID: 0}

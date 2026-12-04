@@ -1,0 +1,94 @@
+{
+ "note": "cardboardBox(r) of shop.ts, built closed (no tape: Unity draws it), three.js space (Unity: negate x). Sizes scale with r (t = max(0.05, 0.04 r)); lidTop measured off the closed long flaps (h + t). The long flaps (axis x) meet in a seam along x.",
+ "r": 4.4761,
+ "w": 5.5952,
+ "d": 4.2523,
+ "h": 3.4914,
+ "t": 0.179,
+ "lidTop": 3.6704,
+ "seam": "x",
+ "kinds": [
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "G2",
+  "G2",
+  "G3",
+  "G2",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "G0",
+  "M"
+ ],
+ "flaps": [
+  {
+   "name": "flapS_n1",
+   "axis": "z",
+   "position": [
+    -2.7081,
+    3.4144,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flapS_p1",
+   "axis": "z",
+   "position": [
+    2.7081,
+    3.4144,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flapL_n1",
+   "axis": "x",
+   "position": [
+    0,
+    3.5809,
+    -2.0366
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flapL_p1",
+   "axis": "x",
+   "position": [
+    0,
+    3.5809,
+    2.0366
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "strips": []
+}

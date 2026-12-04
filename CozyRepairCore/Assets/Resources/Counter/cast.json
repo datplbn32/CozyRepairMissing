@@ -1,0 +1,1971 @@
+{
+ "note": "src/cast.ts CAST (pose art in px: w, h, anchor = middle of the body + floor line, face, dx/dy) and ALIAS; files: which pictures exist",
+ "cast": {
+  "tung": {
+   "name": "Theo",
+   "ref": 720,
+   "stature": 1,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "happy",
+    "cheer": "happy",
+    "wave": "happy",
+    "laugh": [
+     "smirk",
+     "happy"
+    ],
+    "smirk": "smirk",
+    "proud": "smirk",
+    "shy": [
+     "smirk",
+     "neutral"
+    ],
+    "worried": [
+     "tired",
+     "serious"
+    ],
+    "sad": "tired",
+    "tired": "tired",
+    "thinking": [
+     "serious",
+     "neutral"
+    ],
+    "serious": "serious",
+    "annoyed": "serious",
+    "surprised": "neutral"
+   },
+   "poses": {
+    "neutral": {
+     "w": 224,
+     "h": 749,
+     "anchor": [
+      118,
+      742
+     ],
+     "face": [
+      104,
+      61
+     ]
+    },
+    "smirk": {
+     "w": 228,
+     "h": 729,
+     "anchor": [
+      100,
+      722
+     ],
+     "face": [
+      87,
+      61
+     ]
+    },
+    "tired": {
+     "w": 203,
+     "h": 729,
+     "anchor": [
+      94,
+      722
+     ],
+     "face": [
+      92,
+      61
+     ]
+    },
+    "happy": {
+     "w": 271,
+     "h": 734,
+     "anchor": [
+      128,
+      727
+     ],
+     "face": [
+      102,
+      61
+     ]
+    },
+    "serious": {
+     "w": 244,
+     "h": 736,
+     "anchor": [
+      122,
+      727
+     ],
+     "face": [
+      111,
+      61
+     ]
+    }
+   }
+  },
+  "milo": {
+   "name": "Milo",
+   "ref": 663,
+   "stature": 0.78,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": [
+     "neutral",
+     "playful"
+    ],
+    "happy": [
+     "excited",
+     "playful"
+    ],
+    "cheer": "cheer",
+    "wave": [
+     "excited",
+     "cheer"
+    ],
+    "laugh": [
+     "playful",
+     "excited"
+    ],
+    "smirk": "playful",
+    "proud": [
+     "cheer",
+     "excited"
+    ],
+    "shy": "playful",
+    "worried": [
+     "thinking",
+     "surprised"
+    ],
+    "sad": "thinking",
+    "tired": "neutral",
+    "thinking": "thinking",
+    "serious": "thinking",
+    "annoyed": "thinking",
+    "surprised": "surprised"
+   },
+   "poses": {
+    "neutral": {
+     "w": 210,
+     "h": 675,
+     "anchor": [
+      105,
+      668
+     ],
+     "face": [
+      105,
+      56
+     ]
+    },
+    "playful": {
+     "w": 219,
+     "h": 674,
+     "anchor": [
+      110,
+      667
+     ],
+     "face": [
+      121,
+      56
+     ]
+    },
+    "excited": {
+     "w": 190,
+     "h": 676,
+     "anchor": [
+      95,
+      670
+     ],
+     "face": [
+      93,
+      56
+     ]
+    },
+    "cheer": {
+     "w": 360,
+     "h": 800,
+     "anchor": [
+      166,
+      794
+     ],
+     "face": [
+      177,
+      117
+     ]
+    },
+    "surprised": {
+     "w": 215,
+     "h": 676,
+     "anchor": [
+      106,
+      670
+     ],
+     "face": [
+      104,
+      56
+     ]
+    },
+    "thinking": {
+     "w": 193,
+     "h": 677,
+     "anchor": [
+      97,
+      670
+     ],
+     "face": [
+      91,
+      56
+     ]
+    }
+   }
+  },
+  "lan": {
+   "name": "Nora",
+   "ref": 720,
+   "stature": 0.97,
+   "face": 120,
+   "fallback": "teasing",
+   "expr": {
+    "neutral": "teasing",
+    "happy": [
+     "laugh",
+     "excited"
+    ],
+    "cheer": "excited",
+    "wave": [
+     "excited",
+     "laugh"
+    ],
+    "laugh": "laugh",
+    "smirk": "teasing",
+    "proud": "teasing",
+    "shy": [
+     "laugh",
+     "teasing"
+    ],
+    "worried": "worried",
+    "sad": "worried",
+    "tired": [
+     "worried",
+     "annoyed"
+    ],
+    "thinking": [
+     "teasing",
+     "worried"
+    ],
+    "serious": "annoyed",
+    "annoyed": "annoyed",
+    "surprised": "surprised"
+   },
+   "poses": {
+    "laugh": {
+     "w": 301,
+     "h": 735,
+     "anchor": [
+      151,
+      727
+     ],
+     "face": [
+      153,
+      61
+     ]
+    },
+    "surprised": {
+     "w": 213,
+     "h": 731,
+     "anchor": [
+      111,
+      724
+     ],
+     "face": [
+      69,
+      61
+     ]
+    },
+    "excited": {
+     "w": 203,
+     "h": 735,
+     "anchor": [
+      96,
+      727
+     ],
+     "face": [
+      100,
+      61
+     ]
+    },
+    "teasing": {
+     "w": 201,
+     "h": 734,
+     "anchor": [
+      90,
+      726
+     ],
+     "face": [
+      89,
+      61
+     ]
+    },
+    "worried": {
+     "w": 201,
+     "h": 734,
+     "anchor": [
+      101,
+      726
+     ],
+     "face": [
+      99,
+      61
+     ]
+    },
+    "annoyed": {
+     "w": 199,
+     "h": 738,
+     "anchor": [
+      94,
+      729
+     ],
+     "face": [
+      73,
+      61
+     ]
+    }
+   }
+  },
+  "hanh": {
+   "name": "Evelyn",
+   "ref": 720,
+   "stature": 0.92,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": [
+     "wave",
+     "neutral"
+    ],
+    "cheer": [
+     "proud",
+     "laugh"
+    ],
+    "wave": "wave",
+    "laugh": [
+     "laugh",
+     "proud"
+    ],
+    "smirk": "neutral",
+    "proud": "proud",
+    "shy": "neutral",
+    "worried": "worried",
+    "sad": "worried",
+    "tired": "worried",
+    "thinking": [
+     "worried",
+     "neutral"
+    ],
+    "serious": "neutral",
+    "annoyed": "worried",
+    "surprised": [
+     "proud",
+     "wave"
+    ]
+   },
+   "poses": {
+    "neutral": {
+     "w": 260,
+     "h": 734,
+     "anchor": [
+      130,
+      727
+     ],
+     "face": [
+      123,
+      61
+     ]
+    },
+    "wave": {
+     "w": 316,
+     "h": 735,
+     "anchor": [
+      162,
+      727
+     ],
+     "face": [
+      148,
+      61
+     ]
+    },
+    "worried": {
+     "w": 259,
+     "h": 729,
+     "anchor": [
+      131,
+      721
+     ],
+     "face": [
+      130,
+      61
+     ]
+    },
+    "laugh": {
+     "w": 307,
+     "h": 736,
+     "anchor": [
+      137,
+      729
+     ],
+     "face": [
+      158,
+      61
+     ]
+    },
+    "sit": {
+     "w": 284,
+     "h": 594,
+     "anchor": [
+      147,
+      586
+     ],
+     "face": [
+      144,
+      61
+     ]
+    },
+    "proud": {
+     "w": 302,
+     "h": 738,
+     "anchor": [
+      100,
+      731
+     ],
+     "face": [
+      76,
+      88
+     ]
+    }
+   }
+  },
+  "lyra": {
+   "name": "Lyra",
+   "ref": 720,
+   "stature": 0.98,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "happy",
+    "cheer": "happy",
+    "wave": "happy",
+    "laugh": [
+     "happy",
+     "smirk"
+    ],
+    "smirk": "smirk",
+    "proud": "smirk",
+    "shy": "smirk",
+    "worried": "serious",
+    "sad": "serious",
+    "tired": "serious",
+    "thinking": [
+     "serious",
+     "neutral"
+    ],
+    "serious": "serious",
+    "annoyed": "serious",
+    "surprised": "neutral"
+   },
+   "poses": {
+    "neutral": {
+     "w": 303,
+     "h": 735,
+     "anchor": [
+      156,
+      727
+     ],
+     "face": [
+      147,
+      61
+     ]
+    },
+    "smirk": {
+     "w": 319,
+     "h": 731,
+     "anchor": [
+      195,
+      723
+     ],
+     "face": [
+      206,
+      61
+     ]
+    },
+    "happy": {
+     "w": 293,
+     "h": 726,
+     "anchor": [
+      147,
+      718
+     ],
+     "face": [
+      125,
+      61
+     ]
+    },
+    "serious": {
+     "w": 268,
+     "h": 751,
+     "anchor": [
+      132,
+      743
+     ],
+     "face": [
+      144,
+      61
+     ]
+    }
+   }
+  },
+  "phuc": {
+   "name": "Oscar",
+   "ref": 720,
+   "stature": 0.95,
+   "face": 125,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "happy",
+    "cheer": "cheer",
+    "wave": [
+     "cheer",
+     "happy"
+    ],
+    "laugh": [
+     "happy",
+     "cheer"
+    ],
+    "smirk": "happy",
+    "proud": "cheer",
+    "shy": "thinking",
+    "worried": "groan",
+    "sad": "groan",
+    "tired": "groan",
+    "thinking": "thinking",
+    "serious": "thinking",
+    "annoyed": "groan",
+    "surprised": [
+     "cheer",
+     "neutral"
+    ]
+   },
+   "poses": {
+    "neutral": {
+     "w": 419,
+     "h": 735,
+     "anchor": [
+      223,
+      727
+     ],
+     "face": [
+      209,
+      61
+     ]
+    },
+    "happy": {
+     "w": 383,
+     "h": 729,
+     "anchor": [
+      191,
+      721
+     ],
+     "face": [
+      138,
+      72
+     ]
+    },
+    "groan": {
+     "w": 310,
+     "h": 747,
+     "anchor": [
+      170,
+      740
+     ],
+     "face": [
+      142,
+      61
+     ]
+    },
+    "sit": {
+     "w": 560,
+     "h": 484,
+     "anchor": [
+      334,
+      447
+     ],
+     "face": [
+      358,
+      61
+     ]
+    },
+    "thinking": {
+     "w": 359,
+     "h": 718,
+     "anchor": [
+      168,
+      711
+     ],
+     "face": [
+      162,
+      61
+     ]
+    },
+    "cheer": {
+     "w": 400,
+     "h": 800,
+     "anchor": [
+      201,
+      793
+     ],
+     "face": [
+      138,
+      128
+     ]
+    }
+   }
+  },
+  "claire": {
+   "name": "Claire",
+   "ref": 720,
+   "stature": 0.97,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "happy",
+    "cheer": "cheer",
+    "wave": "happy",
+    "laugh": [
+     "cheer",
+     "happy"
+    ],
+    "smirk": "happy",
+    "proud": "cheer",
+    "shy": "happy",
+    "worried": [
+     "tired",
+     "thinking"
+    ],
+    "sad": "tired",
+    "tired": "tired",
+    "thinking": "thinking",
+    "serious": "thinking",
+    "annoyed": "tired",
+    "surprised": "surprised"
+   },
+   "poses": {
+    "neutral": {
+     "w": 219,
+     "h": 734,
+     "anchor": [
+      110,
+      726
+     ],
+     "face": [
+      106,
+      61
+     ]
+    },
+    "thinking": {
+     "w": 253,
+     "h": 735,
+     "anchor": [
+      125,
+      727
+     ],
+     "face": [
+      103,
+      61
+     ]
+    },
+    "happy": {
+     "w": 316,
+     "h": 734,
+     "anchor": [
+      152,
+      726
+     ],
+     "face": [
+      147,
+      61
+     ]
+    },
+    "surprised": {
+     "w": 268,
+     "h": 735,
+     "anchor": [
+      127,
+      727
+     ],
+     "face": [
+      135,
+      61
+     ]
+    },
+    "tired": {
+     "w": 247,
+     "h": 729,
+     "anchor": [
+      99,
+      722
+     ],
+     "face": [
+      125,
+      61
+     ]
+    },
+    "cheer": {
+     "w": 366,
+     "h": 765,
+     "anchor": [
+      211,
+      757
+     ],
+     "face": [
+      179,
+      61
+     ]
+    }
+   }
+  },
+  "khai": {
+   "name": "Vincent",
+   "ref": 720,
+   "stature": 1,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": [
+     "neutral",
+     "speaking"
+    ],
+    "happy": [
+     "confident",
+     "smug"
+    ],
+    "cheer": "confident",
+    "wave": "speaking",
+    "laugh": "smug",
+    "smirk": "smug",
+    "proud": [
+     "smug",
+     "confident"
+    ],
+    "shy": "smug",
+    "worried": "serious",
+    "sad": "serious",
+    "tired": "serious",
+    "thinking": [
+     "serious",
+     "speaking"
+    ],
+    "serious": "serious",
+    "annoyed": "serious",
+    "surprised": "speaking"
+   },
+   "poses": {
+    "neutral": {
+     "w": 273,
+     "h": 739,
+     "anchor": [
+      120,
+      732
+     ],
+     "face": [
+      119,
+      61
+     ]
+    },
+    "speaking": {
+     "w": 326,
+     "h": 733,
+     "anchor": [
+      133,
+      726
+     ],
+     "face": [
+      108,
+      61
+     ]
+    },
+    "confident": {
+     "w": 320,
+     "h": 735,
+     "anchor": [
+      162,
+      727
+     ],
+     "face": [
+      183,
+      61
+     ]
+    },
+    "serious": {
+     "w": 212,
+     "h": 730,
+     "anchor": [
+      109,
+      723
+     ],
+     "face": [
+      121,
+      61
+     ]
+    },
+    "smug": {
+     "w": 281,
+     "h": 734,
+     "anchor": [
+      105,
+      726
+     ],
+     "face": [
+      77,
+      61
+     ]
+    },
+    "walk": {
+     "w": 277,
+     "h": 736,
+     "anchor": [
+      119,
+      728
+     ],
+     "face": [
+      118,
+      61
+     ]
+    }
+   }
+  },
+  "vy": {
+   "name": "Mina",
+   "ref": 720,
+   "stature": 0.98,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "cheer",
+    "cheer": "cheer",
+    "wave": "cheer",
+    "laugh": "cheer",
+    "smirk": [
+     "thinking",
+     "cheer"
+    ],
+    "proud": "cheer",
+    "shy": "thinking",
+    "worried": "worried",
+    "sad": "sad",
+    "tired": [
+     "sad",
+     "worried"
+    ],
+    "thinking": "thinking",
+    "serious": "thinking",
+    "annoyed": [
+     "worried",
+     "thinking"
+    ],
+    "surprised": "surprised"
+   },
+   "poses": {
+    "neutral": {
+     "w": 274,
+     "h": 738,
+     "anchor": [
+      139,
+      730
+     ],
+     "face": [
+      117,
+      61
+     ]
+    },
+    "sad": {
+     "w": 198,
+     "h": 731,
+     "anchor": [
+      89,
+      723
+     ],
+     "face": [
+      69,
+      61
+     ]
+    },
+    "cheer": {
+     "w": 331,
+     "h": 782,
+     "anchor": [
+      157,
+      774
+     ],
+     "face": [
+      172,
+      132
+     ]
+    },
+    "worried": {
+     "w": 220,
+     "h": 729,
+     "anchor": [
+      118,
+      722
+     ],
+     "face": [
+      110,
+      61
+     ]
+    },
+    "surprised": {
+     "w": 274,
+     "h": 731,
+     "anchor": [
+      131,
+      723
+     ],
+     "face": [
+      131,
+      61
+     ]
+    },
+    "thinking": {
+     "w": 234,
+     "h": 735,
+     "anchor": [
+      103,
+      727
+     ],
+     "face": [
+      105,
+      61
+     ]
+    }
+   }
+  },
+  "an": {
+   "name": "Leo",
+   "ref": 720,
+   "stature": 1,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "happy",
+    "cheer": [
+     "confident",
+     "wave"
+    ],
+    "wave": [
+     "wave",
+     "greet"
+    ],
+    "laugh": "happy",
+    "smirk": "confident",
+    "proud": "confident",
+    "shy": "sheepish",
+    "worried": "sheepish",
+    "sad": "sheepish",
+    "tired": "sheepish",
+    "thinking": [
+     "sheepish",
+     "neutral"
+    ],
+    "serious": "neutral",
+    "annoyed": "sheepish",
+    "surprised": [
+     "greet",
+     "happy"
+    ]
+   },
+   "poses": {
+    "neutral": {
+     "w": 224,
+     "h": 735,
+     "anchor": [
+      112,
+      727
+     ],
+     "face": [
+      109,
+      61
+     ]
+    },
+    "wave": {
+     "w": 337,
+     "h": 708,
+     "anchor": [
+      166,
+      700
+     ],
+     "face": [
+      138,
+      61
+     ]
+    },
+    "happy": {
+     "w": 226,
+     "h": 736,
+     "anchor": [
+      114,
+      728
+     ],
+     "face": [
+      110,
+      61
+     ]
+    },
+    "greet": {
+     "w": 218,
+     "h": 735,
+     "anchor": [
+      106,
+      727
+     ],
+     "face": [
+      104,
+      61
+     ]
+    },
+    "sheepish": {
+     "w": 252,
+     "h": 732,
+     "anchor": [
+      95,
+      724
+     ],
+     "face": [
+      111,
+      61
+     ]
+    },
+    "confident": {
+     "w": 285,
+     "h": 735,
+     "anchor": [
+      143,
+      727
+     ],
+     "face": [
+      142,
+      61
+     ]
+    }
+   }
+  },
+  "zoe": {
+   "name": "Zoe",
+   "ref": 720,
+   "stature": 0.95,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "wave",
+    "cheer": "cheer",
+    "wave": "wave",
+    "laugh": [
+     "cheer",
+     "wave"
+    ],
+    "smirk": "wave",
+    "proud": "cheer",
+    "shy": "wave",
+    "worried": [
+     "tired",
+     "searching"
+    ],
+    "sad": "tired",
+    "tired": "tired",
+    "thinking": "searching",
+    "serious": "searching",
+    "annoyed": "tired",
+    "surprised": "surprised"
+   },
+   "poses": {
+    "neutral": {
+     "w": 313,
+     "h": 735,
+     "anchor": [
+      154,
+      725
+     ],
+     "face": [
+      165,
+      61
+     ]
+    },
+    "wave": {
+     "w": 327,
+     "h": 735,
+     "anchor": [
+      161,
+      727
+     ],
+     "face": [
+      142,
+      61
+     ]
+    },
+    "searching": {
+     "w": 302,
+     "h": 734,
+     "anchor": [
+      145,
+      727
+     ],
+     "face": [
+      168,
+      61
+     ]
+    },
+    "surprised": {
+     "w": 266,
+     "h": 733,
+     "anchor": [
+      143,
+      725
+     ],
+     "face": [
+      139,
+      61
+     ]
+    },
+    "tired": {
+     "w": 358,
+     "h": 676,
+     "anchor": [
+      207,
+      664
+     ],
+     "face": [
+      60,
+      70
+     ]
+    },
+    "cheer": {
+     "w": 327,
+     "h": 785,
+     "anchor": [
+      186,
+      777
+     ],
+     "face": [
+      120,
+      102
+     ]
+    }
+   }
+  },
+  "amara": {
+   "name": "Amara",
+   "ref": 720,
+   "stature": 1,
+   "face": 120,
+   "fallback": "necklace",
+   "expr": {
+    "neutral": [
+     "necklace",
+     "poise"
+    ],
+    "happy": [
+     "necklace",
+     "laugh"
+    ],
+    "cheer": "laugh",
+    "wave": "necklace",
+    "laugh": "laugh",
+    "smirk": [
+     "wink",
+     "poise"
+    ],
+    "proud": [
+     "necklace",
+     "poise"
+    ],
+    "shy": "wink",
+    "worried": "thinking",
+    "sad": "thinking",
+    "tired": "poise",
+    "thinking": "thinking",
+    "serious": "poise",
+    "annoyed": "poise",
+    "surprised": "surprised"
+   },
+   "poses": {
+    "necklace": {
+     "w": 258,
+     "h": 736,
+     "anchor": [
+      128,
+      729
+     ],
+     "face": [
+      127,
+      61
+     ]
+    },
+    "surprised": {
+     "w": 265,
+     "h": 733,
+     "anchor": [
+      116,
+      726
+     ],
+     "face": [
+      116,
+      61
+     ]
+    },
+    "laugh": {
+     "w": 325,
+     "h": 739,
+     "anchor": [
+      162,
+      731
+     ],
+     "face": [
+      163,
+      61
+     ]
+    },
+    "poise": {
+     "w": 248,
+     "h": 735,
+     "anchor": [
+      112,
+      727
+     ],
+     "face": [
+      109,
+      61
+     ]
+    },
+    "wink": {
+     "w": 244,
+     "h": 733,
+     "anchor": [
+      119,
+      725
+     ],
+     "face": [
+      98,
+      61
+     ]
+    },
+    "thinking": {
+     "w": 265,
+     "h": 733,
+     "anchor": [
+      124,
+      726
+     ],
+     "face": [
+      108,
+      61
+     ]
+    }
+   }
+  },
+  "vera": {
+   "name": "Vera",
+   "ref": 720,
+   "stature": 1,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": [
+     "neutral",
+     "explain"
+    ],
+    "happy": [
+     "present",
+     "confident"
+    ],
+    "cheer": "confident",
+    "wave": "wave",
+    "laugh": "present",
+    "smirk": "confident",
+    "proud": "confident",
+    "shy": "neutral",
+    "worried": "serious",
+    "sad": "serious",
+    "tired": "serious",
+    "thinking": [
+     "explain",
+     "serious"
+    ],
+    "serious": "serious",
+    "annoyed": "serious",
+    "surprised": "neutral"
+   },
+   "poses": {
+    "neutral": {
+     "w": 252,
+     "h": 742,
+     "anchor": [
+      132,
+      734
+     ],
+     "face": [
+      131,
+      61
+     ]
+    },
+    "serious": {
+     "w": 239,
+     "h": 733,
+     "anchor": [
+      137,
+      726
+     ],
+     "face": [
+      119,
+      61
+     ]
+    },
+    "present": {
+     "w": 317,
+     "h": 736,
+     "anchor": [
+      137,
+      729
+     ],
+     "face": [
+      125,
+      61
+     ]
+    },
+    "confident": {
+     "w": 324,
+     "h": 728,
+     "anchor": [
+      166,
+      720
+     ],
+     "face": [
+      137,
+      61
+     ]
+    },
+    "explain": {
+     "w": 318,
+     "h": 733,
+     "anchor": [
+      182,
+      726
+     ],
+     "face": [
+      186,
+      61
+     ]
+    },
+    "wave": {
+     "w": 274,
+     "h": 735,
+     "anchor": [
+      160,
+      727
+     ],
+     "face": [
+      148,
+      61
+     ]
+    }
+   }
+  },
+  "walter": {
+   "name": "Walter",
+   "ref": 720,
+   "stature": 0.97,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": "grateful",
+    "cheer": [
+     "wave",
+     "grateful"
+    ],
+    "wave": "wave",
+    "laugh": "grateful",
+    "smirk": "grateful",
+    "proud": "grateful",
+    "shy": "pray",
+    "worried": [
+     "thinking",
+     "pray"
+    ],
+    "sad": "pray",
+    "tired": "pray",
+    "thinking": "thinking",
+    "serious": "stern",
+    "annoyed": "stern",
+    "surprised": "neutral"
+   },
+   "poses": {
+    "neutral": {
+     "w": 254,
+     "h": 735,
+     "anchor": [
+      128,
+      727
+     ],
+     "face": [
+      124,
+      61
+     ]
+    },
+    "grateful": {
+     "w": 249,
+     "h": 735,
+     "anchor": [
+      123,
+      727
+     ],
+     "face": [
+      118,
+      61
+     ]
+    },
+    "thinking": {
+     "w": 215,
+     "h": 734,
+     "anchor": [
+      105,
+      727
+     ],
+     "face": [
+      112,
+      61
+     ]
+    },
+    "wave": {
+     "w": 253,
+     "h": 742,
+     "anchor": [
+      142,
+      727
+     ],
+     "face": [
+      124,
+      61
+     ]
+    },
+    "pray": {
+     "w": 240,
+     "h": 724,
+     "anchor": [
+      120,
+      716
+     ],
+     "face": [
+      126,
+      61
+     ]
+    },
+    "stern": {
+     "w": 223,
+     "h": 735,
+     "anchor": [
+      111,
+      727
+     ],
+     "face": [
+      107,
+      61
+     ]
+    }
+   }
+  },
+  "hector": {
+   "name": "Hector",
+   "ref": 720,
+   "stature": 1,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": [
+     "neutral",
+     "happy"
+    ],
+    "happy": [
+     "happy",
+     "bow"
+    ],
+    "cheer": "laugh",
+    "wave": "laugh",
+    "laugh": [
+     "laugh",
+     "bow"
+    ],
+    "smirk": "wink",
+    "proud": "wink",
+    "shy": "bow",
+    "worried": "grumpy",
+    "sad": "grumpy",
+    "tired": "grumpy",
+    "thinking": [
+     "grumpy",
+     "neutral"
+    ],
+    "serious": "grumpy",
+    "annoyed": "grumpy",
+    "surprised": "neutral"
+   },
+   "poses": {
+    "bow": {
+     "w": 256,
+     "h": 693,
+     "anchor": [
+      118,
+      685
+     ],
+     "face": [
+      202,
+      61
+     ]
+    },
+    "laugh": {
+     "w": 319,
+     "h": 731,
+     "anchor": [
+      155,
+      724
+     ],
+     "face": [
+      99,
+      61
+     ]
+    },
+    "grumpy": {
+     "w": 227,
+     "h": 721,
+     "anchor": [
+      108,
+      713
+     ],
+     "face": [
+      114,
+      61
+     ]
+    },
+    "neutral": {
+     "w": 274,
+     "h": 741,
+     "anchor": [
+      137,
+      734
+     ],
+     "face": [
+      136,
+      61
+     ]
+    },
+    "wink": {
+     "w": 274,
+     "h": 736,
+     "anchor": [
+      140,
+      728
+     ],
+     "face": [
+      131,
+      61
+     ]
+    },
+    "happy": {
+     "w": 243,
+     "h": 735,
+     "anchor": [
+      115,
+      727
+     ],
+     "face": [
+      96,
+      61
+     ]
+    }
+   }
+  },
+  "toby": {
+   "name": "Toby",
+   "ref": 720,
+   "stature": 0.78,
+   "face": 120,
+   "fallback": "neutral",
+   "expr": {
+    "neutral": "neutral",
+    "happy": [
+     "laugh",
+     "cheeky"
+    ],
+    "cheer": "cheer",
+    "wave": "laugh",
+    "laugh": "laugh",
+    "smirk": [
+     "secret",
+     "cheeky"
+    ],
+    "proud": [
+     "cheeky",
+     "cheer"
+    ],
+    "shy": "secret",
+    "worried": "neutral",
+    "sad": "neutral",
+    "tired": "neutral",
+    "thinking": "secret",
+    "serious": "neutral",
+    "annoyed": "cheeky",
+    "surprised": "neutral"
+   },
+   "poses": {
+    "neutral": {
+     "w": 237,
+     "h": 752,
+     "anchor": [
+      113,
+      744
+     ],
+     "face": [
+      121,
+      61
+     ]
+    },
+    "secret": {
+     "w": 239,
+     "h": 746,
+     "anchor": [
+      99,
+      739
+     ],
+     "face": [
+      102,
+      61
+     ]
+    },
+    "laugh": {
+     "w": 397,
+     "h": 734,
+     "anchor": [
+      211,
+      727
+     ],
+     "face": [
+      174,
+      61
+     ]
+    },
+    "run": {
+     "w": 375,
+     "h": 706,
+     "anchor": [
+      172,
+      698
+     ],
+     "face": [
+      200,
+      61
+     ]
+    },
+    "cheer": {
+     "w": 314,
+     "h": 727,
+     "anchor": [
+      167,
+      719
+     ],
+     "face": [
+      157,
+      72
+     ]
+    },
+    "cheeky": {
+     "w": 283,
+     "h": 717,
+     "anchor": [
+      142,
+      700
+     ],
+     "face": [
+      141,
+      61
+     ]
+    }
+   }
+  },
+  "kiki": {
+   "name": "Kiki",
+   "ref": 720,
+   "stature": 0.95,
+   "face": 120,
+   "fallback": "selfie",
+   "expr": {
+    "neutral": "selfie",
+    "happy": [
+     "selfie",
+     "laugh"
+    ],
+    "cheer": "kiss",
+    "wave": "selfie",
+    "laugh": "laugh",
+    "smirk": [
+     "kiss",
+     "lookback"
+    ],
+    "proud": [
+     "lookback",
+     "kiss"
+    ],
+    "shy": "lookback",
+    "worried": "bored",
+    "sad": "bored",
+    "tired": "bored",
+    "thinking": "bored",
+    "serious": "bored",
+    "annoyed": "bored",
+    "surprised": "laugh"
+   },
+   "poses": {
+    "selfie": {
+     "w": 304,
+     "h": 738,
+     "anchor": [
+      99,
+      731
+     ],
+     "face": [
+      106,
+      61
+     ]
+    },
+    "lookback": {
+     "w": 305,
+     "h": 734,
+     "anchor": [
+      186,
+      726
+     ],
+     "face": [
+      149,
+      61
+     ]
+    },
+    "kiss": {
+     "w": 282,
+     "h": 735,
+     "anchor": [
+      102,
+      727
+     ],
+     "face": [
+      86,
+      61
+     ]
+    },
+    "laugh": {
+     "w": 297,
+     "h": 740,
+     "anchor": [
+      180,
+      731
+     ],
+     "face": [
+      155,
+      61
+     ]
+    },
+    "bored": {
+     "w": 270,
+     "h": 734,
+     "anchor": [
+      174,
+      727
+     ],
+     "face": [
+      174,
+      61
+     ]
+    }
+   }
+  }
+ },
+ "alias": {
+  "mai": "claire",
+  "guest_01": "claire",
+  "guest_02": "phuc",
+  "guest_03": "tung",
+  "guest_04": "lyra",
+  "guest_05": "an",
+  "guest_06": "hanh",
+  "guest_07": "lan",
+  "guest_08": "khai",
+  "guest_09": "phuc",
+  "guest_10": "zoe",
+  "guest_11": "phuc",
+  "guest_12": "hanh",
+  "guest_13": "tung",
+  "guest_14": "zoe",
+  "guest_15": "tung",
+  "guest_16": "lan",
+  "guest_17": "phuc",
+  "guest_18": "lyra",
+  "guest_19": "milo",
+  "guest_20": "claire",
+  "duy": "tung"
+ },
+ "files": {
+  "tung": [
+   "neutral",
+   "smirk",
+   "tired",
+   "happy",
+   "serious",
+   "portrait"
+  ],
+  "milo": [
+   "neutral",
+   "playful",
+   "excited",
+   "cheer",
+   "surprised",
+   "thinking",
+   "portrait"
+  ],
+  "lan": [
+   "laugh",
+   "surprised",
+   "excited",
+   "teasing",
+   "worried",
+   "annoyed",
+   "portrait"
+  ],
+  "hanh": [
+   "neutral",
+   "wave",
+   "worried",
+   "laugh",
+   "proud",
+   "portrait"
+  ],
+  "lyra": [
+   "neutral",
+   "smirk",
+   "happy",
+   "serious",
+   "portrait"
+  ],
+  "phuc": [
+   "neutral",
+   "happy",
+   "groan",
+   "thinking",
+   "cheer",
+   "portrait"
+  ],
+  "claire": [
+   "neutral",
+   "thinking",
+   "happy",
+   "surprised",
+   "tired",
+   "cheer",
+   "portrait"
+  ],
+  "khai": [
+   "neutral",
+   "speaking",
+   "confident",
+   "serious",
+   "smug",
+   "portrait"
+  ],
+  "vy": [
+   "neutral",
+   "sad",
+   "cheer",
+   "worried",
+   "surprised",
+   "thinking",
+   "portrait"
+  ],
+  "an": [
+   "neutral",
+   "wave",
+   "happy",
+   "greet",
+   "sheepish",
+   "confident",
+   "portrait"
+  ],
+  "zoe": [
+   "neutral",
+   "wave",
+   "searching",
+   "surprised",
+   "tired",
+   "cheer",
+   "portrait"
+  ],
+  "amara": [
+   "necklace",
+   "surprised",
+   "laugh",
+   "poise",
+   "wink",
+   "thinking",
+   "portrait"
+  ],
+  "vera": [
+   "neutral",
+   "serious",
+   "present",
+   "confident",
+   "explain",
+   "wave",
+   "portrait"
+  ],
+  "walter": [
+   "neutral",
+   "grateful",
+   "thinking",
+   "wave",
+   "pray",
+   "stern",
+   "portrait"
+  ],
+  "hector": [
+   "bow",
+   "laugh",
+   "grumpy",
+   "neutral",
+   "wink",
+   "happy",
+   "portrait"
+  ],
+  "toby": [
+   "neutral",
+   "secret",
+   "laugh",
+   "cheer",
+   "cheeky",
+   "portrait"
+  ],
+  "kiki": [
+   "selfie",
+   "lookback",
+   "kiss",
+   "laugh",
+   "bored",
+   "portrait"
+  ]
+ }
+}

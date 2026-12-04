@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 698661791, guid: 2281dfc3dd1e2aec2b4311cbdbd914aa, type: 3}
+  m_Name: MiniGameAssets
+  m_EditorClassIdentifier:
+  vectorShader: {fileID: 4800000, guid: 457130640f1b52d429975bded677522f, type: 3}
+  displayShader: {fileID: 4800000, guid: 7678beb25ee17044ba5c5e53a0589127, type: 3}
+  handFonts:
+  - {fileID: 12800000, guid: a6f470f9af34d924ea92a1b08978c45b, type: 3}
+  - {fileID: 12800000, guid: b65a12d354f34654ca559a88f8423f55, type: 3}
+  - {fileID: 12800000, guid: 6d53210fd752fd4408ab382af421d78c, type: 3}
+  pcbGrain: {fileID: 2800000, guid: 1894e5b3ae816724196f80852a217bb8, type: 3}
+  crayon: {fileID: 2800000, guid: 996750b4332a6c84c95298f52f81985f, type: 3}

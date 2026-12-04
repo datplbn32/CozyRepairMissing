@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b0c3ce05f85b634a46085d3cbb7489b, type: 3}
+  m_Name: fx
+  m_EditorClassIdentifier:
+  model: {fileID: 0}
+  loop: {fileID: 0}
+  takes: []
+  icon: {fileID: 0}
+  fxShader: {fileID: 4800000, guid: 6b2b658482e6a6942929a53d54b28c4f, type: 3}
+  sprites:
+  - {fileID: 2800000, guid: 35b9df62e2b430344b0c7d413095406c, type: 3}
+  - {fileID: 2800000, guid: 2e1e04defb364c9429b2fb72bc9b1afd, type: 3}
+  - {fileID: 2800000, guid: 698174f2c6fa91644bd3fc4f36c75851, type: 3}
+  - {fileID: 2800000, guid: 67f7778eb41b8cd47a63872bc8f51603, type: 3}
+  - {fileID: 2800000, guid: 72ef576dd0f1f114bb40e28774e261ec, type: 3}
+  - {fileID: 2800000, guid: 24d4802bbd7430749ada1da7f8a340f1, type: 3}
+  - {fileID: 2800000, guid: 8bd385cf67da7974c88b0c6d39cb2b0e, type: 3}
+  - {fileID: 2800000, guid: 67b157d1205e335499ffe271fb3ad1aa, type: 3}

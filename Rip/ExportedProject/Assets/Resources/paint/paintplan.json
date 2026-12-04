@@ -1,0 +1,22 @@
+{
+  "_about": "fix_1101: the paint request per device, overriding the web export's game.paint (part + colour). The whole part is repainted. Pick a main shell / cover / case / lid / body with large clean surfaces (not screens, glass, metal, rubber or printed parts); the colour from PAINTS that suits the rest of the device. 'was' notes the export's pick when it changed.",
+  "tealtv": { "part": "cabinet", "color": "#e5484d" },
+  "boombox": { "part": "front", "color": "#f97316" },
+  "brickgame": { "part": "front", "color": "#8e4ec6" },
+  "suitcaseplayer": { "part": "case", "color": "#f5c518" },
+  "kidphone": { "part": "back", "color": "#3b82f6" },
+  "petegg": { "part": "front", "color": "#3b82f6" },
+  "flipphone": { "part": "lidBack", "color": "#f97316" },
+  "stickercamcorder": { "part": "side", "color": "#e5484d" },
+  "karaokeradio": { "part": "front", "color": "#2b2d33" },
+  "yellowboombox": { "part": "front", "color": "#f4a6c6" },
+  "rainbowcam": { "part": "body", "color": "#30a46c" },
+  "soymilkmaker": { "part": "topcover", "color": "#f97316", "was": "jug (the clear jug)" },
+  "cubebot": { "part": "shell", "color": "#30a46c", "was": "panel #2b2d33 (the small front panel round the LED face)" },
+  "pigkart": { "part": "shellTop", "color": "#f5c518" },
+  "router": { "part": "top", "color": "#3b82f6", "was": "bottom #f5c518 (the underside, never seen)" },
+  "arcadestick": { "part": "panel", "color": "#2b2d33" },
+  "steamiron": { "part": "body", "color": "#f4a6c6", "was": "soleplate (bare metal)" },
+  "robovac": { "part": "topshell", "color": "#3b82f6" },
+  "gamingpc": { "part": "chassis", "color": "#f4a6c6", "was": "backpanel (the ports side)" }
+}

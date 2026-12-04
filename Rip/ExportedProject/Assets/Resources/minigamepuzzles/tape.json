@@ -1,0 +1,4705 @@
+{
+    "game": "tape",
+    "puzzles": [
+        {
+            "number": 2001,
+            "tier": 0,
+            "name": "Old board 1",
+            "nameVi": "Màn cũ 1",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 1 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:1",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 0,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2002,
+            "tier": 0,
+            "name": "Old board 2",
+            "nameVi": "Màn cũ 2",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 2 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:2",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2003,
+            "tier": 0,
+            "name": "Old board 3",
+            "nameVi": "Màn cũ 3",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 3 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:3",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2004,
+            "tier": 0,
+            "name": "Old board 4",
+            "nameVi": "Màn cũ 4",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 4 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:4",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2005,
+            "tier": 2,
+            "name": "Old board 5",
+            "nameVi": "Màn cũ 5",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 5 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:5",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 5,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 4,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2006,
+            "tier": 0,
+            "name": "Old board 6",
+            "nameVi": "Màn cũ 6",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 6 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:6",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 4,
+                    "atY": 1,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2007,
+            "tier": 0,
+            "name": "Old board 7",
+            "nameVi": "Màn cũ 7",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 7 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:7",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 3,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2008,
+            "tier": 0,
+            "name": "Old board 8",
+            "nameVi": "Màn cũ 8",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 8 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:8",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2009,
+            "tier": 0,
+            "name": "Old board 9",
+            "nameVi": "Màn cũ 9",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 9 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:9",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 2,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2010,
+            "tier": 3,
+            "name": "Old board 10",
+            "nameVi": "Màn cũ 10",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 10 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:10",
+            "n": 7,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        1,
+                        2,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2011,
+            "tier": 0,
+            "name": "Old board 11",
+            "nameVi": "Màn cũ 11",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 11 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:11",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2012,
+            "tier": 0,
+            "name": "Old board 12",
+            "nameVi": "Màn cũ 12",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 12 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:12",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2013,
+            "tier": 1,
+            "name": "Old board 13",
+            "nameVi": "Màn cũ 13",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 13 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:13",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 1,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2014,
+            "tier": 1,
+            "name": "Old board 14",
+            "nameVi": "Màn cũ 14",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 14 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:14",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 5,
+                    "atY": 1,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2015,
+            "tier": 2,
+            "name": "Old board 15",
+            "nameVi": "Màn cũ 15",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 15 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:15",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2016,
+            "tier": 1,
+            "name": "Old board 16",
+            "nameVi": "Màn cũ 16",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 16 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:16",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2017,
+            "tier": 1,
+            "name": "Old board 17",
+            "nameVi": "Màn cũ 17",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 17 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:17",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 4,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2018,
+            "tier": 1,
+            "name": "Old board 18",
+            "nameVi": "Màn cũ 18",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 18 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:18",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2019,
+            "tier": 1,
+            "name": "Old board 19",
+            "nameVi": "Màn cũ 19",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 19 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:19",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2020,
+            "tier": 3,
+            "name": "Old board 20",
+            "nameVi": "Màn cũ 20",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 20 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:20",
+            "n": 7,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        1,
+                        2,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 6,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 5,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2021,
+            "tier": 0,
+            "name": "Old board 21",
+            "nameVi": "Màn cũ 21",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 21 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:21",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2022,
+            "tier": 1,
+            "name": "Old board 22",
+            "nameVi": "Màn cũ 22",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 22 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:22",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2023,
+            "tier": 1,
+            "name": "Old board 23",
+            "nameVi": "Màn cũ 23",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 23 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:23",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 5,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2024,
+            "tier": 1,
+            "name": "Old board 24",
+            "nameVi": "Màn cũ 24",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 24 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:24",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 4,
+                    "atY": 1,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2025,
+            "tier": 2,
+            "name": "Old board 25",
+            "nameVi": "Màn cũ 25",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 25 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:25",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        1,
+                        2,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 5,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2026,
+            "tier": 1,
+            "name": "Old board 26",
+            "nameVi": "Màn cũ 26",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 26 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:26",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2027,
+            "tier": 1,
+            "name": "Old board 27",
+            "nameVi": "Màn cũ 27",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 27 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:27",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2028,
+            "tier": 1,
+            "name": "Old board 28",
+            "nameVi": "Màn cũ 28",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 28 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:28",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 1,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2029,
+            "tier": 1,
+            "name": "Old board 29",
+            "nameVi": "Màn cũ 29",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 29 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:29",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2030,
+            "tier": 3,
+            "name": "Old board 30",
+            "nameVi": "Màn cũ 30",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 30 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:30",
+            "n": 7,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 4,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 5,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2031,
+            "tier": 0,
+            "name": "Old board 31",
+            "nameVi": "Màn cũ 31",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 31 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:31",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2032,
+            "tier": 1,
+            "name": "Old board 32",
+            "nameVi": "Màn cũ 32",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 32 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:32",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 4,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2033,
+            "tier": 1,
+            "name": "Old board 33",
+            "nameVi": "Màn cũ 33",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 33 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:33",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 3,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2034,
+            "tier": 1,
+            "name": "Old board 34",
+            "nameVi": "Màn cũ 34",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 34 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:34",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2035,
+            "tier": 2,
+            "name": "Old board 35",
+            "nameVi": "Màn cũ 35",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 35 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:35",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 5,
+                    "atY": 1,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2036,
+            "tier": 1,
+            "name": "Old board 36",
+            "nameVi": "Màn cũ 36",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 36 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:36",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 2,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 0
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 0
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2037,
+            "tier": 2,
+            "name": "Old board 37",
+            "nameVi": "Màn cũ 37",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 37 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:37",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 5,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2038,
+            "tier": 2,
+            "name": "Old board 38",
+            "nameVi": "Màn cũ 38",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 38 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:38",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2039,
+            "tier": 2,
+            "name": "Old board 39",
+            "nameVi": "Màn cũ 39",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 39 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:39",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 2,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 4,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2040,
+            "tier": 3,
+            "name": "Old board 40",
+            "nameVi": "Màn cũ 40",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 40 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:40",
+            "n": 7,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 5,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2041,
+            "tier": 0,
+            "name": "Old board 41",
+            "nameVi": "Màn cũ 41",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 41 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:41",
+            "n": 5,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2042,
+            "tier": 2,
+            "name": "Old board 42",
+            "nameVi": "Màn cũ 42",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 42 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:42",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 0,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 2,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 5,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 3,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2043,
+            "tier": 2,
+            "name": "Old board 43",
+            "nameVi": "Màn cũ 43",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 43 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:43",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        1,
+                        2,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 2,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "header",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0,
+                        1,
+                        1
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2044,
+            "tier": 2,
+            "name": "Old board 44",
+            "nameVi": "Màn cũ 44",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 44 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:44",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        1,
+                        2,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 5,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 4,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 1,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2045,
+            "tier": 2,
+            "name": "Old board 45",
+            "nameVi": "Màn cũ 45",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 45 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:45",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 4,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 1
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2046,
+            "tier": 2,
+            "name": "Old board 46",
+            "nameVi": "Màn cũ 46",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 46 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:46",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 5,
+                    "atY": 2,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 3,
+                    "atY": 3,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2047,
+            "tier": 2,
+            "name": "Old board 47",
+            "nameVi": "Màn cũ 47",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 47 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:47",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "coil",
+                    "cells": [
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        1,
+                        0,
+                        2
+                    ],
+                    "atX": 1,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1
+                    ],
+                    "atX": 1,
+                    "atY": 4,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 3,
+                    "atY": 2,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2048,
+            "tier": 2,
+            "name": "Old board 48",
+            "nameVi": "Màn cũ 48",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 48 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:48",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        2,
+                        1,
+                        2,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        2,
+                        0,
+                        2,
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 2,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 1,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 3
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2049,
+            "tier": 2,
+            "name": "Old board 49",
+            "nameVi": "Màn cũ 49",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 49 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:49",
+            "n": 6,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        2,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 3,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 5,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "term",
+                    "cells": [
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 0,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "res",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "atX": 5,
+                    "atY": 0,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        },
+        {
+            "number": 2050,
+            "tier": 3,
+            "name": "Old board 50",
+            "nameVi": "Màn cũ 50",
+            "author": "game (ngày đầu)",
+            "note": "Màn số 50 của bộ 50 màn đầu tiên",
+            "created": "2026-11-16",
+            "source": "copy:50",
+            "n": 7,
+            "paths": "",
+            "pieces": [
+                {
+                    "kind": "term",
+                    "cells": [
+                        1,
+                        2,
+                        1,
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 1,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "coil",
+                    "cells": [
+                        0,
+                        2,
+                        0,
+                        1,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 0,
+                    "atY": 4,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "led",
+                    "cells": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "atX": 0,
+                    "atY": 3,
+                    "trayRot": 3
+                },
+                {
+                    "kind": "chip",
+                    "cells": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        1,
+                        0
+                    ],
+                    "atX": 2,
+                    "atY": 5,
+                    "trayRot": 2
+                },
+                {
+                    "kind": "cap",
+                    "cells": [
+                        0,
+                        0,
+                        1,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 5,
+                    "trayRot": 1
+                },
+                {
+                    "kind": "bat",
+                    "cells": [
+                        2,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    "atX": 4,
+                    "atY": 6,
+                    "trayRot": 2
+                }
+            ],
+            "cols": 0,
+            "rows": 0,
+            "src": 0,
+            "solved": [],
+            "tiles": [],
+            "pts": [],
+            "edges": [],
+            "order": [],
+            "ox": 0.0,
+            "oy": 0.0,
+            "sp": 0.0,
+            "gcols": 0,
+            "grows": 0
+        }
+    ]
+}

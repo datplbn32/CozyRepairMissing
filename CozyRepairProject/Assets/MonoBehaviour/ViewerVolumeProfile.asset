@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: ViewerVolumeProfile
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: c40dc13fe96ec8f46a8363d2e3e70808, type: 2}
+  - {fileID: 11400000, guid: d07c215ce0a01a94297aca6b9c591e96, type: 2}
+  - {fileID: 11400000, guid: 3be3d9566dffe1d4fae54d01fcddbcca, type: 2}
+  - {fileID: 11400000, guid: 1571265cbfc80684f8fda13b25afb529, type: 2}
