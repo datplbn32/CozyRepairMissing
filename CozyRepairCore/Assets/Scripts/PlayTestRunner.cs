@@ -13,7 +13,8 @@ namespace CozyRepair
         IEnumerator UiShots()
         {
             var g = FindFirstObjectByType<GameController>(); while (!g.Ready) yield return null; yield return g.LoadLevel(1); var s = g.State;
-            yield return new WaitForSeconds(1); yield return Grab("ui1_start"); yield return Narrow("ui1_narrow"); foreach (var p in s.parts.Values) Debug.Log("PLAY part " + p.id + " removable " + p.removable + " can " + s.CanRemove(p) + " needs " + string.Join(",", p.needs));
+            yield return new WaitForSeconds(1); yield return Grab("ui1_start"); yield return Narrow("ui1_narrow");
+            yield return TouchApart(g, s);
             bool moved = true; while (moved) { moved = false; foreach (var p in s.parts.Values) moved |= g.TakeOut(p.id); }
             yield return new WaitForSeconds(1); yield return Grab("ui2_apart");
             var clean = s.tasks.FirstOrDefault(t => !t.IsRepair && !t.IsPaint && !t.IsSticker);
@@ -21,6 +22,7 @@ namespace CozyRepair
             var fix = s.tasks.FirstOrDefault(t => t.IsRepair); if (fix != null) { g.TestRepair(fix); yield return new WaitForSeconds(.8f); yield return Grab("ui4_repair"); yield return new WaitForSeconds(.3f); g.TestRepair(null); }
             foreach (var t in s.tasks.Where(t => !t.IsPaint && !t.IsSticker).ToList()) g.DoWork(t, 1);
             yield return null;
+            yield return TouchBack(g, s);
             moved = true; while (moved) { moved = false; foreach (var p in s.parts.Values) moved |= g.PutBack(p.id); }
             yield return new WaitForSeconds(1); yield return Grab("ui5_style");
             var paint = s.tasks.FirstOrDefault(t => t.IsPaint); if (paint != null) { var f = g.SurfaceOf(paint); for (int i = 0; i < 40 && f != null && f.Remaining(1, out var p, out var n); i++) g.Scrub(paint, p, n, f.size * g.ViewOf(paint.part).lossyScale.x * .15f); yield return new WaitForSeconds(.5f); yield return Grab("ui6_paint"); f?.FillAll(1); g.DoWork(paint, 1); }
@@ -29,6 +31,70 @@ namespace CozyRepair
             yield return new WaitForSeconds(1.5f); yield return Grab("ui8_win"); g.TestHandOver(); yield return new WaitForSeconds(.4f); yield return Grab("ui9a_packing"); yield return new WaitForSeconds(.35f); yield return Grab("ui9d_peanuts"); yield return new WaitForSeconds(.38f); yield return Grab("ui9e_tape"); yield return new WaitForSeconds(.27f); yield return Grab("ui9_parcel"); yield return new WaitForSeconds(.6f); yield return Grab("ui9b_turn"); yield return new WaitForSeconds(1f); yield return Grab("ui9c_appear"); yield return new WaitForSeconds(1.3f); yield return Grab("ui10_customer"); g.TestEndHandOver(); yield return new WaitForSeconds(1);
             UnityEditor.EditorApplication.Exit(0);
         }
+        // ---- the finger: everything below presses, moves and lifts Pointer at screen points, so the game's own touch code runs ----
+        static IEnumerator Frames(int n) { for (int i = 0; i < n; i++) yield return null; }
+        static IEnumerator Tap(Vector2 at) { Pointer.Press(at); yield return Frames(2); Pointer.Release(); yield return Frames(2); }
+        static IEnumerator DoubleTap(Vector2 at) { Pointer.Press(at); yield return null; Pointer.Release(); yield return Frames(3); Pointer.Press(at); yield return null; Pointer.Release(); yield return Frames(2); }
+        /// <summary>Press at 'from', slide to 'to' over 'secs', stay there 'stay' seconds (calling 'mid' once halfway), lift.</summary>
+        static IEnumerator Slide(Vector2 from, Vector2 to, float secs, float stay, System.Action mid = null)
+        {
+            Pointer.Press(from); yield return null;
+            for (float t = 0; t < secs; t += Time.deltaTime) { Pointer.MoveTo(Vector2.Lerp(from, to, t / secs)); yield return null; }
+            Pointer.MoveTo(to); bool called = false;
+            for (float t = 0; t < stay; t += Time.deltaTime) { if (!called && t >= stay / 2) { called = true; mid?.Invoke(); } yield return null; }
+            Pointer.Release(); yield return Frames(2);
+        }
+
+        /// <summary>Take the device apart by touch: double-tap to flip, the screwdriver carried onto a screw, a finger held on a screw,
+        /// quick swipes on parts. Each step logs whether the game did it.</summary>
+        IEnumerator TouchApart(GameController g, LevelState s)
+        {
+            float yaw0 = g.Yaw; yield return DoubleTap(g.ScreenOfDevice); yield return new WaitForSeconds(.5f);
+            Debug.Log("PLAY touch doubletap yaw " + yaw0 + " -> " + g.Yaw); yield return Grab("ui1a_flip");
+            bool first = true; int flips = 0;
+            for (int guard = 0; guard < 60; guard++)
+            {
+                var screw = s.parts.Values.FirstOrDefault(p => p.screwHolds != null && !p.removed && s.CanRemove(p) && g.Seen(p.id));
+                if (screw != null)
+                {
+                    if (first) // carry the screwdriver from its dock onto the screw and rest there
+                    {
+                        while (!g.DriverDocked) yield return null;
+                        yield return Slide(g.ScreenOfDriver, g.ScreenOfPart(screw.id) - g.TipOffset, .3f, 1f, () => Cap("ui1b_driver"));
+                        Debug.Log("PLAY touch driver " + screw.id + " removed " + screw.removed); first = false;
+                    }
+                    else { var at = g.ScreenOfPart(screw.id); yield return Slide(at, at, 0, .9f); Debug.Log("PLAY touch hold " + screw.id + " removed " + screw.removed); }
+                    if (!screw.removed) break; yield return new WaitForSeconds(.4f); continue;
+                }
+                var part = s.parts.Values.FirstOrDefault(p => p.screwHolds == null && p.removable && !p.removed && s.CanRemove(p));
+                if (part != null)
+                {   // a quick swipe along its way out (three frames, well under 160 ms)
+                    var at = g.ScreenOfPart(part.id); var dir = g.OutScreen(part.id) * 40 * Bench.Stage(0, 0, 1, 1).width;
+                    Pointer.Press(at); yield return null; Pointer.MoveTo(at + dir * .5f); yield return null; Pointer.MoveTo(at + dir); yield return null; Pointer.Release(); yield return Frames(2);
+                    Debug.Log("PLAY touch swipe " + part.id + " removed " + part.removed); if (!part.removed) break; yield return new WaitForSeconds(.4f); continue;
+                }
+                if (s.parts.Values.Any(p => p.screwHolds != null && !p.removed && s.CanRemove(p)) && flips++ < 2) { yield return DoubleTap(g.ScreenOfDevice); yield return new WaitForSeconds(.5f); continue; }
+                break;
+            }
+            Debug.Log("PLAY touch apart left " + s.parts.Values.Count(p => p.removable && !p.removed)); yield return Grab("ui1c_touched");
+            Pointer.Stop();
+        }
+
+        /// <summary>Put it back by touch: drag each loose part onto its place, tap each screw hole.</summary>
+        IEnumerator TouchBack(GameController g, LevelState s)
+        {
+            for (int guard = 0; guard < 60; guard++)
+            {
+                var part = s.parts.Values.FirstOrDefault(p => p.removed && s.CanReturn(p));
+                if (part == null) break;
+                Debug.Log("PLAY touch back try " + part.id + " under finger " + g.PartAt(g.ScreenOfPart(part.id)) + " at " + g.ScreenOfPart(part.id) + " home " + g.ScreenOfHome(part.id));
+                if (part.screwHolds == null) yield return Slide(g.ScreenOfPart(part.id), g.ScreenOfHome(part.id), .35f, .1f);
+                else yield return Tap(g.ScreenOfHome(part.id));
+                Debug.Log("PLAY touch back " + part.id + " returned " + !part.removed); if (part.removed) break; yield return new WaitForSeconds(.4f);
+            }
+            Debug.Log("PLAY touch back left " + s.parts.Values.Count(p => p.removed)); Pointer.Stop();
+        }
+
         /// <summary>The camera alone at the recording's 864 x 1920 shape, to compare framing with the video.</summary>
         IEnumerator Narrow(string n) { var c = Camera.main; var rt = new RenderTexture(432, 960, 24); var old = c.targetTexture; c.targetTexture = rt; c.aspect = 432f / 960; Bench.Shift(c); c.Render(); RenderTexture.active = rt; var t = new Texture2D(432, 960, TextureFormat.RGB24, false); t.ReadPixels(new Rect(0, 0, 432, 960), 0, 0); t.Apply(); File.WriteAllBytes("Shots/" + n + ".png", t.EncodeToPNG()); RenderTexture.active = null; c.targetTexture = old; c.ResetAspect(); Bench.Shift(c); Destroy(rt); Destroy(t); yield return null; }
         void Cap(string n) => StartCoroutine(Grab(n));
