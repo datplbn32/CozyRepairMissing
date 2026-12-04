@@ -19,7 +19,7 @@ namespace CozyRepair
         JArray plan; readonly List<int> playable = new List<int>();
         Transform root; Camera cam; Bounds bounds; float yaw, pitch, zoom = 1; Bench bench; Quaternion baseTurn; Vector3 camHome; readonly Dictionary<string, Transform> homeParent = new Dictionary<string, Transform>(); int screwsOut, partsOut;
         readonly Dictionary<string, Transform> view = new Dictionary<string, Transform>();
-        readonly Dictionary<string, Vector3> home = new Dictionary<string, Vector3>();
+        readonly Dictionary<string, Vector3> home = new Dictionary<string, Vector3>(); readonly Dictionary<string, Quaternion> homeRot = new Dictionary<string, Quaternion>(); readonly Dictionary<string, MatLayout.Spot> laid = new Dictionary<string, MatLayout.Spot>();
         readonly Dictionary<Collider, PartInfo> hit = new Dictionary<Collider, PartInfo>();
         readonly List<Object> made = new List<Object>();
         TaskInfo repair; MiniGame mini; string sticker = "heart"; int stickerPage; JObject paintPlan; readonly Dictionary<TaskInfo, CellSurface> surfaces = new Dictionary<TaskInfo, CellSurface>(); Texture2D[] art; Vector3 lastMouse; bool dragging; string toast; float toastUntil; TaskInfo scrubbing;
@@ -40,7 +40,7 @@ namespace CozyRepair
 
         public IEnumerator LoadLevel(int index)
         {
-            Ready = false; Error = null; photo = null; paintPick = -1; yaw = pitch = 0; screwsOut = partsOut = 0; bench.ResetPack(); homeParent.Clear(); repair = null; mini = null; scrubbing = null; zoom = 1; foreach (var s in surfaces.Values) s.Dispose(); surfaces.Clear(); Sfx.Loop(null); if (plan == null) plan = LevelState.LoadPlan();
+            Ready = false; Error = null; photo = null; paintPick = -1; yaw = pitch = 0; screwsOut = partsOut = 0; bench.ResetPack(); homeParent.Clear(); laid.Clear(); repair = null; mini = null; scrubbing = null; zoom = 1; foreach (var s in surfaces.Values) s.Dispose(); surfaces.Clear(); Sfx.Loop(null); if (plan == null) plan = LevelState.LoadPlan();
             levelIndex = Mathf.Clamp(index, 0, plan.Count - 1);
             if (root) Destroy(root.gameObject); foreach (var t in view.Values) if (t) Destroy(t.gameObject);
             foreach (var o in made) Destroy(o);
@@ -76,7 +76,7 @@ namespace CozyRepair
             // place the device as BenchWorld does: centred on the anchor, sized to the bench radius, its front turned to the camera
             top.localPosition -= bounds.center; root.localScale = Vector3.one * (bench.radius / Mathf.Max(1e-4f, bounds.extents.magnitude)); root.position = bench.anchor;
             baseTurn = device != null && (bool?)JObject.Parse(System.Text.Encoding.UTF8.GetString(device).TrimStart((char)0xFEFF))["showFront"] == true ? Quaternion.Euler(0, 0, 180) : Quaternion.identity; root.rotation = baseTurn; // the original keeps the model as stored: its main face looks up at the camera
-            foreach (var kv in view) { home[kv.Key] = kv.Value.localPosition; homeParent[kv.Key] = kv.Value.parent; }
+            foreach (var kv in view) { home[kv.Key] = kv.Value.localPosition; homeRot[kv.Key] = kv.Value.localRotation; homeParent[kv.Key] = kv.Value.parent; }
             Physics.SyncTransforms(); bounds = rs[0].bounds; foreach (var r in rs) bounds.Encapsulate(r.bounds);
             if (paintPlan == null) paintPlan = JObject.Parse(Resources.Load<TextAsset>("paintplan").text);
             if (device != null) State.AddStyle(entry, JObject.Parse(System.Text.Encoding.UTF8.GetString(device).TrimStart((char)0xFEFF)), paintPlan);
@@ -116,14 +116,14 @@ namespace CozyRepair
         {
             var p = State.parts[id]; if (!State.Remove(p)) return false;
             Sfx.Play(p.screwHolds != null ? "SFX_Screwdiver_Ratchet" : "unclip");
-            if (view.TryGetValue(id, out var t)) { var to = TrayPos(p, t); t.SetParent(null, true); if (p.screwHolds != null && drive) StartCoroutine(DriveThenMove(t, to)); else StartCoroutine(Move(t, to)); }
+            if (view.TryGetValue(id, out var t)) { var to = TrayPos(p, t, out var turn); t.SetParent(null, true); if (p.screwHolds != null && drive) StartCoroutine(DriveThenMove(t, to)); else StartCoroutine(Move(t, to, false, turn)); }
             return true;
         }
         public bool PutBack(string id)
         {
             var p = State.parts[id]; if (!State.Return(p)) return false;
             Sfx.Play(p.screwHolds != null ? "SFX_Screwdiver_Ratchet" : "SFX_Plastic_Install"); if (State.result == LevelResult.Won) Sfx.Play("win");
-            if (view.TryGetValue(id, out var t)) { t.SetParent(homeParent[id], true); StartCoroutine(Move(t, home[id], true)); }
+            if (view.TryGetValue(id, out var t)) { laid.Remove(id); t.SetParent(homeParent[id], true); StartCoroutine(Move(t, home[id], true, homeRot.TryGetValue(id, out var hr) ? hr : t.localRotation)); }
             return true;
         }
         public void DoWork(TaskInfo t, float amount)
@@ -198,18 +198,47 @@ namespace CozyRepair
             var g = new GameObject("sticker"); g.transform.SetParent(v, false); g.AddComponent<MeshFilter>().sharedMesh = mesh; g.AddComponent<MeshRenderer>().sharedMaterial = mat; Sfx.Play("sticker"); t.placed++; return true;
         }
 
-        /// <summary>Screws go to the screw box, other parts lie on the mat beside the device.</summary>
-        Vector3 TrayPos(PartInfo p, Transform t)
+        /// <summary>Screws go to the screw dish; other parts get a free spot on the mat from MatLayout (the original's LayoutSpot), turned by its angle.
+        /// turn is the world rotation the part ends with.</summary>
+        Vector3 TrayPos(PartInfo p, Transform t, out Quaternion turn)
         {
-            var b = new Bounds(t.position, Vector3.zero); foreach (var r in t.GetComponentsInChildren<Renderer>()) b.Encapsulate(r.bounds);
-            return t.position - b.center + (p.screwHolds != null ? bench.ScrewSpot(screwsOut++) : bench.Pack(b.size));
+            var b = PartBounds(t); turn = t.rotation;
+            if (p.screwHolds != null) return t.position - b.center + bench.ScrewSpot(screwsOut++);
+            if (MatLayout.Find(cam, b.extents.x, b.extents.z, b.size.y, laid.Values, DeviceStageBox(t), bench.dishRadius > 0 ? bench.dishCenter : (Vector3?)null, out var s))
+            {
+                if (Pointer.Simulating) Debug.Log("PLAY mat " + p.id + " spot " + s.x.ToString("0.00") + "," + s.z.ToString("0.00") + " ang " + s.angle.ToString("0.00") + " ext " + s.ex.ToString("0.00") + "," + s.ey.ToString("0.00") + " h " + s.h.ToString("0.00") + " box " + MatLayout.Box(cam, s));
+                laid[p.id] = s; var q =Quaternion.AngleAxis(s.angle * Mathf.Rad2Deg, Vector3.up); turn = q * t.rotation;
+                return new Vector3(s.x, MatLayout.MatY + b.extents.y, s.z) + q * (t.position - b.center);
+            }
+            if (Pointer.Simulating) Debug.Log("PLAY mat " + p.id + " no spot, size " + b.size + " device " + DeviceStageBox(t));
+            return t.position - b.center + bench.Pack(b.size);   // TidyRowSpot / PackedSpot / DropSpot are not translated yet
+        }
+        /// <summary>LayDeviceBox: the stage box of what is still on the device.</summary>
+        Rect? DeviceStageBox(Transform skip)
+        {
+            bool any = false; float x0 = float.MaxValue, y0 = float.MaxValue, x1 = float.MinValue, y1 = float.MinValue;
+            foreach (var r in root.GetComponentsInChildren<Renderer>())
+            {
+                if (!r.enabled || r.transform.IsChildOf(skip)) continue; var bb = r.bounds;
+                for (int i = 0; i < 8; i++)
+                {
+                    var c = MatLayout.Stage(cam, new Vector3((i & 1) == 0 ? bb.min.x : bb.max.x, (i & 2) == 0 ? bb.min.y : bb.max.y, (i & 4) == 0 ? bb.min.z : bb.max.z));
+                    x0 = Mathf.Min(x0, c.x); y0 = Mathf.Min(y0, c.y); x1 = Mathf.Max(x1, c.x); y1 = Mathf.Max(y1, c.y); any = true;
+                }
+            }
+            return any ? Rect.MinMaxRect(x0, y0, x1, y1) : (Rect?)null;
         }
         IEnumerator DriveThenMove(Transform t, Vector3 to) { if (bench.screwdriver && !driverBusy) { StartCoroutine(Drive(t.position)); yield return new WaitForSeconds(.45f); } yield return Move(t, to); }
-        IEnumerator Move(Transform t, Vector3 to, bool local = false)
+        IEnumerator Move(Transform t, Vector3 to, bool local = false, Quaternion? turn = null)
         {
-            var from = local ? t.localPosition : t.position;
-            for (float k = 0; k < 1; k += Time.deltaTime / .35f) { if (!t) yield break; var at = Vector3.Lerp(from, to, Mathf.SmoothStep(0, 1, k)) + (local ? Vector3.zero : Vector3.up * Mathf.Sin(k * Mathf.PI) * 2); if (local) t.localPosition = at; else t.position = at; yield return null; }
-            if (t) { if (local) t.localPosition = to; else t.position = to; }
+            var from = local ? t.localPosition : t.position; var r0 = local ? t.localRotation : t.rotation; var r1 = turn ?? r0;
+            for (float k = 0; k < 1; k += Time.deltaTime / .35f)
+            {
+                if (!t) yield break; float u = Mathf.SmoothStep(0, 1, k); var at = Vector3.Lerp(from, to, u) + (local ? Vector3.zero : Vector3.up * Mathf.Sin(k * Mathf.PI) * 2); var rot = Quaternion.Slerp(r0, r1, u);
+                if (local) { t.localPosition = at; t.localRotation = rot; } else { t.position = at; t.rotation = rot; }
+                yield return null;
+            }
+            if (t) { if (local) { t.localPosition = to; t.localRotation = r1; } else { t.position = to; t.rotation = r1; } }
         }
 
         // ---- 3D tools from the APK prefabs: the screwdriver turns each screw out, the sponge or brush follows the finger ----

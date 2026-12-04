@@ -24,7 +24,7 @@ namespace CozyRepair
         public Bench(Camera cam)
         {
             var j = JObject.Parse(Resources.Load<TextAsset>("Bench/bench").text); var ph = (JObject)j["phone"];
-            anchor = V(ph["anchor"]); radius = (float)ph["radius"]; deskTop = (float)ph["deskTop"]; matArea = Area(ph["matArea"]); screwBox = Area(ph["screwBox"]); hud = (JObject)ph["hud"];
+            anchor = V(ph["anchor"]); radius = (float)ph["radius"]; deskTop = (float)ph["deskTop"]; matArea = Area(ph["matArea"]); screwBox = Area(ph["screwBox"]); hud = (JObject)ph["hud"]; if (ph["topInset"] != null) MatLayout.TopInset = (float)ph["topInset"];
             root = new GameObject("Bench");
 
             // Desk, cutting mat and desk props come from the APK scene (see Editor/ExtractOriginal.cs); planes are only a fallback.

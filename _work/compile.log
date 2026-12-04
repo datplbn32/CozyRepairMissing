@@ -1,21 +1,21 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/staging' branch; Version is '6000.3.15f1 (c1aa84e375f6) revision 12692100'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dat Admin" at "2026-12-04T09:29:49.7357712Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dat Admin" at "2026-12-04T10:33:29.9135828Z"
 OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 32549 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-04T09:29:49Z
+Date: 2026-12-04T10:33:29Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Unity.exe
 -batchmode
 -quit
 -projectPath
-C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore
+C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
 -logFile
-C:\My Disk\Unity Projects\CozyRepairMissing\_work\compile.log
-Successfully changed project path to: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore
+C:/My Disk/Unity Projects/CozyRepairMissing/_work/compile.log
+Successfully changed project path to: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
 C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
@@ -52,12 +52,12 @@ C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [5764]  Target information:
+Player connection [13688]  Target information:
 
-Player connection [5764]  * "[IP] 192.168.1.58 [Port] 55505 [Flags] 2 [Guid] 3921640913 [EditorId] 3921640913 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-C0RB9P9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [13688]  * "[IP] 192.168.1.58 [Port] 55505 [Flags] 2 [Guid] 975379025 [EditorId] 975379025 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-C0RB9P9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [5764] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [5764] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [13688] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13688] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -65,12 +65,12 @@ Input System module state changed to: Initialized.
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              7ee2dab6f7da47d696f667ed576eef33
+  Session Id:              37cc2ce8819c430ca353d86cd768b81e
   Correlation Id:          5bb18ce24ba181e4ec59564ca643f1ab
-  External correlation Id: 8237296209777778853
+  External correlation Id: 5151508844139868920
   Machine Id:              L65TcmaXL7oZm5TXB7OqIF28Wdc=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Dat Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dat Admin-notifications" at "2026-12-04T09:29:49.7984496Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dat Admin-notifications" at "2026-12-04T10:33:29.9747341Z"
 [Licensing::Module] Error: Access token is unavailable; failed to update
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -81,7 +81,7 @@ Input System module state changed to: Initialized.
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] Licensing Background thread has ended after 0.09s
-[Package Manager] Connected to IPC stream "Upm-20196" after 0.2 seconds.
+[Package Manager] Connected to IPC stream "Upm-18788" after 0.2 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -107,7 +107,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56196
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56788
 Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
 Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
 ImportWorker Server TCP listen port: 0
@@ -118,42 +118,44 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.15f1/
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.15f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
-Registered in 0.003641 seconds.
-- Loaded All Assemblies, in  0.354 seconds
+Registered in 0.003620 seconds.
+- Loaded All Assemblies, in  0.360 seconds
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.350 seconds
-Domain Reload Profiling: 702ms
-	BeginReloadAssembly (119ms)
+- Finished resetting the current domain, in  0.348 seconds
+Domain Reload Profiling: 706ms
+	BeginReloadAssembly (123ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (8ms)
-	RebuildCommonClasses (30ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (31ms)
 	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (43ms)
-	LoadAllAssembliesAndSetupDomain (149ms)
-		LoadAssemblies (109ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (150ms)
+		LoadAssemblies (111ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (145ms)
-			TypeCache.Refresh (144ms)
-				TypeCache.ScanAssembly (132ms)
+		AnalyzeDomain (147ms)
+			TypeCache.Refresh (145ms)
+				TypeCache.ScanAssembly (134ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (350ms)
+	FinalizeReload (349ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (320ms)
+		SetupLoadedEditorAssemblies (319ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (59ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (68ms)
-			ProcessInitializeOnLoadAttributes (120ms)
+			InitializePlatformSupportModulesInManaged (60ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (70ms)
+			ProcessInitializeOnLoadAttributes (116ms)
 			ProcessInitializeOnLoadMethodAttributes (69ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
@@ -177,128 +179,381 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.modules.androidjni@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.androidjni)
 [Subsystems] No new subsystems found in resolved package list.
 [Package Manager] Done registering packages in 0.00 seconds
+[Package Manager] Done resolving packages in 10.35 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Lock file was modified
+[Package Manager] Registered 17 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.nuget.newtonsoft-json@3.2.1 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.nuget.newtonsoft-json@74deb55db2a0)
+  Built-in packages:
+    com.unity.modules.physics@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.imgui@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.audio@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.androidjni@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.physics2d@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.uielements@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.screencapture@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.test-framework@1.6.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.test-framework@aebcb98460c6)
+    com.unity.ext.nunit@2.0.5 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.modules.ui@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.unity.modules.hierarchycore)
+  Git packages:
+    com.coplaydev.unity-mcp@https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main (location: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\Library\PackageCache\com.coplaydev.unity-mcp@4384f8b518e8)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[API Updater] Processing imported assemblies took 68 ms (0/0 assembly(ies)).
+Assembly Updater Post Process Assets time: 0.070574s
+[ScriptCompilation] Requested script compilation because: Assembly Definition File(s) changed
 [ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\My Disk\Unity Projects\CozyRepairMissing\CozyRepairCore\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 36.0480ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
 DisplayProgressbar: Compiling Scripts
-ExitCode: 4 Duration: 1s131ms
-Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
-*** Tundra requires additional run (1.10 seconds), 1 items updated, 155 evaluated
 Starting: C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
 WorkingDir: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
-ExitCode: 0 Duration: 0s199ms
+ExitCode: 4 Duration: 0s83ms
+[158/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[159/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[160/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[161/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+*** Tundra requires additional run (0.05 seconds), 4 items updated, 162 evaluated
+ExitCode: 0 Duration: 0s240ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.3.15f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
 WorkingDir: C:/My Disk/Unity Projects/CozyRepairMissing/CozyRepairCore
-ExitCode: 0 Duration: 0s795ms
-Finished compiling graph: 165 nodes, 592 flattened edges (582 ToBuild, 4 ToUse), maximum node priority 18
-[155/162    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp
-[156/162    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
+ExitCode: 0 Duration: 4s591ms
+Finished compiling graph: 199 nodes, 1247 flattened edges (1197 ToBuild, 12 ToUse), maximum node priority 53
+[146/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.rsp2
+[147/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.rsp2
+[148/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.dll.mvfrm.rsp
+[149/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.rsp
+[150/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.dll.mvfrm.rsp
+[151/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.rsp
+[153/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.UnityAdditionalFile.txt
+[155/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.UnityAdditionalFile.txt
+[158/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.dll.mvfrm.rsp
+[159/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.rsp2
+[160/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.UnityAdditionalFile.txt
+[161/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.UnityAdditionalFile.txt
+[162/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.rsp
+[163/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.rsp2
+[164/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.rsp
+[165/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm.rsp
+[166/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp
+[167/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp
+[168/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp
+[169/196    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.dll.mvfrm.rsp
+[170/196    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.dll.mvfrm
+[171/196    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll.mvfrm
+[172/196    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.dll.mvfrm
+[173/196    1s] Csc Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.dll (+2 others)
+[174/196    1s] Csc Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[175/196    0s] CopyFiles Library/ScriptAssemblies/MCPForUnity.Runtime.pdb
+[           0s] Csc Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[176/196    0s] CopyFiles Library/ScriptAssemblies/MCPForUnity.Runtime.dll
+[177/196    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.pdb
+[178/196    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.dll
+[179/196    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TestRunner.ref.dll_7423F2FBC6CF80C4.mvfrm
+[180/196    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.dll.mvfrm
+[181/196    0s] Csc Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[182/196    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.pdb
+[183/196    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.dll
+[184/196    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TestRunner.ref.dll_A805A84D9B0C22D9.mvfrm
+[185/196    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm
+[186/196    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.dll.mvfrm
+[187/196    1s] Csc Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1300b0aE.dag/MCPForUnity.Editor.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[188/196    0s] CopyFiles Library/ScriptAssemblies/MCPForUnity.Editor.pdb
+[189/196    0s] CopyFiles Library/ScriptAssemblies/MCPForUnity.Editor.dll
+[190/196    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
 Assets\Scripts\GameController.cs(20,235): warning CS0414: The field 'GameController.partsOut' is assigned but its value is never used
-[157/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
-[158/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
-[159/162    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
-[160/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
-[161/162    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
-*** Tundra build success (0.77 seconds), 7 items updated, 162 evaluated
+[191/196    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[192/196    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[193/196    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[194/196    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[195/196    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (4.57 seconds), 46 items updated, 196 evaluated
 Assets\Scripts\GameController.cs(20,235): warning CS0414: The field 'GameController.partsOut' is assigned but its value is never used
-AssetDatabase: script compilation time: 2.436015s
+AssetDatabase: script compilation time: 5.345510s
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.759 seconds
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.901 seconds
+Start importing Packages/com.unity.modules.animation using Guid(1158e311a3101950348dcecb1bebc42d) (DefaultImporter) -> (artifact id: 'ad15220686cb46a8486da5a82128437e') in 0.0166103 seconds
+Start importing Packages/com.unity.modules.screencapture using Guid(5469ef0820152a4ae45d400fdc4626e4) (DefaultImporter) -> (artifact id: '1b898430acdbbeb6302342e1f16ef5fd') in 0.0006632 seconds
+Start importing Packages/com.unity.modules.physics2d using Guid(376c84ea405e0f2b80562c23bb977216) (DefaultImporter) -> (artifact id: 'f030ba7c21f8c3d36c2700ba9484429e') in 0.0004371 seconds
+Start importing Packages/com.unity.modules.uielements using Guid(2808ba6bccb2478ec9c7209d8bf1f3cc) (DefaultImporter) -> (artifact id: '49f971d306aab8cb20ddbc00ca94734a') in 0.000377 seconds
+Start importing Packages/com.unity.modules.ui using Guid(39728903e57c60021f80449a8bbc0096) (DefaultImporter) -> (artifact id: '9ba448b29b75a8a1f5c4c31201266424') in 0.0003665 seconds
+Start importing Packages/com.unity.ext.nunit using Guid(aa43149513e0d0ab612ac9968c8a459c) (DefaultImporter) -> (artifact id: 'ee13436749111590db54b58b9cfcf583') in 0.0003587 seconds
+Start importing Packages/com.coplaydev.unity-mcp using Guid(fa0fdb2988fb9e7a439e3114d7f3e88c) (DefaultImporter) -> (artifact id: '839bce268f539c6e642920886c851d19') in 0.0004213 seconds
+Start importing Packages/com.unity.modules.hierarchycore using Guid(6b81377a4453ba7362eb3322f9bcc6c6) (DefaultImporter) -> (artifact id: 'b5ba94375de312bec58cfc03230046fb') in 0.0003704 seconds
+Start importing Packages/com.unity.test-framework using Guid(bf527403b49cc37a266e50ef145983a2) (DefaultImporter) -> (artifact id: '35edcbb79d9e474613b2341cb553f66d') in 0.0003726 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor using Guid(31e7fac5858840340a75cc6df0ad3d9e) (DefaultImporter) -> (artifact id: 'a34eefd7e8dc6ea71f3b3e004cbd6d16') in 0.0005117 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner using Guid(950890083f4907541a6ed06d70959e49) (DefaultImporter) -> (artifact id: 'b2380b0eb08023ce063c7b7396ba8e5e') in 0.0007106 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner using Guid(95cdf27b47eb82747ba9e51f41e72a35) (DefaultImporter) -> (artifact id: '77f76be7513a4e9a3b3e2eeeb0b13cad') in 0.0005386 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Runtime using Guid(b5cc10fd969474b3680332e542416860) (DefaultImporter) -> (artifact id: '6b55f67bee670dff467de3f7602d1ce8') in 0.0005275 seconds
+Start importing Packages/com.unity.test-framework/Tests using Guid(b70e28337c9001e4390442151ea5542c) (DefaultImporter) -> (artifact id: '88dd20ad2c23d64332e901fda31c7692') in 0.0004966 seconds
+Start importing Packages/com.unity.ext.nunit/net40 using Guid(af19581c6078849139e0671f575e4b7c) (DefaultImporter) -> (artifact id: '7cfa80f12945c74956f086b3610c7a51') in 0.0005081 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Setup using Guid(600c9cb20c329d761bfa799158a87bac) (DefaultImporter) -> (artifact id: 'e151f9576163935dcf47697f4f69f566') in 0.0005419 seconds
+Start importing Packages/com.unity.ext.nunit/net40/unity-custom using Guid(c0673f99c7a5d42e081a6f88c5a37862) (DefaultImporter) -> (artifact id: 'f4fcd55258eeff1a5f459a9ca176b6e0') in 0.0005393 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/External using Guid(c11944bcfb9ec4576bab52874b7df584) (DefaultImporter) -> (artifact id: 'de7c62b8ea2517ce9f721feece500465') in 0.0005105 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Dependencies using Guid(221a4d6e595be6897a5b17b77aedd4d0) (DefaultImporter) -> (artifact id: 'ce259c32d4286214528a611423cdfb88') in 0.000486 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows using Guid(d2ee39f5d4171184eb208e865c1ef4c1) (DefaultImporter) -> (artifact id: '34264a93aa4c40b82dfd385da7b6143a') in 0.0004883 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityTestProtocol using Guid(936c6340f3468444ebb1785b4c311126) (DefaultImporter) -> (artifact id: '483d26fa6f42e15acd6790bf9c72ba8c') in 0.0004671 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Helpers using Guid(94cb070dc5e15024da86150b27699ca0) (DefaultImporter) -> (artifact id: '03bd267e2064c22d2e6219dda9aa1883') in 0.0004593 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/CommandLineTest using Guid(b477d1f29b65a674e9d5cdab4eb72b01) (DefaultImporter) -> (artifact id: 'd7abe359a1b05afd93dcd5b5d76cf33e') in 0.0004639 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestSettings using Guid(95b719082a664ea45bb56759eed1f271) (DefaultImporter) -> (artifact id: '4d0b04fada6b6a6a34a84bcd27e10c97') in 0.0005281 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Models using Guid(16d3ab36890b6c14f9afeabee30e03e3) (DefaultImporter) -> (artifact id: '1ce292df36cdc0a506e8aa133261f1dd') in 0.0006759 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/CommandLineParser using Guid(7602252bdb82b8d45ae3483c3a00d3e1) (DefaultImporter) -> (artifact id: '7f4042be8b266d41f83337d8fd3e2897') in 0.0004906 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Resources using Guid(a6f5bafffbb0f48c2a33ad9470bb1e2d) (DefaultImporter) -> (artifact id: '6be854f4c63eacfdebf2e152a58641c3') in 0.0005085 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Security using Guid(b6a5aa4def35486aa9c85c981cfa8d15) (DefaultImporter) -> (artifact id: '5856d0f2377d635d6148dae79c94ec74') in 0.0004469 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestLaunchers using Guid(d64d92e4f04a13e4b99ea8d48e9e8ae9) (DefaultImporter) -> (artifact id: '3292843884b5f7b4874453a902cfa1e0') in 0.0004495 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun using Guid(8721cb2237d4a564a94a51f56243bdac) (DefaultImporter) -> (artifact id: '878b6064979e1990108a77cb392d64d1') in 0.0004591 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Runtime/Serialization using Guid(c7e33d6224fe6473f9bc69fe6d40e508) (DefaultImporter) -> (artifact id: '21c965973000224e7f7396cb5ad8f506') in 0.0004391 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Constants using Guid(f7e009cbf3e74f6c987331c2b438ec59) (DefaultImporter) -> (artifact id: '997d9fa6df608f3bf46b384c49f832b6') in 0.0004661 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/UnityTestProtocol using Guid(19e1940646874613a076c6b01d1f3404) (DefaultImporter) -> (artifact id: 'e62a4d5776733de3dd284c7bda3e08bd') in 0.0004734 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner using Guid(49d4c2ab7ff0f4442af256bad7c9d57c) (DefaultImporter) -> (artifact id: '2c2a8c762103d2c2092be30ecefdc9a7') in 0.0004415 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Clients using Guid(c9d47f01d06964ee7843765d1bd71205) (DefaultImporter) -> (artifact id: '7f96c2ff499b6fa285973ca55864f6f6') in 0.000441 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools using Guid(c97b83a6ac92a704b864eef27c3d285b) (DefaultImporter) -> (artifact id: 'f8bfc9ecf9331ce9c9ee5551c55e27c1') in 0.0004558 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Assertions using Guid(1ad55f5ad04d1d045a1f287409c650dd) (DefaultImporter) -> (artifact id: '6bdaa59d84691a380c3ba7c1d8bfa849') in 0.000458 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services using Guid(2ab6b1cc527214416b21e07b96164f24) (DefaultImporter) -> (artifact id: '708ac0060aacdb6acc9b8902ae26da13') in 0.000436 seconds
+Start importing Packages/com.unity.test-framework/Tests/TestNewCustomAssembly using Guid(ca0e5e7973267894ca8e1dceb2210ee5) (DefaultImporter) -> (artifact id: 'ec9729808b7dd6604b68694c1a94e68b') in 0.0004303 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/Api using Guid(fa423365b1ce06a4dbdc6fb4a8597bfa) (DefaultImporter) -> (artifact id: '4f9583793d5edc94661340236f21f4e3') in 0.0004725 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Migrations using Guid(8bb6a578d4df4e2daa0bd1aa1fa492d5) (DefaultImporter) -> (artifact id: 'f86b664caabe60eca2077c7f46dbeb3f') in 0.000458 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Utils using Guid(bb32bccaf32a6db448d1c0cc99c78688) (DefaultImporter) -> (artifact id: 'b9ac2eaa7c139997734a4cfd1edbf73e') in 0.0004325 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Runtime/Helpers using Guid(5c8b3a2f4b0e42dba7f6d7c6e8a4c1f2) (DefaultImporter) -> (artifact id: 'e3cede418483e9973684d5dbaccea2c1') in 0.0004636 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner using Guid(1ddb9e1c877ea80479d1eab4ddaa5d0d) (DefaultImporter) -> (artifact id: '6a7e2bf038898dc9a9d8427c931ca44c') in 0.0004661 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions using Guid(3e8d6af343b383544ba5743d119f4062) (DefaultImporter) -> (artifact id: '3f6e2ec14976a9de8c44a24fd5a1df3a') in 0.0005279 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI using Guid(7e609b27ad2caa14c83dd9951b6c13c6) (DefaultImporter) -> (artifact id: '112f12c0c6681ccaea11688622ebb526') in 0.0004735 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/MenuItems using Guid(9e7f37616736f4d3cbd8bdbc626f5ab9) (DefaultImporter) -> (artifact id: '908fc8417be828fc2889bb5ea4b22787') in 0.0004691 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/NUnitExtension using Guid(3f9202a39620f51418046c7754f215f0) (DefaultImporter) -> (artifact id: 'ab112e9ad4c0d836ad3545dea28bc266') in 0.0004725 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Resources/Tests using Guid(412726d2e774048939b0d2bd4f11a503) (DefaultImporter) -> (artifact id: 'ee70a95427046be2f8ee5dac51210c10') in 0.0005093 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/Blender using Guid(5171d93ea027470b96c8930306ca0c60) (DefaultImporter) -> (artifact id: 'bf74cb87da123c41503ce78f0bf6ba01') in 0.0005416 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Utils/AssemblyProvider using Guid(51557afa652635743b264a309f0a5c60) (DefaultImporter) -> (artifact id: '8a639915519a692529fdf384c74138af') in 0.0004917 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner/Callbacks using Guid(61e236e8570a95e4eb754fb291e102e0) (DefaultImporter) -> (artifact id: 'd55b575d8e5d473cc2e43dbbdeaeff7c') in 0.0004816 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner/RemoteHelpers using Guid(91c20d2c22b8b3a4cb6c816bd225591a) (DefaultImporter) -> (artifact id: '30fb2d9dd2eecdb696675b50955e4ebc') in 0.0004982 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Assertions/LogScope using Guid(b1d8465ba1376b148bdab58965101f47) (DefaultImporter) -> (artifact id: 'aac2509859303379c698e7a61b119125') in 0.000466 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components using Guid(82074be914aefa84cb557c599d2319b3) (DefaultImporter) -> (artifact id: 'c870656cc78dbd63063906d1b58ddafe') in 0.000437 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/TestAssets using Guid(92e3104769da143888a712cdea27d950) (DefaultImporter) -> (artifact id: '1c339984e4f7b537284cfc59f8240800') in 0.0004404 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Resources/Project using Guid(538489f13d7914c4eba9a67e29001b43) (DefaultImporter) -> (artifact id: '081aef21ad6dc2eda2d31167bca7c142') in 0.0004513 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestLaunchers/Helpers using Guid(a3cb89150b8a4060b89a32725a8e267e) (DefaultImporter) -> (artifact id: '1c6550e824ea391f5fd50f57247dd2be') in 0.0004327 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Filters using Guid(c3de99f9efc582a48995bc8e8c2df418) (DefaultImporter) -> (artifact id: '6a3e6215aa297c9a4e3c7159efb1015c') in 0.0004395 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Security/SecureKeyStore using Guid(e3d4c873dcc741b3be3791b36dcd31bd) (DefaultImporter) -> (artifact id: '8c81fb23c2e2c93df9cd8a502dbc6c71') in 0.000413 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Cameras using Guid(34337a86f21c4749be2a115f48fe6700) (DefaultImporter) -> (artifact id: '7544da2f9e085e972f3ca297bd29a495') in 0.0004859 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner/Messages using Guid(256a0ca37fa972840bce7fca446e75e7) (DefaultImporter) -> (artifact id: '49c9fa09840fad3e17b412376a8dcf2a') in 0.0004496 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Build using Guid(6552334ce31748c6a1d4acd9f3b6ce06) (DefaultImporter) -> (artifact id: '2a379579d5c14e8b088986367075d7a1') in 0.0004312 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/Views using Guid(c5535d742ea2e4941850b421f9c70a1f) (DefaultImporter) -> (artifact id: 'd8974548c2c7ab5d5ad7599c432a1bc7') in 0.0004257 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Resources/Editor using Guid(266967ec2e1df44209bf46ec6037d61d) (DefaultImporter) -> (artifact id: 'abe2ac5e46eea3ae579217647e77e024') in 0.0004495 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityTestProtocol/Data using Guid(3610673068254436ac90019f46e09f01) (DefaultImporter) -> (artifact id: 'edf71b33f3965ea27aa0f561aefe6dce') in 0.0004299 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Resources/Scene using Guid(563f6050485b445449a1db200bfba51c) (DefaultImporter) -> (artifact id: '8e1d272e20bdffc3a9152025ec4ac075') in 0.000426 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Animation using Guid(76a782e424904c8686863ade93091b77) (DefaultImporter) -> (artifact id: '45a1d7f41088507edbadddb4752c8bd9') in 0.0004526 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/NUnitExtension/Attributes using Guid(96c503bf059df984c86eecf572370347) (DefaultImporter) -> (artifact id: '2e346665254194df03f2d47ad0a2e81b') in 0.0004278 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/GameObjects using Guid(b61d0e8082ed14c1fb500648007bba7a) (DefaultImporter) -> (artifact id: 'f29a11eaecb0ccd041063c68895d3259') in 0.000459 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Blender using Guid(d61fccfc880e4bd38412f8705fc73104) (DefaultImporter) -> (artifact id: '0e899e7c3312a9c86b3c45f1c4699bef') in 0.0004965 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/TestListBuilder using Guid(07ea0326ed848fb4489187cb58f96113) (DefaultImporter) -> (artifact id: 'c9ef4e1b8c0b54cbe4a5a11c696e4b78') in 0.0005528 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/AssetGen using Guid(2796223ccc4747ffa205b1bac8b2ceef) (DefaultImporter) -> (artifact id: '96d598f0963382baadaa2b57621513b2') in 0.0004954 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Runner using Guid(37888acc09d9ee848bf9559f06645c45) (DefaultImporter) -> (artifact id: 'ee1e527b3560111b8f9aa3c43ad7e9a9') in 0.000461 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Vfx using Guid(1805768600c6a4228bae31231f2a4a9f) (DefaultImporter) -> (artifact id: '6958ae176612146e324e60d8b8007cfb') in 0.0004402 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/TestListTreeView using Guid(68cb547af0187634aad591a09c01cd5b) (DefaultImporter) -> (artifact id: 'bcc7fabbc19415c35b0572cf2f2337a5') in 0.0004709 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/Controls using Guid(e88eef57957d4440c8a7ff2ef9dd3d97) (DefaultImporter) -> (artifact id: 'c4f64d42392877fbc9299e30e3929089') in 0.0004494 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Data using Guid(4926c06156894939ba0a2680f1b0aa7a) (DefaultImporter) -> (artifact id: 'e85e5880a8fb926656c64ebb007116bd') in 0.0004444 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Clients/Configurators using Guid(59ff83375c2c74c8385c4a22549778dd) (DefaultImporter) -> (artifact id: '8758258dd6fdbf7b53193475617f5d81') in 0.0004309 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/Api/Analytics using Guid(891bb6b9f5094c36b59c3788e21c8213) (DefaultImporter) -> (artifact id: '7afc1f32db95c3782cc44b8be1b1fdd2') in 0.0004368 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner/Messages using Guid(d9682e749d3efc642af54d789d9090a6) (DefaultImporter) -> (artifact id: '34a2da094325aea95250bbc91b3bacfc') in 0.0005284 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Profiler using Guid(3ac9eeedc58b5d24aaf5c913954e0ec9) (DefaultImporter) -> (artifact id: '2e9dfde0933c2a4e0b4a397d0c1fc55c') in 0.0004732 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/Server using Guid(1bb072befc9fe4242a501f46dce3fea1) (DefaultImporter) -> (artifact id: 'e5afe9ba2ab282e18e6220238f6c20c4') in 0.0004591 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Prefabs using Guid(1bd48a1b7555c46bba168078ce0291cc) (DefaultImporter) -> (artifact id: '3538a857be53098f0038058e01adb315') in 0.000465 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Physics using Guid(5bd215d780bc44be9cef264d9d4b23b7) (DefaultImporter) -> (artifact id: 'f6cb50394029fc528c3f96e42c6bedff') in 0.0004838 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Commands using Guid(6b72875690e0f7343911e06af3145bd5) (DefaultImporter) -> (artifact id: 'f36e7cf57d57bd868768c4d06537389c') in 0.0004552 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/AssetGen using Guid(9ba1214fff954a9498b166afcda0dc4b) (DefaultImporter) -> (artifact id: '47e77813541f1a1236331084364de522') in 0.0004435 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestLaunchers/PlatformSetup using Guid(ebc4d20cc106cea49b1df1153f0b3b5e) (DefaultImporter) -> (artifact id: 'b557b5aa3ee3c1d394dd361be2918e20') in 0.0004703 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Graphics using Guid(fbd13c8334e847f58acef6bbae6d5c35) (DefaultImporter) -> (artifact id: 'ecc7f1adb5b9a0a6e80c0464718cb6dd') in 0.0004532 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Attributes using Guid(0cb14878543cf3d4f8472b15f7ecf0e3) (DefaultImporter) -> (artifact id: '75903ed02331572f0967609c7b7f1e1c') in 0.0004431 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Dependencies/Models using Guid(4c0f2e87395b4c6c9df8c21b6d0fae13) (DefaultImporter) -> (artifact id: 'f7477e8070069eaa2ec67ea97b129fcd') in 0.0004313 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/EditorPrefs using Guid(acc0b0b106a5e4826ab3fdbda7916eaf) (DefaultImporter) -> (artifact id: '511a78f65c355c07f9eff3852b7f0012') in 0.0004458 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Resources/MenuItems using Guid(bca79cd3ef8ed466f9e50e2dc7850e46) (DefaultImporter) -> (artifact id: 'b223540a8360ce79c52efa67f7e9f49a') in 0.0004492 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner/Callbacks using Guid(5d7f0d6acfced954682a89e7002c04d9) (DefaultImporter) -> (artifact id: '0dec5c1fe4d62597a6f06205aa5984cd') in 0.0004476 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks using Guid(6dba53789da15814387fa5b1445e81e0) (DefaultImporter) -> (artifact id: '72f33cfefcd167ac88b3efeb6da24af6') in 0.0004532 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/Transport using Guid(8d189635a5d364f55a810203798c09ba) (DefaultImporter) -> (artifact id: 'c2272b133b0d083c3b34939303f30b0a') in 0.0004504 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Dependencies/PlatformDetectors using Guid(bdbaced669d14798a4ceeebfbff2b22c) (DefaultImporter) -> (artifact id: '499238b57e33eba0ef94cd648e3b2353') in 0.0004779 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityTestProtocol/Messages using Guid(9ea154c33fd8466f973f004e5c962df7) (DefaultImporter) -> (artifact id: 'd8ce3e034bebd7e36b2b6ecc121483da') in 0.0004775 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Utils/MonoBehaviourTest using Guid(ce8da628f68c7594b8b9a597fa52db7b) (DefaultImporter) -> (artifact id: '2d38e1309f0ea79159d19d1fe0eb6c3d') in 0.0004894 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner/Utils using Guid(1f5bbb88ca730434483440cbc0278ef6) (DefaultImporter) -> (artifact id: 'd5d79cd3d4288070e6bddcbfc9c58d29') in 0.000442 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/ProBuilder using Guid(bfd453a23cda46348e276fe627e5016f) (DefaultImporter) -> (artifact id: '10901d3d93c3ad47430395ebaca3a33d') in 0.0004744 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Tools using Guid(c2f853b1b3974f829a2cc09d52d3d7ad) (DefaultImporter) -> (artifact id: '6e80a63486d428d1407056c6290ce6e7') in 0.0004655 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Branding using Guid(d20507fd66884816930ea8f431fd6ce8) (DefaultImporter) -> (artifact id: '4373a7d59a6804de513dc1fa6458741e') in 0.0004528 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Connection using Guid(23563b155b001a14c8263aa095cd527b) (DefaultImporter) -> (artifact id: 'c07c898620b5d6d336e416af2aca2cc0') in 0.0004838 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Player using Guid(94a6220ee1a442249702c9df66e0fe1b) (DefaultImporter) -> (artifact id: 'f827ae25f95ca0b2387aab13d0de9e87') in 0.0004567 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Validation using Guid(f68f3b0ff9e214244ad7e57b106d5c60) (DefaultImporter) -> (artifact id: 'a3191f69b660d3f2d968f7a788634297') in 0.0004562 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Advanced using Guid(7723ed5eaaccb104e93acb9fd2d8cd32) (DefaultImporter) -> (artifact id: 'f6e4d60859397d2a68b6a3b46bab03ee') in 0.0004436 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Resources using Guid(582ec97120b80401cb943b45d15425f9) (DefaultImporter) -> (artifact id: '58104698a31f031956e0c9de565d9323') in 0.0004249 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/AssetGen/Http using Guid(29756f9999cd4779b156e75b9370ca8a) (DefaultImporter) -> (artifact id: 'e7795379cf3ce601b07e22538e2bb4cd') in 0.0004278 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Scene using Guid(692476ac695e7b74a8d9eabd48862009) (DefaultImporter) -> (artifact id: 'c93fad50921024025a405a0a862090ff') in 0.0004531 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Tools/Profiler/Operations using Guid(69357f71e3f052245b353af3c57b521c) (DefaultImporter) -> (artifact id: '865a4b736a262876a52c80994a0af1f4') in 0.0004431 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/AssetGen/Import using Guid(8915ae71731f43f1a1c03cc6f901a39d) (DefaultImporter) -> (artifact id: 'cbf2a9f9c5eb3e6e8aac129ad13bcc0e') in 0.0004441 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Platform using Guid(d973b7805df545bdae3986ab72a6c2e8) (DefaultImporter) -> (artifact id: '20a6de28fd8aedef407457a6ca2d05cd') in 0.000443 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/AssetGen/Providers using Guid(3b451683dd204e6e9d28fd7dbe4676a6) (DefaultImporter) -> (artifact id: '7cf1f29fe33a3763bd9a31eaebd35d60') in 0.0004474 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Events using Guid(cca5935142d6c754f9ecdce1294f7079) (DefaultImporter) -> (artifact id: '1f81049cc8c4f238fec5f2b1ea887709') in 0.0004625 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Services/Transport/Transports using Guid(3d467a63b6fad42fa975c731af4b83b3) (DefaultImporter) -> (artifact id: 'd7f39b5db237c0579630724936732c35') in 0.0010928 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/ClientConfig using Guid(4d9f5ceeb24166f47804e094440b7846) (DefaultImporter) -> (artifact id: '9242f6b0644837d43be1dae6cc24d0c1') in 0.0005356 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/AssetGen using Guid(4f880cc3dc8a412982f5ee198048d002) (DefaultImporter) -> (artifact id: '1af8a0a35c666b444bd10a7281304052') in 0.0004764 seconds
+Start importing Packages/com.unity.test-framework/Tests/TestNewCustomAssembly/TestNewCustomAssembly.asmdef using Guid(005d90528beb64e71b011a6207806ed5) (AssemblyDefinitionImporter) -> (artifact id: 'fdab9d5d4dfc6a2d471dd347f8a4173e') in 0.0020981 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Runtime/MCPForUnity.Runtime.asmdef using Guid(562a750ff18ee4193928e885c708fee1) (AssemblyDefinitionImporter) -> (artifact id: 'a03d006544a5bade15d137324214e989') in 0.0018451 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/UnityEngine.TestRunner.asmdef using Guid(27619889b8ba8c24980f49ee34dbb44a) (AssemblyDefinitionImporter) -> (artifact id: '4e99211f6fa79279dcc82bfb5cb90702') in 0.0019921 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/MCPForUnity.Editor.asmdef using Guid(98f702da6ca044be59a864a9419c4eab) (AssemblyDefinitionImporter) -> (artifact id: '0b700a0134fd4461c1177c51ffd322d7') in 0.0019765 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityEditor.TestRunner.asmdef using Guid(0acc523941302664db1f4e527237feb3) (AssemblyDefinitionImporter) -> (artifact id: 'a37885b78cc3bc346b8ba1ba7dd76b0c') in 0.0023986 seconds
+Start importing Packages/com.unity.modules.ui/package.ModuleCompilationTrigger using Guid(51fa60bb2bd1e5bc74e8cc95a7bfd5b7) (DefaultImporter) -> (artifact id: '237e32f9541121b786ca4b06eace0dfe') in 0.0235434 seconds
+Start importing Packages/com.unity.modules.hierarchycore/package.ModuleCompilationTrigger using Guid(d104359075a97392b803d3d5aebc77f7) (DefaultImporter) -> (artifact id: '5f087c93c58d9b1c35f89c539ed3a98d') in 0.0006665 seconds
+Start importing Packages/com.unity.modules.uielements/package.ModuleCompilationTrigger using Guid(8a752aaaadd2410dd9a84e01c1bace9f) (DefaultImporter) -> (artifact id: 'ae37e7f0f1483578fc0d8d28fd17e0e2') in 0.000544 seconds
+Start importing Packages/com.unity.modules.animation/package.ModuleCompilationTrigger using Guid(db8e609a39b9b231fccc54e5fa4cbd1b) (DefaultImporter) -> (artifact id: '76194af19b6b83e46d258b902c79f26f') in 0.0004879 seconds
+Start importing Packages/com.unity.modules.screencapture/package.ModuleCompilationTrigger using Guid(cd561f5f687aed43bf280c27a84f79e3) (DefaultImporter) -> (artifact id: '9675ccd07d8427f33d815eef637fd3c3') in 0.0004661 seconds
+Start importing Packages/com.unity.modules.physics2d/package.ModuleCompilationTrigger using Guid(fe6a6957b37b61417b457a1e0541791d) (DefaultImporter) -> (artifact id: 'a5a6ae7d64235baf32ceb35097cc3c10') in 0.0004823 seconds
 Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
 Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.378 seconds
-Domain Reload Profiling: 1135ms
-	BeginReloadAssembly (309ms)
+- Finished resetting the current domain, in  0.626 seconds
+Domain Reload Profiling: 2525ms
+	BeginReloadAssembly (352ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (22ms)
+		DisableScriptedObjects (35ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (146ms)
+		CreateAndSetChildDomain (139ms)
 	RebuildCommonClasses (31ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (21ms)
-	LoadAllAssembliesAndSetupDomain (384ms)
-		LoadAssemblies (449ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (1481ms)
+		LoadAssemblies (1338ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (22ms)
-			TypeCache.Refresh (19ms)
-				TypeCache.ScanAssembly (12ms)
-			BuildScriptInfoCaches (1ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (378ms)
+		AnalyzeDomain (233ms)
+			TypeCache.Refresh (226ms)
+				TypeCache.ScanAssembly (219ms)
+			BuildScriptInfoCaches (4ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (627ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (270ms)
+		SetupLoadedEditorAssemblies (513ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (34ms)
+			InitializePlatformSupportModulesInManaged (42ms)
 			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (95ms)
-			ProcessInitializeOnLoadAttributes (95ms)
-			ProcessInitializeOnLoadMethodAttributes (36ms)
-			AfterProcessingInitializeOnLoad (7ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (316ms)
+			ProcessInitializeOnLoadMethodAttributes (44ms)
+			AfterProcessingInitializeOnLoad (5ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (24ms)
-Start importing Assets/Resources/Counter/fx_puff.png using Guid(6189a00eda0325644ab0c4440ae3a337) (TextureImporter) -> (artifact id: 'a3f43eb0b33ba8c24aa3994664fcd47f') in 0.0312505 seconds
+		AwakeInstancesAfterBackupRestoration (22ms)
+Start importing Packages/com.coplaydev.unity-mcp/package-icon.png using Guid(af1923bd273b4ca7b09fab223b543f69) (TextureImporter) -> (artifact id: 'f1f39cbc77f0c6f60a9e7b5e36e9d024') in 0.0135116 seconds
+Start importing Packages/com.unity.modules.screencapture/package.json using Guid(80beef77cb19e713c7c2d481b65ed485) (PackageManifestImporter) -> (artifact id: '2f4796478e898a299d67d69a4e932b6a') in 0.0017193 seconds
+Start importing Packages/com.unity.ext.nunit/package.json using Guid(8143d3a8390f2c64685e3bc272bd9e90) (PackageManifestImporter) -> (artifact id: 'b3b8f0f121831b39f23fd68d5d301926') in 0.0018006 seconds
+Start importing Packages/com.coplaydev.unity-mcp/package.json using Guid(a2f7ae0675bf4fb478a0a1df7a3f6c64) (PackageManifestImporter) -> (artifact id: '477f303942b7a9fac25e08724d397672') in 0.0020532 seconds
+Start importing Packages/com.coplaydev.unity-mcp/README.md using Guid(c3d9e362fb93e46f59ce7213fbe4f2b1) (TextScriptImporter) -> (artifact id: 'eb4b69af8a5089118b94512ee836dd71') in 0.0022987 seconds
+Start importing Packages/com.unity.ext.nunit/CHANGELOG.md using Guid(f49bbe06ffa5ae24abe32abdab430c24) (TextScriptImporter) -> (artifact id: 'fceecea86d3291d57dee7acd6734d35a') in 0.0018281 seconds
+Start importing Packages/com.unity.test-framework/CHANGELOG.md using Guid(d691174143fd3774ba63d7c493633b99) (TextScriptImporter) -> (artifact id: '042e5d077a319e13cd83b80ccc9d2b2b') in 0.0019021 seconds
+Start importing Packages/com.unity.test-framework/package.json using Guid(d6a2e6e4803de7b43baacdc355fc144d) (PackageManifestImporter) -> (artifact id: '2716dc9b198b47b683e8fc0e6f5a22c3') in 0.0020539 seconds
+Start importing Packages/com.unity.modules.physics2d/package.json using Guid(f7a8357347c80dc69c08d0b1a05e2122) (PackageManifestImporter) -> (artifact id: 'e2187f6cfb7435ccc7f0487e9567b857') in 0.0019152 seconds
+Start importing Packages/com.unity.ext.nunit/LICENSE.md using Guid(f91a00d2dca52b843b2d50ccf750737d) (TextScriptImporter) -> (artifact id: '55298590a2352299e08e2ff1f27aa1b0') in 0.0029286 seconds
+Start importing Packages/com.unity.modules.hierarchycore/package.json using Guid(9b1a5759726ef9d39a0ab82047b615f1) (PackageManifestImporter) -> (artifact id: '2c156e03cb13bcc2a06b8c9b0a7a8ac4') in 0.0018733 seconds
+Start importing Packages/com.unity.ext.nunit/README.md using Guid(5da62a0c1c5218c4aa16b74546a7822d) (TextScriptImporter) -> (artifact id: 'ebd2415c4602e9e8df3bcf5433f75a5e') in 0.0018331 seconds
+Start importing Packages/com.unity.test-framework/LICENSE.md using Guid(3ec7596410385054a9e0bc90377fbe63) (TextScriptImporter) -> (artifact id: '0186e104071661cdf600f060f6e90c25') in 0.0017705 seconds
+Start importing Packages/com.unity.modules.animation/package.json using Guid(7ef8348b8ea834d7e1bc214b07f7fb87) (PackageManifestImporter) -> (artifact id: '0ce165297b0905ed3c714c8d81c161e8') in 0.0016283 seconds
+Start importing Packages/com.unity.modules.uielements/package.json using Guid(4f0f9b9f3ed97ad2b9ba8f1a8e4666c2) (PackageManifestImporter) -> (artifact id: 'b4bf06aa21c6a6487308088a12a0a110') in 0.0016213 seconds
+Start importing Packages/com.unity.modules.ui/package.json using Guid(bfd567a3d1631a761bca9e99fa53d86d) (PackageManifestImporter) -> (artifact id: 'b6a9b41c4f747864b57f61357f87e39b') in 0.0018742 seconds
+Start importing Packages/com.unity.ext.nunit/Third Party Notices.md using Guid(bfcb3ba499f7d452b92d9a9cc3378788) (TextScriptImporter) -> (artifact id: 'a0ad95160bf24b81a3492900b4dce76e') in 0.0018853 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/MCPSetupWindow.uss using Guid(b4426760e34ff484a8ed955e588b570b) (ScriptedImporter) -> (artifact id: '12989ef611c6aee97bd1d234f3b8d6aa') in 0.0579146 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/EditorPrefs/EditorPrefsWindow.uss using Guid(3980375ed546e47abafcafe11e953e87) (ScriptedImporter) -> (artifact id: 'fe7a91520a69a73410971695f3bcb1b5') in 0.0111059 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Common.uss using Guid(2cccfdd3f4371f140902a54e247cf979) (ScriptedImporter) -> (artifact id: 'bbcb4e316f4e27d6280d6df6f4d7732b') in 0.0206928 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/MCPForUnityEditorWindow.uss using Guid(8f9b5e0c2d3c4e5f6a7b8c9d0e1f2a3c) (ScriptedImporter) -> (artifact id: '8c02476201c70684e50b9a3b2a9231f4') in 0.0099321 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Resources/McpResourcesSection.uxml using Guid(b455fadaaad0a43c4bae9f3fe784c5c3) (ScriptedImporter) -> (artifact id: 'af4a3fe4e88163acc62146ce7145d83a') in 0.0237919 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/EditorPrefs/EditorPrefItem.uxml using Guid(06c99d6b0c7fa4fd3842e4d3b2a7407f) (ScriptedImporter) -> (artifact id: 'd0ab9de5da484dfc2542dfd8734a6bfb') in 0.0058174 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Advanced/McpAdvancedSection.uxml using Guid(d7e63a0b220a4c9458289415ad91e7df) (ScriptedImporter) -> (artifact id: '0ef5cd6b6f15b26daf07f984654d7d2a') in 0.0147914 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Connection/McpConnectionSection.uxml using Guid(9943fa234c3a76a4198d2983bf96ab26) (ScriptedImporter) -> (artifact id: 'ff857675143f2e49752537466ca5dd67') in 0.0067235 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Tools/McpToolsSection.uxml using Guid(5a94c7afd72c4dcf9f8a611d85c9a1e4) (ScriptedImporter) -> (artifact id: '5047cca955976e4c68575e4e1691d0eb') in 0.0040302 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/ClientConfig/McpClientConfigSection.uxml using Guid(abdb7edaa375af049bd795c7a8b8a613) (ScriptedImporter) -> (artifact id: '6cd67eb9ee79b23ee49e243f9fbd5056') in 0.0070526 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/EditorPrefs/EditorPrefsWindow.uxml using Guid(0cfa716884c1445d8a5e9581bbe2e9ce) (ScriptedImporter) -> (artifact id: '3addb89ba2a6000011b042d9f60055f4') in 0.0057278 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/AssetGen/McpAssetGenSection.uxml using Guid(3df8c86fc5da43c2b99611ea9f151338) (ScriptedImporter) -> (artifact id: '3e5682d6f9e5211adf02cb5b3b545f4f') in 0.0076 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/Components/Validation/McpValidationSection.uxml using Guid(3f682815a83bb6841ac61f7f399d903c) (ScriptedImporter) -> (artifact id: '338c981bf7b7192e98857ebe9ba54b74') in 0.0033353 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/MCPForUnityEditorWindow.uxml using Guid(7f8a4e9c1d2b3e4f5a6b7c8d9e0f1a2b) (ScriptedImporter) -> (artifact id: '103d837a83161fecac9bcca3090a1391') in 0.006792 seconds
+Start importing Packages/com.coplaydev.unity-mcp/Editor/Windows/MCPSetupWindow.uxml using Guid(bf9567b4c9d76a14e9476c2d47c4b017) (ScriptedImporter) -> (artifact id: '81b4c860c6bab5b8fad4c6954d8f2eae') in 0.0073266 seconds
 Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Asset Pipeline Refresh (id=20f0e0e239b48ac41affa5115ffe35fc): Total: 3.796 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=1f8a2693cdc416741b24df12f3970d8f): Total: 20.040 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	Summary:
-		Imports: total=1 (actual=1, local cache=0, cache server=0)
-		Asset DB Process Time: managed=3 ms, native=531 ms
-		Asset DB Callback time: managed=52 ms, native=6 ms
-		Scripting: domain reloads=1, domain reload time=759 ms, compile time=2438 ms, other=5 ms
-		Project Asset Count: scripts=103, non-scripts=1114
-		Asset File Changes: new=2, changed=5, moved=0, deleted=0
+		Imports: total=161 (actual=161, local cache=0, cache server=0)
+		Asset DB Process Time: managed=10 ms, native=2219 ms
+		Asset DB Callback time: managed=105 ms, native=10375 ms
+		Scripting: domain reloads=1, domain reload time=1901 ms, compile time=5418 ms, other=9 ms
+		Project Asset Count: scripts=232, non-scripts=1146
+		Asset File Changes: new=872, changed=872, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokeCustomDependenciesCallbacks: 0.002ms
-	InvokePackagesCallback: 6.823ms
-	ApplyChangesToAssetFolders: 0.290ms
-	Scan: 65.505ms
-	OnSourceAssetsModified: 0.776ms
-	CategorizeAssetsWithTransientArtifact: 0.713ms
-	ProcessAssetsWithTransientArtifactChanges: 0.994ms
-	CategorizeAssets: 7.168ms
-	ImportOutOfDateAssets: 412.014ms (-2058.687ms without children)
-		ImportManagerImport: 32.415ms (0.883ms without children)
-			ImportInProcess: 31.510ms
-			UpdateCategorizedAssets: 0.022ms
-		CompileScripts: 2437.623ms
-		ReloadNativeAssets: 0.000ms
-		UnloadImportedAssets: 0.297ms
-		ReloadImportedAssets: 0.000ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.092ms
-		InitializingProgressBar: 0.005ms
-		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
-		OnDemandSchedulerStart: 0.268ms
-	PostProcessAllAssets: 51.803ms
-	Hotreload: 0.933ms
-	GatherAllCurrentPrimaryArtifactRevisions: 0.001ms
-	UnloadStreamsBegin: 1.128ms
-	PersistCurrentRevisions: 0.082ms
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 10362.472ms
+	ApplyChangesToAssetFolders: 0.434ms
+	Scan: 763.961ms
+	OnSourceAssetsModified: 2.310ms
+	CategorizeAssetsWithTransientArtifact: 5.169ms
+	ProcessAssetsWithTransientArtifactChanges: 6.867ms
+	CategorizeAssets: 7.380ms
+	ImportOutOfDateAssets: 1359.410ms (-4788.993ms without children)
+		ImportManagerImport: 729.989ms (344.438ms without children)
+			ImportInProcess: 384.986ms
+			UpdateCategorizedAssets: 0.566ms
+		CompileScripts: 5417.552ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 0.323ms
+		ReloadImportedAssets: 0.010ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.138ms
+		InitializingProgressBar: 0.006ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.384ms
+	PostProcessAllAssets: 118.601ms
+	Hotreload: 0.936ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 1.453ms
+	PersistCurrentRevisions: 0.370ms
 	UnloadStreamsEnd: 0.001ms
-	GenerateScriptTypeHashes: 0.001ms
-	Untracked: 3247.735ms
+	GenerateScriptTypeHashes: 0.388ms
+	Untracked: 7410.277ms
 
 Application.AssetDatabase Initial Refresh End
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Scanning for USB devices : 1.578ms
+Scanning for USB devices : 1.475ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-Cozy Repair Core
-Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (506.7 KB). Loaded Objects now: 674.
-Memory consumption went from 93.4 MB to 92.9 MB.
-Total: 4.214700 ms (FindLiveObjects: 0.043400 ms CreateObjectMapping: 0.005800 ms MarkObjects: 3.988300 ms  DeleteObjects: 0.175400 ms)
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 773 unused Assets / (0.9 MB). Loaded Objects now: 1390.
+Memory consumption went from 105.6 MB to 104.7 MB.
+Total: 5.431200 ms (FindLiveObjects: 0.090300 ms CreateObjectMapping: 0.026300 ms MarkObjects: 4.902600 ms  DeleteObjects: 0.410100 ms)
 
 Batchmode quit successfully invoked - shutting down!
 Curl error 42: Callback aborted
-Killing ADB server in 0.0473341 seconds.
+Killing ADB server in 2.0956418 seconds.
 [Physics::Module] Cleanup current backend.
 [Physics::Module] Id: 0xf2b8ea05
 Input System module state changed to: ShutdownInProgress.
@@ -308,5 +563,16 @@ Input System module state changed to: Shutdown.
 [Licensing::IpcConnector] LicenseClient-Dat Admin channel disconnected successfully.
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
+abort_threads: Failed aborting id: 0000000000002398, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000663C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002398, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000663C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3584
+[usbmuxd] Stop listen thread
+[usbmuxd] Listen thread exiting
 Exiting batchmode successfully now!
 Exiting without the bug reporter. Application will terminate with return code 0
