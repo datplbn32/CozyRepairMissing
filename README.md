@@ -1,5 +1,7 @@
 # CozyRepairMissing: ghi chú thư mục và đường dẫn
 
+> **New session / another machine:** read [HANDOFF.md](HANDOFF.md) first.
+
 Dựng lại game Cozy Repair (`com.funlab.cozyrepair` v1.0.99, Unity IL2CPP) đã mất mã nguồn.
 Mã nguồn gốc đã bỏ hết SDK, quảng cáo, IAP, tracking và Firebase. Hình ảnh phải giống APK và video tham chiếu; chữ trong game là tiếng Anh.
 

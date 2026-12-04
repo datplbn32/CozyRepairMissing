@@ -1321,3 +1321,5 @@ Asset Pipeline Refresh (id=af216d6326d283645a8fd6d1d2236de0): Total: 0.006 secon
 [Worker1]  -> (artifact id: '1e8de031587a5f9233d3038131bca54c') in 0.1457302 seconds
 [Worker0]  -> (artifact id: '79f458b287520c683f8a5399cdf6f747') in 0.0135547 seconds
 [Worker2]  -> (artifact id: '5bcc86e49915a80b74df0f95ef9c8138') in 0.0507292 seconds
+Asset Pipeline Refresh (id=6561044a9fe4a5a40aac4c72f1befa61): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=e3680c6a972832f4489ffbdf376eb71e): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
