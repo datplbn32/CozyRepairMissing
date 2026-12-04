@@ -11,3 +11,9 @@ _work/ffmpeg/
 _work/ffmpeg.zip
 # Ghidra project database (500 MB, rebuild with Ghidra from _work/libil2cpp.so); decompiled output in _work/gh/out is kept
 _work/gh/proj/
+
+# Large files kept on Google Drive instead of git (see README.md)
+CozyRepair.apk
+_work/libil2cpp.so
+_work/ref.mp4
+_drive/
