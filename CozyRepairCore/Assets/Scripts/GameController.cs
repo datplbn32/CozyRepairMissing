@@ -100,11 +100,11 @@ namespace CozyRepair
         void Say(string s) { toast = s; toastUntil = Time.time + 2; }
 
         // ---- player actions, also used by the automatic test ----
-        public bool TakeOut(string id)
+        public bool TakeOut(string id, bool drive = true)
         {
             var p = State.parts[id]; if (!State.Remove(p)) return false;
             Sfx.Play(p.screwHolds != null ? "SFX_Screwdiver_Ratchet" : "unclip");
-            if (view.TryGetValue(id, out var t)) { var to = TrayPos(p, t); t.SetParent(null, true); if (p.screwHolds != null) StartCoroutine(DriveThenMove(t, to)); else StartCoroutine(Move(t, to)); }
+            if (view.TryGetValue(id, out var t)) { var to = TrayPos(p, t); t.SetParent(null, true); if (p.screwHolds != null && drive) StartCoroutine(DriveThenMove(t, to)); else StartCoroutine(Move(t, to)); }
             return true;
         }
         public bool PutBack(string id)
@@ -242,18 +242,123 @@ namespace CozyRepair
             }
             if (wheel != 0) { zoom = Mathf.Clamp(zoom - wheel, .45f, 1.2f); Frame(); }
             if (Input.touchCount == 2) return;
-            if (Input.GetMouseButtonDown(0)) { lastMouse = Input.mousePosition; dragging = false; scrubbing = null; if (Pick(out var p) && !OverUi()) scrubbing = State.tasks.FirstOrDefault(t => t.part == p.id && !t.IsRepair && !t.IsSticker && State.CanWork(t)); Sfx.Loop(scrubbing == null ? null : scrubbing.IsPaint ? "SFX_Spray" : DirtLook.Sound(scrubbing.tool)); }
-            else if (Input.GetMouseButton(0))
+            TickHold();
+            if (Input.GetMouseButtonDown(0)) Down();
+            else if (Input.GetMouseButton(0)) Drag();
+            if (Input.GetMouseButtonUp(0)) Up();
+        }
+
+        // ---- ToolRig.Down / Move / Up: one finger is a tap, a double tap (flip), a hold on a screw (unscrew),
+        // a swipe on a part (pull it out), a drag of a loose part (put it back) or a drag on the rest (turn the device) ----
+        enum Touch1 { None, Pressed, Turning, Scrub, Dragging, Holding }
+        Touch1 mode; Vector2 downAt; float downTime, lastTapUp = -9; Vector2 lastTapAt; PartInfo downPart; RaycastHit downHit;
+        Transform held; PartInfo heldPart; Vector3 heldFrom, heldAxis; Quaternion heldRot; float holdSince, holdK; float heldLen;
+        Transform carried; PartInfo carriedPart; Plane carryPlane; Vector3 carryOff;
+        float Ms => Time.unscaledTime * 1000;
+
+        void Down()
+        {
+            lastMouse = Input.mousePosition; dragging = false; scrubbing = null; downAt = Input.mousePosition; downTime = Ms; mode = Touch1.Pressed; downPart = null;
+            if (OverUi() || !PickAt(out var p, out var h)) return;
+            downPart = p; downHit = h;
+            scrubbing = State.tasks.FirstOrDefault(t => t.part == p.id && !t.IsRepair && !t.IsSticker && State.CanWork(t));
+            if (scrubbing != null) { mode = Touch1.Scrub; Sfx.Loop(scrubbing.IsPaint ? "SFX_Spray" : DirtLook.Sound(scrubbing.tool)); return; }
+            // HOLD the mouse on a screw: Level.Hold starts turning after 200 ms (TickHold)
+            if (p.screwHolds != null && !p.removed && State.CanRemove(p) && view.TryGetValue(p.id, out var st)) StartHold(p, st, h.normal);
+        }
+
+        void StartHold(PartInfo p, Transform t, Vector3 normal)
+        {
+            mode = Touch1.Holding; held = t; heldPart = p; heldFrom = t.position; heldRot = t.rotation; heldAxis = normal.normalized; holdSince = Ms; holdK = 0;
+            var b = new Bounds(t.position, Vector3.zero); foreach (var r in t.GetComponentsInChildren<Renderer>()) b.Encapsulate(r.bounds);
+            heldLen = Mathf.Abs(Vector3.Dot(b.size, new Vector3(Mathf.Abs(heldAxis.x), Mathf.Abs(heldAxis.y), Mathf.Abs(heldAxis.z))));
+        }
+        void CancelHold() { if (held && holdK < 1) { held.position = heldFrom; held.rotation = heldRot; } held = null; heldPart = null; holdK = 0; if (mode == Touch1.Holding) mode = Touch1.None; }
+
+        /// <summary>Level.ToolRig.TickHold: after 200 ms the screw turns; progress grows by min(dt, 0.2) and is done at 0.55 s.
+        /// On the way it rises a quarter of its length along its axis and turns -720 degrees, buzzing every quarter; then Remove.</summary>
+        void TickHold()
+        {
+            if (mode != Touch1.Holding || !held) return;
+            if (Ms - holdSince < 200) return;
+            float was = holdK; holdK = Mathf.Min(1, holdK + Mathf.Min(Time.deltaTime, .2f) / .55f);
+            if (was == 0) Sfx.Play("SFX_Screwdiver_Ratchet");
+            held.position = heldFrom + heldAxis * heldLen * .25f * holdK;
+            held.rotation = Quaternion.AngleAxis(-720 * holdK, heldAxis) * heldRot;
+            if ((int)(holdK * 4) > (int)(was * 4) && holdK < 1) Sfx.Play("mg_tap");
+            if (holdK < 1) return;
+            var p = heldPart; held = null; heldPart = null; mode = Touch1.None; TakeOut(p.id, false);
+        }
+
+        void Drag()
+        {
+            Vector2 at = Input.mousePosition; var d = (Vector3)at - lastMouse; float far = (at - downAt).magnitude;
+            if (mode == Touch1.Holding) { if (far <= 8) return; CancelHold(); mode = Touch1.Turning; } // moving more than 8 px turns the device instead
+            if (mode == Touch1.Pressed && far > 8)
             {
-                var d = Input.mousePosition - lastMouse; if (d.magnitude > 6 || dragging)
-                {
-                    dragging = true; lastMouse = Input.mousePosition;
-                    if (scrubbing != null) { if (PickAt(out var p, out var h) && p.id == scrubbing.part) { Scrub(scrubbing, h.point, h.normal, bounds.extents.magnitude * .17f); if (scrubbing.done) { Say("Clean!"); scrubbing = null; } } }
-                    else { yaw += d.x * .3f; pitch = Mathf.Clamp(pitch + d.y * .3f, -85, 85); Frame(); }
-                }
+                var p = downPart;
+                // a quick swipe (under 160 ms) on a part that can come off pulls it out, if the swipe does not go against its way out
+                if (p != null && !p.removed && p.screwHolds == null && Ms - downTime < 160 && State.CanRemove(p) && SlidesOut(p, at - downAt)) { TakeOut(p.id); mode = Touch1.None; }
+                else if (p != null && p.removed && p.screwHolds == null && view.TryGetValue(p.id, out var t)) StartCarry(p, t);
+                else mode = Touch1.Turning;
             }
-            if (Input.GetMouseButtonUp(0)) Sfx.Loop(null);
-            if (Input.GetMouseButtonUp(0) && !dragging && !OverUi() && Pick(out var tapped)) Tap(tapped);
+            dragging = mode != Touch1.Pressed; lastMouse = at;
+            if (mode == Touch1.Scrub && scrubbing != null && far > 6) { if (PickAt(out var q, out var h) && q.id == scrubbing.part) { Scrub(scrubbing, h.point, h.normal, bounds.extents.magnitude * .17f); if (scrubbing.done) { Say("Clean!"); scrubbing = null; } } }
+            else if (mode == Touch1.Turning) { yaw += d.x * .3f; pitch = Mathf.Clamp(pitch + d.y * .3f, -85, 85); Frame(); }
+            else if (mode == Touch1.Dragging && carried) { var r = cam.ScreenPointToRay(at); if (carryPlane.Raycast(r, out var e)) carried.position = r.GetPoint(e) + carryOff; }
+        }
+
+        /// <summary>ToolRig.SlidesOut: no way out known, or the swipe is not against it (cosine above -0.3).
+        /// The way out is taken from the device centre to the part on screen (the original keeps it per part).</summary>
+        bool SlidesOut(PartInfo p, Vector2 swipe)
+        {
+            if (!view.TryGetValue(p.id, out var t)) return true;
+            var b = new Bounds(t.position, Vector3.zero); foreach (var r in t.GetComponentsInChildren<Renderer>()) b.Encapsulate(r.bounds);
+            Vector2 o = cam.WorldToScreenPoint(b.center) - cam.WorldToScreenPoint(bounds.center); if (o.magnitude < 10) return true;
+            return Vector2.Dot(o.normalized, swipe.normalized) > -.3f;
+        }
+
+        void StartCarry(PartInfo p, Transform t)
+        {
+            mode = Touch1.Dragging; carried = t; carriedPart = p; carryPlane = new Plane(Vector3.up, t.position + Vector3.up * bounds.extents.y * .3f);
+            var r = cam.ScreenPointToRay(downAt); carryOff = carryPlane.Raycast(r, out var e) ? t.position - r.GetPoint(e) : Vector3.zero; Sfx.Play("mg_tap");
+        }
+
+        void Up()
+        {
+            Sfx.Loop(null); Vector2 at = Input.mousePosition;
+            if (mode == Touch1.Holding) { CancelHold(); }
+            else if (mode == Touch1.Dragging && carried) { var p = carriedPart; carried = null; carriedPart = null; if (!(State.CanReturn(p) && NearHome(p, at, 60) && PutBack(p.id))) Sfx.Play("SFX_Plastic_Install"); }
+            else if (mode == Touch1.Pressed && Ms - downTime < 600 && !OverUi())
+            {
+                // DoubleTap: the first tap shorter than 350 ms, the second within 300 ms of it and 36 px of it
+                bool twice = Ms - downTime < 350 && downTime - lastTapUp <= 300 && (at - lastTapAt).magnitude < 36;
+                if (twice) { lastTapUp = -9; StartCoroutine(FlipDevice()); }
+                else { lastTapUp = Ms; lastTapAt = at; TapAt(at); }
+            }
+            mode = Touch1.None; dragging = false;
+        }
+
+        bool NearHome(PartInfo p, Vector2 at, float px)
+        {
+            if (!home.TryGetValue(p.id, out var h) || !homeParent.TryGetValue(p.id, out var hp) || !hp) return false;
+            Vector2 s = cam.WorldToScreenPoint(hp.TransformPoint(h)); return (s - at).magnitude < px;
+        }
+
+        /// <summary>DOUBLE-TAP to flip: the device turns over (180 degrees about the screen's up axis).</summary>
+        IEnumerator FlipDevice()
+        {
+            float from = yaw, to = yaw + 180; Sfx.Play("SFX_Plastic_Install");
+            for (float k = 0; k < 1; k += Time.deltaTime / .35f) { yaw = Mathf.Lerp(from, to, Mathf.SmoothStep(0, 1, k)); Frame(); yield return null; }
+            yaw = to % 360; Frame();
+        }
+
+        void TapAt(Vector2 at)
+        {
+            if (PickAt(out var p, out _)) { Tap(p); return; }
+            // TAP a hole: the screw flies back in (a removed screw whose hole is under the finger, 44 px as ToolRig.Nearest)
+            var s = State.parts.Values.FirstOrDefault(q => q.removed && q.screwHolds != null && State.CanReturn(q) && NearHome(q, at, 44));
+            if (s != null) PutBack(s.id);
         }
 
         bool OverUi() { var p = new Vector2(Input.mousePosition.x, Screen.height - Input.mousePosition.y); return menu || uiRects.Any(r => r.Contains(p)); }
@@ -266,8 +371,9 @@ namespace CozyRepair
             var fix = State.tasks.FirstOrDefault(t => t.part == p.id && t.IsRepair && State.CanWork(t));
             if (fix != null) { BeginRepair(fix); return; }
             if (State.tasks.Any(t => t.part == p.id && !t.IsRepair && !t.IsSticker && State.CanWork(t))) { Say("Drag on " + p.name); return; }
-            if (p.removed) { if (!PutBack(p.id)) Say("Not yet: another part goes first"); }
+            if (p.removed) { Say(!State.CanReturn(p) ? "Not yet: another part goes first" : p.screwHolds != null ? "Tap a hole: the screw flies back in" : "Drag it back in"); }
             else if (!p.removable) Say(p.name + " stays in place");
+            else if (p.screwHolds != null) Say(State.CanRemove(p) ? "Hold to unscrew" : p.name + " is still held by something");
             else if (!TakeOut(p.id)) Say(p.name + " is still held by something");
         }
 
